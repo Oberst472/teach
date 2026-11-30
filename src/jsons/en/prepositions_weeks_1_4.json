@@ -21,7 +21,7 @@
         "id": 4,
         "original": "She lives <b>with</b> her parents.",
         "translate": "Она живёт с родителями.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 5,
@@ -99,7 +99,7 @@
         "id": 17,
         "original": "I often think <b>about</b> you.",
         "translate": "Я часто думаю о тебе.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 18,
@@ -135,6 +135,6 @@
         "id": 23,
         "original": "Don't worry <b>about</b> me.",
         "translate": "Не беспокойся обо мне.",
-        "isActive": true
+        "isActive": false
     }
 ]

@@ -36,7 +36,7 @@ Each week is its own file, `src/jsons/en/weeks/week_N.json`. `src/jsons/en/index
 - `original` is the prompt side, `translate` is the answer side. Both are rendered with `v-html`, so `<b>...</b>` can be used for highlighting (styled green globally); the keyboard overlay strips `<b>` tags.
 - Each week file is an array of groups, `[{ title: 'words', items: [...] }, { title: 'prepositions', items: [...] }, { title: 'phrasal verbs', items: [...] }]`. (`App.vue` also still accepts a plain array of words as a category.) A group may have an optional `description` HTML string (see the `grammar` group in `week_1`), shown at the top of the word list when that group is selected. The sidebar shows the key as a header with the groups nested under it; `App.vue` flattens them via the `categories` computed into keys like `week_1 / words`, which is also what gets stored in `localStorage`.
 - The first selectable category is the default when nothing is stored yet.
-- `isActive` is currently not used for filtering.
+- `isActive: false` is a soft delete: the word stays in the JSON but `App.vue` (`activeOnly`) hides it everywhere — sidebar counts, word list, practice and typing. To remove a learned word, set the flag instead of deleting it.
 
 ## Notes
 

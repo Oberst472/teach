@@ -33,7 +33,7 @@
                 v-for='group in item'
                 @click='changeActiveCategory(`${key} / ${group.title}`)'
             >
-              <span>{{ `${group.title} (${group.items.length} сл.)` }}</span>
+              <span>{{ `${group.title} (${activeOnly(group.items).length} сл.)` }}</span>
               <span class='app__nav-done'
                     v-if='data.completed[`${key} / ${group.title}`]'
                     :class='`app__nav-done--${doneAge(`${key} / ${group.title}`)}`'
@@ -347,13 +347,15 @@ const onEnter = function () {
 // A category is an array of words, an array of groups: { title, description?, items: [words] },
 // or a single list with a description: { description, items: [words] }
 const isGroup = (item) => Boolean(item[0]?.items)
-const wordsOf = (item) => Array.isArray(item) ? item : item.items
+// Soft delete: words with `isActive: false` stay in the data but are never shown
+const activeOnly = (words) => words.filter(word => word.isActive !== false)
+const wordsOf = (item) => activeOnly(Array.isArray(item) ? item : item.items)
 
 // Flat map of selectable categories; grouped ones are keyed as `week / group title`
 const categories = computed(() => {
   const result = {}
   Object.entries(data.words).forEach(([key, item]) => {
-    if (isGroup(item)) item.forEach(group => result[`${key} / ${group.title}`] = group.items)
+    if (isGroup(item)) item.forEach(group => result[`${key} / ${group.title}`] = activeOnly(group.items))
     else result[key] = wordsOf(item)
   })
   return result
