@@ -1,0 +1,151 @@
+[
+    {
+        "title": "phrases",
+        "description": "<h3>День 1 — Self-Introduction (HR Interview)</h3>\n<p>Цель: рассказ о себе на 2–3 минуты и ответы на 5 HR-вопросов. Для каждого выражения: прочитай вслух три раза, придумай своё предложение, закрой английский вариант и восстанови его по переводу. Многоточие значит, что фразу нужно дополнить.</p>\n<p><b>Present Simple</b> — текущие обязанности и факты: I <b>work</b> as a full-stack developer. ❌ I am work → ✅ I work.</p>\n<p><b>Present Perfect</b> (have + V3) — накопленный опыт без конкретного времени: I <b>have worked</b> on several large projects. Но с конкретным временем — Past Simple: I <b>worked</b> on this project last year.</p>\n<p><b>Present Perfect Continuous</b> (have been + -ing) — началось в прошлом и продолжается: I'<b>ve been using</b> Node.js for five years. <b>for</b> — длительность (for five years), <b>since</b> — начальная точка (since 2020).</p>",
+        "items": [
+            {
+                "id": 1,
+                "original": "<b>I have experience in...</b><br>I have experience in developing backend services.",
+                "translate": "У меня есть опыт в...",
+                "isActive": true
+            },
+            {
+                "id": 2,
+                "original": "<b>I specialize in...</b><br>I specialize in backend development.",
+                "translate": "Я специализируюсь на...",
+                "isActive": true
+            },
+            {
+                "id": 3,
+                "original": "<b>I'm responsible for...</b><br>I'm responsible for developing and maintaining APIs.",
+                "translate": "Я отвечаю за...",
+                "isActive": true
+            },
+            {
+                "id": 4,
+                "original": "<b>My main focus is...</b><br>My main focus is backend development.",
+                "translate": "Моё основное направление — ...",
+                "isActive": true
+            },
+            {
+                "id": 5,
+                "original": "<b>I've been working with...</b><br>I've been working with Node.js for several years.",
+                "translate": "Я работаю с... (уже некоторое время)",
+                "isActive": true
+            },
+            {
+                "id": 6,
+                "original": "<b>Throughout my career...</b><br>Throughout my career, I've worked on various projects.",
+                "translate": "На протяжении моей карьеры...",
+                "isActive": true
+            },
+            {
+                "id": 7,
+                "original": "<b>I've worked on various projects.</b><br>I've worked on various projects, including web applications and backend services.",
+                "translate": "Я работал над различными проектами.",
+                "isActive": true
+            },
+            {
+                "id": 8,
+                "original": "<b>I'm involved in...</b><br>I'm involved in technical discussions and code reviews.",
+                "translate": "Я участвую в...",
+                "isActive": true
+            },
+            {
+                "id": 9,
+                "original": "<b>I have a strong background in...</b><br>I have a strong background in JavaScript development.",
+                "translate": "У меня солидный опыт в...",
+                "isActive": true
+            },
+            {
+                "id": 10,
+                "original": "<b>I enjoy solving complex problems.</b><br>I enjoy solving complex technical problems.",
+                "translate": "Мне нравится решать сложные задачи.",
+                "isActive": true
+            },
+            {
+                "id": 11,
+                "original": "<b>I have hands-on experience with...</b><br>I have hands-on experience with Node.js and PostgreSQL.",
+                "translate": "У меня есть практический опыт работы с...",
+                "isActive": true
+            },
+            {
+                "id": 12,
+                "original": "<b>I contribute to...</b><br>I contribute to architectural decisions and code quality.",
+                "translate": "Я вношу вклад в...",
+                "isActive": true
+            },
+            {
+                "id": 13,
+                "original": "<b>I collaborate with...</b><br>I collaborate with frontend developers and product managers.",
+                "translate": "Я сотрудничаю с...",
+                "isActive": true
+            },
+            {
+                "id": 14,
+                "original": "<b>I'm looking for an opportunity to...</b><br>I'm looking for an opportunity to work on challenging projects.",
+                "translate": "Я ищу возможность...",
+                "isActive": true
+            },
+            {
+                "id": 15,
+                "original": "<b>I'd like to take on more responsibility.</b><br>I'd like to take on more responsibility and contribute to technical decisions.",
+                "translate": "Я хотел бы взять на себя больше ответственности.",
+                "isActive": true
+            }
+        ]
+    },
+    {
+        "title": "extra",
+        "items": [
+            {
+                "id": 101,
+                "original": "<b>My main technology stack includes...</b>",
+                "translate": "Мой основной технологический стек включает...",
+                "isActive": true
+            },
+            {
+                "id": 102,
+                "original": "<b>My main responsibilities include...</b>",
+                "translate": "Мои основные обязанности включают...",
+                "isActive": true
+            },
+            {
+                "id": 103,
+                "original": "<b>One of my strengths is...</b>",
+                "translate": "Одна из моих сильных сторон — ...",
+                "isActive": true
+            },
+            {
+                "id": 104,
+                "original": "<b>I always try to write clean and maintainable code.</b>",
+                "translate": "Я всегда стараюсь писать чистый и поддерживаемый код.",
+                "isActive": true
+            },
+            {
+                "id": 105,
+                "original": "<b>I enjoy working with other developers and sharing knowledge.</b>",
+                "translate": "Мне нравится работать с другими разработчиками и делиться знаниями.",
+                "isActive": true
+            },
+            {
+                "id": 106,
+                "original": "<b>I'm currently looking for a Senior Node.js Developer position.</b>",
+                "translate": "Сейчас я ищу позицию Senior Node.js Developer.",
+                "isActive": true
+            },
+            {
+                "id": 107,
+                "original": "<b>I'm also interested in Team Lead opportunities.</b>",
+                "translate": "Меня также интересуют позиции Team Lead.",
+                "isActive": true
+            },
+            {
+                "id": 108,
+                "original": "<b>I'd like to work on challenging projects.</b>",
+                "translate": "Я хотел бы работать над сложными проектами.",
+                "isActive": true
+            }
+        ]
+    }
+]
