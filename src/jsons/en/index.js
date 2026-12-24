@@ -1,7 +1,6 @@
 import idioms from './idioms.json'
 import onInAt from './on_in_at.json'
 import presentTenses from './present_tenses.json'
-import day1SelfIntroduction from './day_1_self_introduction.json'
 import itWords from './it_words.json'
 import prepositionsWeeks1To8 from './prepositions_weeks_1_8.json'
 import phrasalVerbsWeeks1To8 from './phrasal_verbs_weeks_1_8.json'
@@ -17,4 +16,4 @@ const weeks = Object.fromEntries(
         .map(path => [`week_${weekNumber(path)}`, modules[path]])
 )
 
-export const en = { ...weeks, idioms, 'prepositions weeks 1-8': prepositionsWeeks1To8, 'phrasal verbs weeks 1-8': phrasalVerbsWeeks1To8, 'on in at': onInAt, 'present tenses': presentTenses, 'day 1 self-introduction': day1SelfIntroduction, 'it words': itWords }
+export const en = { ...weeks, idioms, 'prepositions weeks 1-8': prepositionsWeeks1To8, 'phrasal verbs weeks 1-8': phrasalVerbsWeeks1To8, 'on in at': onInAt, 'present tenses': presentTenses, 'it words': itWords }

@@ -73,6 +73,12 @@
                 "original": "to expose<br>The module <b>exposes</b> a public method.",
                 "translate": "сделать доступным, открыть наружу<br>Модуль <b>делает доступным</b> публичный метод.",
                 "isActive": true
+            },
+            {
+                "id": 13,
+                "original": "various<br>The app supports <b>various</b> file formats.",
+                "translate": "различный, разнообразный<br>Приложение поддерживает <b>различные</b> форматы файлов.",
+                "isActive": true
             }
         ]
     }

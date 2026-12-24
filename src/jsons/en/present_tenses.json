@@ -1,256 +1,5 @@
 [
     {
-        "title": "sentences",
-        "items": [
-            {
-                "id": 1,
-                "original": "She is late for work.",
-                "translate": "Она опаздывает на работу",
-                "isActive": true
-            },
-            {
-                "id": 2,
-                "original": "Why is he late?",
-                "translate": "Почему он опаздывает?",
-                "isActive": true
-            },
-            {
-                "id": 3,
-                "original": "She is tired of this work.",
-                "translate": "Она устала от этой работы",
-                "isActive": true
-            },
-            {
-                "id": 4,
-                "original": "They are at school.",
-                "translate": "Они учатся в школе",
-                "isActive": true
-            },
-            {
-                "id": 5,
-                "original": "Are you interested in this?",
-                "translate": "Вы интересуетесь этим?",
-                "isActive": true
-            },
-            {
-                "id": 6,
-                "original": "They are sorry about this.",
-                "translate": "Они жалеют об этом",
-                "isActive": true
-            },
-            {
-                "id": 7,
-                "original": "Don't laugh now.",
-                "translate": "Не смейся сейчас",
-                "isActive": true
-            },
-            {
-                "id": 8,
-                "original": "We're not interested in him.",
-                "translate": "Мы не заинтересованы в нем",
-                "isActive": true
-            },
-            {
-                "id": 9,
-                "original": "He isn't late.",
-                "translate": "Он не опаздывает",
-                "isActive": true
-            },
-            {
-                "id": 10,
-                "original": "Wait for me now.",
-                "translate": "Подожди меня сейчас",
-                "isActive": true
-            },
-            {
-                "id": 11,
-                "original": "We're good at it.",
-                "translate": "У нас это хорошо получается",
-                "isActive": true
-            },
-            {
-                "id": 12,
-                "original": "What are you good at?",
-                "translate": "Что у вас хорошо получается?",
-                "isActive": true
-            },
-            {
-                "id": 13,
-                "original": "Meet her today.",
-                "translate": "Встреть ее сегодня",
-                "isActive": true
-            },
-            {
-                "id": 14,
-                "original": "They aren't at college.",
-                "translate": "Они не учатся в колледже",
-                "isActive": true
-            },
-            {
-                "id": 15,
-                "original": "She is good at swimming.",
-                "translate": "Она хорошо плавает",
-                "isActive": true
-            },
-            {
-                "id": 16,
-                "original": "Don't stop.",
-                "translate": "Не останавливайся",
-                "isActive": true
-            },
-            {
-                "id": 17,
-                "original": "Answer my question right now.",
-                "translate": "Немедленно отвечай на мой вопрос",
-                "isActive": true
-            },
-            {
-                "id": 18,
-                "original": "Don't be late.",
-                "translate": "Не опаздывайте",
-                "isActive": true
-            },
-            {
-                "id": 19,
-                "original": "Don't wait for us today.",
-                "translate": "Не жди нас сегодня",
-                "isActive": true
-            },
-            {
-                "id": 20,
-                "original": "They are late now.",
-                "translate": "Они сейчас опаздывают",
-                "isActive": true
-            },
-            {
-                "id": 21,
-                "original": "She often has lunch here.",
-                "translate": "Она часто обедает тут",
-                "isActive": true
-            },
-            {
-                "id": 22,
-                "original": "Do their friends often have lunch here?",
-                "translate": "Их друзья часто обедают тут?",
-                "isActive": true
-            },
-            {
-                "id": 23,
-                "original": "He never has dinner here.",
-                "translate": "Он никогда не ужинает тут",
-                "isActive": true
-            },
-            {
-                "id": 24,
-                "original": "What does your sister do?",
-                "translate": "Кем работает твоя сестра?",
-                "isActive": true
-            },
-            {
-                "id": 25,
-                "original": "What do you do?",
-                "translate": "А ты кем работаешь?",
-                "isActive": true
-            },
-            {
-                "id": 26,
-                "original": "When do you usually get up?",
-                "translate": "Когда ты обычно просыпаешься?",
-                "isActive": true
-            },
-            {
-                "id": 27,
-                "original": "When does your boss come to work (arrive at work)?",
-                "translate": "Когда твой начальник приходит на работу?",
-                "isActive": true
-            },
-            {
-                "id": 28,
-                "original": "She doesn't cook dinner every day.",
-                "translate": "Она не готовит еду каждый день",
-                "isActive": true
-            },
-            {
-                "id": 29,
-                "original": "My kids don't watch TV very often.",
-                "translate": "Мои дети не очень часто смотрят телевизор",
-                "isActive": true
-            },
-            {
-                "id": 30,
-                "original": "Does he have a job?",
-                "translate": "Он работает?",
-                "isActive": true
-            },
-            {
-                "id": 31,
-                "original": "Does he like his job?",
-                "translate": "Ему нравится его работа?",
-                "isActive": true
-            },
-            {
-                "id": 32,
-                "original": "I rarely meet my friends.",
-                "translate": "Я редко встречаюсь с друзьями",
-                "isActive": true
-            },
-            {
-                "id": 33,
-                "original": "How often do you meet your friends?",
-                "translate": "Как часто ты встречаешься с друзьями?",
-                "isActive": true
-            },
-            {
-                "id": 34,
-                "original": "When do you usually finish work?",
-                "translate": "Когда ты обычно заканчиваешь работу?",
-                "isActive": true
-            },
-            {
-                "id": 35,
-                "original": "He finishes work late.",
-                "translate": "Он заканчивает работу поздно",
-                "isActive": true
-            },
-            {
-                "id": 36,
-                "original": "She never comes to work too early.",
-                "translate": "Она никогда не приходит на работу слишком рано",
-                "isActive": true
-            },
-            {
-                "id": 37,
-                "original": "My dad works in a school.",
-                "translate": "Мой отец работает в школе",
-                "isActive": true
-            },
-            {
-                "id": 38,
-                "original": "Does your girlfriend work in a hotel?",
-                "translate": "Твоя подруга работает в отеле?",
-                "isActive": true
-            },
-            {
-                "id": 39,
-                "original": "Her son rarely washes his face.",
-                "translate": "Ее сын редко умывается",
-                "isActive": true
-            },
-            {
-                "id": 40,
-                "original": "He doesn't wash his face every morning.",
-                "translate": "Он умывается не каждое утро",
-                "isActive": true
-            },
-            {
-                "id": 41,
-                "original": "Why doesn't he wash his face?",
-                "translate": "Почему бы ему не умыться?",
-                "isActive": true
-            }
-        ]
-    },
-    {
         "title": "why don't you…",
         "items": [
             {
@@ -311,6 +60,66 @@
                 "id": 10,
                 "original": "Why don't you turn the music down?",
                 "translate": "Почему бы тебе не сделать музыку тише?",
+                "isActive": true
+            },
+            {
+                "id": 11,
+                "original": "Why does he always come home so late?",
+                "translate": "Почему он всегда приходит домой так поздно?",
+                "isActive": true
+            },
+            {
+                "id": 12,
+                "original": "Why does she get up at 5 a.m.?",
+                "translate": "Почему она встаёт в 5 утра?",
+                "isActive": true
+            },
+            {
+                "id": 13,
+                "original": "Why does your brother work on Saturdays?",
+                "translate": "Почему твой брат работает по субботам?",
+                "isActive": true
+            },
+            {
+                "id": 14,
+                "original": "Why does the shop close so early?",
+                "translate": "Почему магазин закрывается так рано?",
+                "isActive": true
+            },
+            {
+                "id": 15,
+                "original": "Why does it take so long to get there?",
+                "translate": "Почему туда так долго добираться?",
+                "isActive": true
+            },
+            {
+                "id": 16,
+                "original": "Why doesn't he take a taxi?",
+                "translate": "Почему бы ему не взять такси?",
+                "isActive": true
+            },
+            {
+                "id": 17,
+                "original": "Why doesn't she call her mum?",
+                "translate": "Почему бы ей не позвонить маме?",
+                "isActive": true
+            },
+            {
+                "id": 18,
+                "original": "Why doesn't your sister come with us?",
+                "translate": "Почему бы твоей сестре не пойти с нами?",
+                "isActive": true
+            },
+            {
+                "id": 19,
+                "original": "Why doesn't he drink coffee in the morning?",
+                "translate": "Почему он не пьёт кофе по утрам?",
+                "isActive": true
+            },
+            {
+                "id": 20,
+                "original": "Why doesn't this computer turn on?",
+                "translate": "Почему этот компьютер не включается?",
                 "isActive": true
             }
         ]
