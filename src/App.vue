@@ -14,45 +14,55 @@
       <li class='app__nav-item app__nav-title'>
         Categories
       </li>
-      <template v-for='(item, key) in data.words'>
-        <template v-if='isGroup(item)'>
+      <template v-for='entry in sidebarEntries' :key='entry.key'>
+        <li class='app__nav-item app__nav-group app__nav-item--category'
+            v-if='entry.isFolder'
+            :class='{"app__nav-group--open": data.openGroups.includes(entry.key)}'
+            @click='toggleGroup(entry.key)'
+        >
+          <span><span class='app__nav-group-arrow'>▸</span>{{ `${entry.key} (${entry.count})` }}</span>
+        </li>
+        <template v-else-if='isGroup(entry.item)'>
           <li class='app__nav-item app__nav-group app__nav-item--category'
-              :class='{"app__nav-group--open": data.openGroups.includes(key)}'
-              @click='toggleGroup(key)'
+              :style='indent(entry.depth)'
+              :class='{"app__nav-group--open": data.openGroups.includes(entry.key)}'
+              @click='toggleGroup(entry.key)'
           >
-            <span><span class='app__nav-group-arrow'>▸</span>{{ key }}</span>
+            <span><span class='app__nav-group-arrow'>▸</span>{{ entry.key }}</span>
             <span class='app__nav-done'
-                  v-if='groupDone(key, item)'
-                  :class='`app__nav-done--${doneAge(groupDone(key, item).latest)}`'
-                  :title='groupDone(key, item).title'
-            >{{ groupDone(key, item).label }}</span>
+                  v-if='groupDone(entry.key, entry.item)'
+                  :class='`app__nav-done--${doneAge(groupDone(entry.key, entry.item).latest)}`'
+                  :title='groupDone(entry.key, entry.item).title'
+            >{{ groupDone(entry.key, entry.item).label }}</span>
           </li>
-          <template v-if='data.openGroups.includes(key)'>
+          <template v-if='data.openGroups.includes(entry.key)'>
             <li class='app__nav-item app__nav-item--nested app__nav-item--category'
-                :class='{"app__nav-item--active": data.activeCategoryWord === `${key} / ${group.title}`}'
-                v-for='group in item'
-                @click='changeActiveCategory(`${key} / ${group.title}`)'
+                :class='{"app__nav-item--active": data.activeCategoryWord === `${entry.key} / ${group.title}`}'
+                v-for='group in entry.item'
+                :style='indent(entry.depth + 1)'
+                @click='changeActiveCategory(`${entry.key} / ${group.title}`)'
             >
               <span>{{ `${group.title} (${activeOnly(group.items).length} сл.)` }}</span>
               <span class='app__nav-done'
-                    v-if='data.completed[`${key} / ${group.title}`]'
-                    :class='`app__nav-done--${doneAge(`${key} / ${group.title}`)}`'
-                    :title='doneTitle(`${key} / ${group.title}`)'
-              >{{ doneLabel(`${key} / ${group.title}`) }}</span>
+                    v-if='data.completed[`${entry.key} / ${group.title}`]'
+                    :class='`app__nav-done--${doneAge(`${entry.key} / ${group.title}`)}`'
+                    :title='doneTitle(`${entry.key} / ${group.title}`)'
+              >{{ doneLabel(`${entry.key} / ${group.title}`) }}</span>
             </li>
           </template>
         </template>
         <li class='app__nav-item app__nav-item--category'
             v-else
-            :class='{"app__nav-item--active": data.activeCategoryWord === key}'
-            @click='changeActiveCategory(key)'
+            :style='indent(entry.depth)'
+            :class='{"app__nav-item--active": data.activeCategoryWord === entry.key}'
+            @click='changeActiveCategory(entry.key)'
         >
-          <span>{{ `${key} (${wordsOf(item).length} сл.)` }}</span>
+          <span>{{ `${entry.key} (${wordsOf(entry.item).length} сл.)` }}</span>
           <span class='app__nav-done'
-                v-if='data.completed[key]'
-                :class='`app__nav-done--${doneAge(key)}`'
-                :title='doneTitle(key)'
-          >{{ doneLabel(key) }}</span>
+                v-if='data.completed[entry.key]'
+                :class='`app__nav-done--${doneAge(entry.key)}`'
+                :title='doneTitle(entry.key)'
+          >{{ doneLabel(entry.key) }}</span>
         </li>
       </template>
     </ul>
@@ -373,6 +383,24 @@ const descriptions = computed(() => {
   return result
 })
 
+// The sidebar puts every week_N inside one collapsible "weeks" folder, before the other categories
+const WEEKS_FOLDER = 'weeks'
+const isWeek = (key: string) => /^week_\d+$/.test(key)
+
+const sidebarEntries = computed(() => {
+  const entries = Object.entries(data.words)
+  const weeks = entries.filter(([key]) => isWeek(key))
+  const folderOpen = data.openGroups.includes(WEEKS_FOLDER)
+  return [
+    ...(weeks.length ? [{key: WEEKS_FOLDER, isFolder: true, count: weeks.length}] : []),
+    ...(folderOpen ? weeks.map(([key, item]) => ({key, item, depth: 1})) : []),
+    ...entries.filter(([key]) => !isWeek(key)).map(([key, item]) => ({key, item, depth: 0})),
+  ]
+})
+
+// Nested sidebar rows: 15px base padding plus 20px per level
+const indent = (depth: number) => depth ? {paddingLeft: `${15 + depth * 20}px`} : null
+
 const toggleGroup = function (key: string) {
   data.openGroups = data.openGroups.includes(key)
     ? data.openGroups.filter(item => item !== key)
@@ -383,6 +411,7 @@ const toggleGroup = function (key: string) {
 const openParentGroup = function (category: string) {
   const parent = category.split(' / ')[0]
   if (parent !== category && !data.openGroups.includes(parent)) data.openGroups.push(parent)
+  if (isWeek(parent) && !data.openGroups.includes(WEEKS_FOLDER)) data.openGroups.push(WEEKS_FOLDER)
 }
 
 const changeActiveCategory = function (val: string) {
