@@ -383,18 +383,29 @@ const descriptions = computed(() => {
   return result
 })
 
-// The sidebar puts every week_N inside one collapsible "weeks" folder, before the other categories
-const WEEKS_FOLDER = 'weeks'
-const isWeek = (key: string) => /^week_\d+$/.test(key)
+// Collapsible root folders in the sidebar, in this order, before the other categories;
+// the category keys stay the same, so saved progress isn't affected
+const FOLDERS = [
+  {name: '365.1-8', has: (key: string) => / weeks 1-8$/.test(key)},
+  {name: '365.9-12', has: (key: string) => / weeks 9-12$/.test(key)},
+  {name: '365.13-16', has: (key: string) => / weeks 13-16$/.test(key)},
+  {name: '365.17-20', has: (key: string) => / weeks 17-20$/.test(key)},
+  {name: 'weeks', has: (key: string) => /^week_\d+$/.test(key)},
+]
+const folderOf = (key: string) => FOLDERS.find(folder => folder.has(key))
 
 const sidebarEntries = computed(() => {
   const entries = Object.entries(data.words)
-  const weeks = entries.filter(([key]) => isWeek(key))
-  const folderOpen = data.openGroups.includes(WEEKS_FOLDER)
   return [
-    ...(weeks.length ? [{key: WEEKS_FOLDER, isFolder: true, count: weeks.length}] : []),
-    ...(folderOpen ? weeks.map(([key, item]) => ({key, item, depth: 1})) : []),
-    ...entries.filter(([key]) => !isWeek(key)).map(([key, item]) => ({key, item, depth: 0})),
+    ...FOLDERS.flatMap(folder => {
+      const inside = entries.filter(([key]) => folder.has(key))
+      if (!inside.length) return []
+      return [
+        {key: folder.name, isFolder: true, count: inside.length},
+        ...(data.openGroups.includes(folder.name) ? inside.map(([key, item]) => ({key, item, depth: 1})) : []),
+      ]
+    }),
+    ...entries.filter(([key]) => !folderOf(key)).map(([key, item]) => ({key, item, depth: 0})),
   ]
 })
 
@@ -411,7 +422,8 @@ const toggleGroup = function (key: string) {
 const openParentGroup = function (category: string) {
   const parent = category.split(' / ')[0]
   if (parent !== category && !data.openGroups.includes(parent)) data.openGroups.push(parent)
-  if (isWeek(parent) && !data.openGroups.includes(WEEKS_FOLDER)) data.openGroups.push(WEEKS_FOLDER)
+  const folder = folderOf(parent)
+  if (folder && !data.openGroups.includes(folder.name)) data.openGroups.push(folder.name)
 }
 
 const changeActiveCategory = function (val: string) {

@@ -1,0 +1,326 @@
+[
+    {
+        "id": 1,
+        "original": "She's crazy <b>about</b> him.",
+        "translate": "Она от него без ума.",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "original": "He cheated <b>on</b> his wife.",
+        "translate": "Он изменил жене.",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "original": "I fell <b>in</b> love <b>with</b> her.",
+        "translate": "Я влюбился в неё.",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "original": "We went <b>on</b> a date last night.",
+        "translate": "Вчера вечером мы ходили на свидание.",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "original": "He proposed <b>to</b> her in Paris.",
+        "translate": "Он сделал ей предложение в Париже.",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "original": "I'll meet you <b>at</b> the airport.",
+        "translate": "Встречу тебя в аэропорту.",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "original": "I left my phone <b>in</b> the car.",
+        "translate": "Я оставил телефон в машине.",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "original": "I read books <b>on</b> the train.",
+        "translate": "Я читаю книги в поезде.",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "original": "I'm <b>on</b> my way!",
+        "translate": "Я уже в пути!",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "original": "The train departs <b>from</b> platform 2.",
+        "translate": "Поезд отправляется со второй платформы.",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "original": "We were driving <b>at</b> 100 km per hour.",
+        "translate": "Мы ехали со скоростью 100 км/ч.",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "original": "I go to work <b>by</b> bus.",
+        "translate": "Я езжу на работу на автобусе.",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "original": "I go to school <b>on</b> foot.",
+        "translate": "Я хожу в школу пешком.",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "original": "The film starts <b>at</b> 7 o'clock.",
+        "translate": "Фильм начинается в 7 часов.",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "original": "I never eat <b>at</b> night.",
+        "translate": "Я никогда не ем ночью.",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "original": "Let's meet <b>at</b> noon.",
+        "translate": "Давай встретимся в полдень.",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "original": "What are you doing <b>at</b> the weekend?",
+        "translate": "Что ты делаешь на выходных?",
+        "isActive": true
+    },
+    {
+        "id": 18,
+        "original": "We visit my grandma <b>at</b> Christmas.",
+        "translate": "На Рождество мы навещаем бабушку.",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "original": "I drink coffee <b>in</b> the morning.",
+        "translate": "Утром я пью кофе.",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "original": "I'll be back <b>in</b> 20 minutes.",
+        "translate": "Я вернусь через 20 минут.",
+        "isActive": true
+    },
+    {
+        "id": 21,
+        "original": "My birthday is <b>in</b> March.",
+        "translate": "Мой день рождения в марте.",
+        "isActive": true
+    },
+    {
+        "id": 22,
+        "original": "We go to the sea <b>in</b> summer.",
+        "translate": "Летом мы ездим на море.",
+        "isActive": true
+    },
+    {
+        "id": 23,
+        "original": "I was born <b>in</b> 2005.",
+        "translate": "Я родился в 2005 году.",
+        "isActive": true
+    },
+    {
+        "id": 24,
+        "original": "This song was popular <b>in</b> the 80s.",
+        "translate": "Эта песня была популярна в 80-х.",
+        "isActive": true
+    },
+    {
+        "id": 25,
+        "original": "We live <b>in</b> the 21st century.",
+        "translate": "Мы живём в 21 веке.",
+        "isActive": true
+    },
+    {
+        "id": 26,
+        "original": "See you <b>on</b> Monday!",
+        "translate": "Увидимся в понедельник!",
+        "isActive": true
+    },
+    {
+        "id": 27,
+        "original": "Are you free <b>on</b> Friday evening?",
+        "translate": "Ты свободен в пятницу вечером?",
+        "isActive": true
+    },
+    {
+        "id": 28,
+        "original": "The wedding is <b>on</b> the 5th of July.",
+        "translate": "Свадьба 5 июля.",
+        "isActive": true
+    },
+    {
+        "id": 29,
+        "original": "We have a party <b>on</b> New Year's Eve.",
+        "translate": "В канун Нового года у нас вечеринка.",
+        "isActive": true
+    },
+    {
+        "id": 30,
+        "original": "The kids are excited <b>about</b> the trip.",
+        "translate": "Дети в предвкушении поездки.",
+        "isActive": true
+    },
+    {
+        "id": 31,
+        "original": "Are you familiar <b>with</b> this program?",
+        "translate": "Ты знаком с этой программой?",
+        "isActive": true
+    },
+    {
+        "id": 32,
+        "original": "I'm grateful <b>to</b> you <b>for</b> your help.",
+        "translate": "Я благодарен тебе за помощь.",
+        "isActive": true
+    },
+    {
+        "id": 33,
+        "original": "I'm not keen <b>on</b> football.",
+        "translate": "Я не очень люблю футбол.",
+        "isActive": true
+    },
+    {
+        "id": 34,
+        "original": "This film isn't suitable <b>for</b> children.",
+        "translate": "Этот фильм не подходит для детей.",
+        "isActive": true
+    },
+    {
+        "id": 35,
+        "original": "It started to rain, so we turned <b>back</b>.",
+        "translate": "Пошёл дождь, и мы повернули назад.",
+        "isActive": true
+    },
+    {
+        "id": 36,
+        "original": "The caterpillar turned <b>into</b> a butterfly.",
+        "translate": "Гусеница превратилась в бабочку.",
+        "isActive": true
+    },
+    {
+        "id": 37,
+        "original": "The test turned <b>out</b> to be easy.",
+        "translate": "Тест оказался лёгким.",
+        "isActive": true
+    },
+    {
+        "id": 38,
+        "original": "You can always turn <b>to</b> me.",
+        "translate": "Ты всегда можешь обратиться ко мне.",
+        "isActive": true
+    },
+    {
+        "id": 39,
+        "original": "He asked her <b>out</b>.",
+        "translate": "Он пригласил её на свидание.",
+        "isActive": true
+    },
+    {
+        "id": 40,
+        "original": "We checked <b>in</b> at two o'clock.",
+        "translate": "Мы заселились в два часа.",
+        "isActive": true
+    },
+    {
+        "id": 41,
+        "original": "We have to check <b>out</b> by noon.",
+        "translate": "Нам нужно выселиться до полудня.",
+        "isActive": true
+    },
+    {
+        "id": 42,
+        "original": "Cheer <b>up</b>! It's not so bad.",
+        "translate": "Не унывай! Всё не так плохо.",
+        "isActive": true
+    },
+    {
+        "id": 43,
+        "original": "I found <b>out</b> the truth.",
+        "translate": "Я узнал правду.",
+        "isActive": true
+    },
+    {
+        "id": 44,
+        "original": "I signed <b>up for</b> a yoga class.",
+        "translate": "Я записался на йогу.",
+        "isActive": true
+    },
+    {
+        "id": 45,
+        "original": "He made <b>up</b> an excuse.",
+        "translate": "Он выдумал отговорку.",
+        "isActive": true
+    },
+    {
+        "id": 46,
+        "original": "Have you made <b>up</b> with your sister?",
+        "translate": "Ты помирился с сестрой?",
+        "isActive": true
+    },
+    {
+        "id": 47,
+        "original": "I'll make <b>up for</b> it, I promise.",
+        "translate": "Я заглажу вину, обещаю.",
+        "isActive": true
+    },
+    {
+        "id": 48,
+        "original": "I can't make <b>up</b> my mind.",
+        "translate": "Я не могу решиться.",
+        "isActive": true
+    },
+    {
+        "id": 49,
+        "original": "Carry <b>on</b>, I'm listening.",
+        "translate": "Продолжай, я слушаю.",
+        "isActive": true
+    },
+    {
+        "id": 50,
+        "original": "They carried <b>out</b> a survey.",
+        "translate": "Они провели опрос.",
+        "isActive": true
+    },
+    {
+        "id": 51,
+        "original": "Pick <b>out</b> a dress you like.",
+        "translate": "Выбери платье, которое тебе нравится.",
+        "isActive": true
+    },
+    {
+        "id": 52,
+        "original": "I'll pick you <b>up</b> at eight.",
+        "translate": "Я заеду за тобой в восемь.",
+        "isActive": true
+    },
+    {
+        "id": 53,
+        "original": "Don't tell <b>on</b> me!",
+        "translate": "Не ябедничай на меня!",
+        "isActive": true
+    },
+    {
+        "id": 54,
+        "original": "Mum told me <b>off</b> for being late.",
+        "translate": "Мама отругала меня за опоздание.",
+        "isActive": true
+    }
+]

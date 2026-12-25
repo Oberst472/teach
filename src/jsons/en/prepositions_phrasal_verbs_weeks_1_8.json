@@ -1,0 +1,470 @@
+[
+    {
+        "id": 1,
+        "original": "I never argue <b>with</b> my sister.",
+        "translate": "Я никогда не ссорюсь с сестрой.",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "original": "I get <b>on</b> well <b>with</b> my neighbours.",
+        "translate": "Я хорошо лажу с соседями.",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "original": "I have a lot <b>in</b> common <b>with</b> him.",
+        "translate": "У меня с ним много общего.",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "original": "She lives <b>with</b> her parents.",
+        "translate": "Она живёт с родителями.",
+        "isActive": false
+    },
+    {
+        "id": 5,
+        "original": "You look <b>like</b> your mum.",
+        "translate": "Ты похож на маму.",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "original": "Who takes care <b>of</b> your dog?",
+        "translate": "Кто присматривает за твоей собакой?",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "original": "I agree <b>with</b> you.",
+        "translate": "Я с тобой согласен.",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "original": "He asked <b>about</b> your job.",
+        "translate": "Он спрашивал о твоей работе.",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "original": "Can I ask <b>for</b> some help?",
+        "translate": "Можно попросить о помощи?",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "original": "This bag belongs <b>to</b> me.",
+        "translate": "Эта сумка принадлежит мне.",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "original": "It depends <b>on</b> the weather.",
+        "translate": "Это зависит от погоды.",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "original": "He has a good sense <b>of</b> humour.",
+        "translate": "У него хорошее чувство юмора.",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "original": "Don't talk about me <b>behind</b> my back.",
+        "translate": "Не говори обо мне за моей спиной.",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "original": "Everyone laughed <b>at</b> his joke.",
+        "translate": "Все смеялись над его шуткой.",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "original": "I like listening <b>to</b> music.",
+        "translate": "Я люблю слушать музыку.",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "original": "I'll pay <b>for</b> the coffee.",
+        "translate": "Я заплачу за кофе.",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "original": "I often think <b>about</b> you.",
+        "translate": "Я часто думаю о тебе.",
+        "isActive": false
+    },
+    {
+        "id": 18,
+        "original": "She's afraid <b>of</b> spiders.",
+        "translate": "Она боится пауков.",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "original": "Don't talk to him, he's <b>in</b> a mood.",
+        "translate": "Не говори с ним, он не в духе.",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "original": "I'm nervous <b>about</b> the exam.",
+        "translate": "Я нервничаю из-за экзамена.",
+        "isActive": true
+    },
+    {
+        "id": 21,
+        "original": "We are proud <b>of</b> you.",
+        "translate": "Мы гордимся тобой.",
+        "isActive": true
+    },
+    {
+        "id": 22,
+        "original": "I was shocked <b>by</b> the news.",
+        "translate": "Я был шокирован новостями.",
+        "isActive": true
+    },
+    {
+        "id": 23,
+        "original": "Don't worry <b>about</b> me.",
+        "translate": "Не беспокойся обо мне.",
+        "isActive": false
+    },
+    {
+        "id": 24,
+        "original": "I'll have tea instead <b>of</b> coffee.",
+        "translate": "Я буду чай вместо кофе.",
+        "isActive": true
+    },
+    {
+        "id": 25,
+        "original": "I apologised <b>to</b> her <b>for</b> being late.",
+        "translate": "Я извинился перед ней за опоздание.",
+        "isActive": true
+    },
+    {
+        "id": 26,
+        "original": "Let's begin <b>with</b> a short test.",
+        "translate": "Давайте начнём с короткого теста.",
+        "isActive": true
+    },
+    {
+        "id": 27,
+        "original": "He always complains <b>about</b> the food.",
+        "translate": "Он всегда жалуется на еду.",
+        "isActive": true
+    },
+    {
+        "id": 28,
+        "original": "I took part <b>in</b> the competition.",
+        "translate": "Я принял участие в соревновании.",
+        "isActive": true
+    },
+    {
+        "id": 29,
+        "original": "She works <b>as</b> a nurse.",
+        "translate": "Она работает медсестрой.",
+        "isActive": true
+    },
+    {
+        "id": 30,
+        "original": "He works <b>at</b> Google.",
+        "translate": "Он работает в Google.",
+        "isActive": true
+    },
+    {
+        "id": 31,
+        "original": "I work <b>for</b> a big company.",
+        "translate": "Я работаю на большую компанию.",
+        "isActive": true
+    },
+    {
+        "id": 32,
+        "original": "My sister works <b>in</b> a library.",
+        "translate": "Моя сестра работает в библиотеке.",
+        "isActive": true
+    },
+    {
+        "id": 33,
+        "original": "I'm working <b>on</b> a new project.",
+        "translate": "Я работаю над новым проектом.",
+        "isActive": true
+    },
+    {
+        "id": 34,
+        "original": "It's five degrees <b>below</b> zero.",
+        "translate": "Пять градусов ниже нуля.",
+        "isActive": true
+    },
+    {
+        "id": 35,
+        "original": "What's the weather <b>like</b> today?",
+        "translate": "Какая сегодня погода?",
+        "isActive": true
+    },
+    {
+        "id": 36,
+        "original": "There isn't a cloud <b>in</b> the sky.",
+        "translate": "На небе ни облачка.",
+        "isActive": true
+    },
+    {
+        "id": 37,
+        "original": "We lay <b>in</b> the sun all day.",
+        "translate": "Мы весь день лежали на солнце.",
+        "isActive": true
+    },
+    {
+        "id": 38,
+        "original": "It's pouring <b>with</b> rain.",
+        "translate": "Льёт как из ведра.",
+        "isActive": true
+    },
+    {
+        "id": 39,
+        "original": "Turn <b>on</b> the light, please.",
+        "translate": "Включи свет, пожалуйста.",
+        "isActive": true
+    },
+    {
+        "id": 40,
+        "original": "Don't forget to turn <b>off</b> the TV.",
+        "translate": "Не забудь выключить телевизор.",
+        "isActive": true
+    },
+    {
+        "id": 41,
+        "original": "Can you turn <b>down</b> the music?",
+        "translate": "Можешь сделать музыку тише?",
+        "isActive": true
+    },
+    {
+        "id": 42,
+        "original": "She turned <b>down</b> the job offer.",
+        "translate": "Она отклонила предложение о работе.",
+        "isActive": true
+    },
+    {
+        "id": 43,
+        "original": "Turn <b>up</b> the volume!",
+        "translate": "Сделай погромче!",
+        "isActive": true
+    },
+    {
+        "id": 44,
+        "original": "He turned <b>up</b> an hour late.",
+        "translate": "Он появился с опозданием на час.",
+        "isActive": true
+    },
+    {
+        "id": 45,
+        "original": "Turn <b>around</b> and look at me.",
+        "translate": "Повернись и посмотри на меня.",
+        "isActive": true
+    },
+    {
+        "id": 46,
+        "original": "She moved <b>in</b> with her boyfriend.",
+        "translate": "Она переехала к своему парню.",
+        "isActive": true
+    },
+    {
+        "id": 47,
+        "original": "It's time to move <b>on</b>.",
+        "translate": "Пора жить дальше.",
+        "isActive": true
+    },
+    {
+        "id": 48,
+        "original": "Let's move <b>on to</b> the next question.",
+        "translate": "Давайте перейдём к следующему вопросу.",
+        "isActive": true
+    },
+    {
+        "id": 49,
+        "original": "We're moving <b>out</b> next month.",
+        "translate": "Мы съезжаем в следующем месяце.",
+        "isActive": true
+    },
+    {
+        "id": 50,
+        "original": "Can you move <b>over</b> a bit?",
+        "translate": "Можешь немного подвинуться?",
+        "isActive": true
+    },
+    {
+        "id": 51,
+        "original": "Look <b>at</b> this photo!",
+        "translate": "Посмотри на эту фотографию!",
+        "isActive": true
+    },
+    {
+        "id": 52,
+        "original": "I'm looking <b>for</b> my keys.",
+        "translate": "Я ищу ключи.",
+        "isActive": true
+    },
+    {
+        "id": 53,
+        "original": "Can you look <b>after</b> my cat?",
+        "translate": "Можешь присмотреть за моей кошкой?",
+        "isActive": true
+    },
+    {
+        "id": 54,
+        "original": "We just looked <b>around</b> the shop.",
+        "translate": "Мы просто осмотрелись в магазине.",
+        "isActive": true
+    },
+    {
+        "id": 55,
+        "original": "Look <b>up</b> this word in a dictionary.",
+        "translate": "Посмотри это слово в словаре.",
+        "isActive": true
+    },
+    {
+        "id": 56,
+        "original": "Calm <b>down</b>, it's not a problem.",
+        "translate": "Успокойся, это не проблема.",
+        "isActive": true
+    },
+    {
+        "id": 57,
+        "original": "We need to speed <b>up</b>.",
+        "translate": "Нам нужно ускориться.",
+        "isActive": true
+    },
+    {
+        "id": 58,
+        "original": "Can you print <b>out</b> the tickets?",
+        "translate": "Можешь распечатать билеты?",
+        "isActive": true
+    },
+    {
+        "id": 59,
+        "original": "Slow <b>down</b>, you're driving too fast!",
+        "translate": "Сбавь скорость, ты едешь слишком быстро!",
+        "isActive": true
+    },
+    {
+        "id": 60,
+        "original": "Always warm <b>up</b> before running.",
+        "translate": "Всегда разминайся перед бегом.",
+        "isActive": true
+    },
+    {
+        "id": 61,
+        "original": "Two pizzas to take <b>away</b>, please.",
+        "translate": "Две пиццы навынос, пожалуйста.",
+        "isActive": true
+    },
+    {
+        "id": 62,
+        "original": "Take <b>down</b> my phone number.",
+        "translate": "Запиши мой номер телефона.",
+        "isActive": true
+    },
+    {
+        "id": 63,
+        "original": "Take <b>off</b> your shoes, please.",
+        "translate": "Сними обувь, пожалуйста.",
+        "isActive": true
+    },
+    {
+        "id": 64,
+        "original": "He took her <b>out</b> to dinner.",
+        "translate": "Он сводил её на ужин.",
+        "isActive": true
+    },
+    {
+        "id": 65,
+        "original": "She took her phone <b>out of</b> her bag.",
+        "translate": "Она достала телефон из сумки.",
+        "isActive": true
+    },
+    {
+        "id": 66,
+        "original": "Put your toys <b>away</b>!",
+        "translate": "Убери свои игрушки!",
+        "isActive": true
+    },
+    {
+        "id": 67,
+        "original": "Let's put <b>off</b> the meeting until Monday.",
+        "translate": "Давай перенесём встречу на понедельник.",
+        "isActive": true
+    },
+    {
+        "id": 68,
+        "original": "Put <b>on</b> your coat, it's cold.",
+        "translate": "Надень пальто, холодно.",
+        "isActive": true
+    },
+    {
+        "id": 69,
+        "original": "Please put <b>out</b> your cigarette.",
+        "translate": "Пожалуйста, потушите сигарету.",
+        "isActive": true
+    },
+    {
+        "id": 70,
+        "original": "Put <b>down</b> your pens.",
+        "translate": "Положите ручки.",
+        "isActive": true
+    },
+    {
+        "id": 71,
+        "original": "Put the milk <b>into</b> the fridge.",
+        "translate": "Поставь молоко в холодильник.",
+        "isActive": true
+    },
+    {
+        "id": 72,
+        "original": "Go <b>away</b>, I'm busy!",
+        "translate": "Уходи, я занят!",
+        "isActive": true
+    },
+    {
+        "id": 73,
+        "original": "The pain went <b>away</b>.",
+        "translate": "Боль прошла.",
+        "isActive": true
+    },
+    {
+        "id": 74,
+        "original": "Let's go <b>through</b> the report.",
+        "translate": "Давай просмотрим отчёт.",
+        "isActive": true
+    },
+    {
+        "id": 75,
+        "original": "My alarm went <b>off</b> at six.",
+        "translate": "Мой будильник прозвенел в шесть.",
+        "isActive": true
+    },
+    {
+        "id": 76,
+        "original": "The milk has gone <b>off</b>.",
+        "translate": "Молоко испортилось.",
+        "isActive": true
+    },
+    {
+        "id": 77,
+        "original": "What's going <b>on</b>?",
+        "translate": "Что происходит?",
+        "isActive": true
+    },
+    {
+        "id": 78,
+        "original": "Let's go <b>on to</b> the next topic.",
+        "translate": "Давайте перейдём к следующей теме.",
+        "isActive": true
+    }
+]

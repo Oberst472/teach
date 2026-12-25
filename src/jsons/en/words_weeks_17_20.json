@@ -1,0 +1,794 @@
+[
+    {
+        "id": 1,
+        "original": "relationship",
+        "translate": "отношения",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "original": "girlfriend",
+        "translate": "девушка (подруга)",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "original": "boyfriend",
+        "translate": "парень (друг)",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "original": "fiancée",
+        "translate": "невеста (до свадьбы)",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "original": "fiancé",
+        "translate": "жених (до свадьбы)",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "original": "bride",
+        "translate": "невеста (на свадьбе)",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "original": "groom",
+        "translate": "жених (на свадьбе)",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "original": "bridesmaid",
+        "translate": "подружка невесты",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "original": "maid of honour",
+        "translate": "главная подружка невесты, свидетельница",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "original": "best man",
+        "translate": "шафер, свидетель",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "original": "hen party/night",
+        "translate": "девичник",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "original": "stag party/night",
+        "translate": "мальчишник",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "original": "wedding",
+        "translate": "свадьба",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "original": "wedding reception",
+        "translate": "свадебный банкет",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "original": "wife",
+        "translate": "жена",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "original": "husband",
+        "translate": "муж",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "original": "honeymoon",
+        "translate": "медовый месяц, свадебное путешествие",
+        "isActive": true
+    },
+    {
+        "id": 18,
+        "original": "to fancy sb",
+        "translate": "запасть на кого-то, нравиться",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "original": "to go out with sb / see sb",
+        "translate": "встречаться с кем-то",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "original": "to kiss sb",
+        "translate": "поцеловать кого-то",
+        "isActive": true
+    },
+    {
+        "id": 21,
+        "original": "to hug sb",
+        "translate": "обнять кого-то",
+        "isActive": true
+    },
+    {
+        "id": 22,
+        "original": "to love sb",
+        "translate": "любить кого-то",
+        "isActive": true
+    },
+    {
+        "id": 23,
+        "original": "to trust sb",
+        "translate": "доверять кому-то",
+        "isActive": true
+    },
+    {
+        "id": 24,
+        "original": "to get engaged (to sb)",
+        "translate": "обручиться (с кем-то)",
+        "isActive": true
+    },
+    {
+        "id": 25,
+        "original": "to get married",
+        "translate": "выйти замуж / жениться",
+        "isActive": true
+    },
+    {
+        "id": 26,
+        "original": "to break up / split up (with sb)",
+        "translate": "расстаться (с кем-то)",
+        "isActive": true
+    },
+    {
+        "id": 27,
+        "original": "to get divorced",
+        "translate": "развестись",
+        "isActive": true
+    },
+    {
+        "id": 28,
+        "original": "to get custody of the children",
+        "translate": "получить опеку над детьми",
+        "isActive": true
+    },
+    {
+        "id": 1,
+        "original": "bicycle/bike",
+        "translate": "велосипед",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "original": "boat",
+        "translate": "лодка",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "original": "bus",
+        "translate": "автобус",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "original": "car",
+        "translate": "машина, автомобиль",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "original": "coach",
+        "translate": "междугородний автобус",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "original": "ferry",
+        "translate": "паром",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "original": "lorry",
+        "translate": "грузовик",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "original": "motorcycle/motorbike",
+        "translate": "мотоцикл",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "original": "(air)plane",
+        "translate": "самолёт",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "original": "ship",
+        "translate": "корабль",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "original": "train",
+        "translate": "поезд",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "original": "tram",
+        "translate": "трамвай",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "original": "arrivals (to arrive)",
+        "translate": "прилёт, зона прилёта (прибывать)",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "original": "departures (to depart)",
+        "translate": "вылет, зона вылета (отправляться)",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "original": "boarding pass/card",
+        "translate": "посадочный талон",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "original": "gate",
+        "translate": "выход на посадку (в аэропорту)",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "original": "baggage (re)claim area",
+        "translate": "зона выдачи багажа",
+        "isActive": true
+    },
+    {
+        "id": 18,
+        "original": "direct flight",
+        "translate": "прямой рейс",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "original": "delayed",
+        "translate": "задержанный",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "original": "cancelled",
+        "translate": "отменённый",
+        "isActive": true
+    },
+    {
+        "id": 21,
+        "original": "railway station",
+        "translate": "железнодорожный вокзал",
+        "isActive": true
+    },
+    {
+        "id": 22,
+        "original": "platform",
+        "translate": "платформа, перрон",
+        "isActive": true
+    },
+    {
+        "id": 23,
+        "original": "compartment",
+        "translate": "купе",
+        "isActive": true
+    },
+    {
+        "id": 24,
+        "original": "ticket office",
+        "translate": "билетная касса",
+        "isActive": true
+    },
+    {
+        "id": 25,
+        "original": "return ticket / round-trip ticket (≠ one way ticket)",
+        "translate": "билет туда и обратно (≠ билет в одну сторону)",
+        "isActive": true
+    },
+    {
+        "id": 26,
+        "original": "timetable",
+        "translate": "расписание",
+        "isActive": true
+    },
+    {
+        "id": 27,
+        "original": "motorway/highway",
+        "translate": "автомагистраль, шоссе",
+        "isActive": true
+    },
+    {
+        "id": 28,
+        "original": "petrol/gas station",
+        "translate": "заправка, АЗС",
+        "isActive": true
+    },
+    {
+        "id": 29,
+        "original": "directions",
+        "translate": "указания, как пройти/проехать",
+        "isActive": true
+    },
+    {
+        "id": 30,
+        "original": "travel agency",
+        "translate": "туристическое агентство",
+        "isActive": true
+    },
+    {
+        "id": 31,
+        "original": "to travel",
+        "translate": "путешествовать",
+        "isActive": true
+    },
+    {
+        "id": 32,
+        "original": "to set off/out",
+        "translate": "отправляться в путь",
+        "isActive": true
+    },
+    {
+        "id": 33,
+        "original": "to take off",
+        "translate": "взлетать (о самолёте)",
+        "isActive": true
+    },
+    {
+        "id": 34,
+        "original": "to fly",
+        "translate": "летать, лететь",
+        "isActive": true
+    },
+    {
+        "id": 35,
+        "original": "to take a taxi",
+        "translate": "взять такси",
+        "isActive": true
+    },
+    {
+        "id": 36,
+        "original": "to catch (e.g. a bus)",
+        "translate": "успеть на (например, автобус)",
+        "isActive": true
+    },
+    {
+        "id": 37,
+        "original": "to miss (e.g. a bus)",
+        "translate": "опоздать на, не успеть (например, на автобус)",
+        "isActive": true
+    },
+    {
+        "id": 38,
+        "original": "to fasten one's seat belt (to belt up, to buckle up)",
+        "translate": "пристегнуть ремень безопасности",
+        "isActive": true
+    },
+    {
+        "id": 39,
+        "original": "to change",
+        "translate": "делать пересадку",
+        "isActive": true
+    },
+    {
+        "id": 40,
+        "original": "to fill up the car / tank up",
+        "translate": "заправить машину",
+        "isActive": true
+    },
+    {
+        "id": 1,
+        "original": "absolutely",
+        "translate": "абсолютно, совершенно",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "original": "actually",
+        "translate": "на самом деле, вообще-то",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "original": "certainly",
+        "translate": "конечно, безусловно",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "original": "completely",
+        "translate": "полностью, совершенно",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "original": "easily",
+        "translate": "легко, без труда",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "original": "especially",
+        "translate": "особенно",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "original": "even",
+        "translate": "даже",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "original": "except (for)",
+        "translate": "кроме, за исключением",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "original": "extremely",
+        "translate": "чрезвычайно, крайне",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "original": "finally",
+        "translate": "наконец, в конце концов",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "original": "hard",
+        "translate": "усердно, тяжело",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "original": "hardly",
+        "translate": "едва, почти не (I can hardly hear you — Я тебя едва слышу)",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "original": "hopefully",
+        "translate": "надеюсь, будем надеяться",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "original": "immediately",
+        "translate": "немедленно",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "original": "kindly",
+        "translate": "любезно, вежливо",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "original": "madly",
+        "translate": "безумно",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "original": "nearly",
+        "translate": "почти",
+        "isActive": true
+    },
+    {
+        "id": 18,
+        "original": "particularly",
+        "translate": "особенно, в частности",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "original": "probably",
+        "translate": "вероятно",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "original": "quickly",
+        "translate": "быстро",
+        "isActive": true
+    },
+    {
+        "id": 21,
+        "original": "quite",
+        "translate": "довольно, вполне",
+        "isActive": true
+    },
+    {
+        "id": 22,
+        "original": "recently",
+        "translate": "недавно",
+        "isActive": true
+    },
+    {
+        "id": 23,
+        "original": "shortly",
+        "translate": "вскоре",
+        "isActive": true
+    },
+    {
+        "id": 24,
+        "original": "slightly",
+        "translate": "слегка, немного",
+        "isActive": true
+    },
+    {
+        "id": 25,
+        "original": "slowly",
+        "translate": "медленно",
+        "isActive": true
+    },
+    {
+        "id": 26,
+        "original": "unfortunately",
+        "translate": "к сожалению",
+        "isActive": true
+    },
+    {
+        "id": 1,
+        "original": "long",
+        "translate": "длинный",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "original": "length",
+        "translate": "длина",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "original": "high/tall",
+        "translate": "высокий",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "original": "height",
+        "translate": "высота",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "original": "wide",
+        "translate": "широкий",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "original": "width",
+        "translate": "ширина",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "original": "deep",
+        "translate": "глубокий",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "original": "depth",
+        "translate": "глубина",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "original": "How wide/deep is…",
+        "translate": "Какой ширины/глубины…",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "original": "large/huge/enormous",
+        "translate": "большой, огромный",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "original": "vast",
+        "translate": "обширный",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "original": "small",
+        "translate": "маленький",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "original": "tiny",
+        "translate": "крошечный",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "original": "narrow",
+        "translate": "узкий",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "original": "short",
+        "translate": "короткий, низкий",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "original": "low",
+        "translate": "низкий",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "original": "shallow",
+        "translate": "мелкий, неглубокий",
+        "isActive": true
+    },
+    {
+        "id": 18,
+        "original": "thin",
+        "translate": "тонкий",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "original": "thick",
+        "translate": "толстый",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "original": "vertical",
+        "translate": "вертикальный",
+        "isActive": true
+    },
+    {
+        "id": 21,
+        "original": "horizontal",
+        "translate": "горизонтальный",
+        "isActive": true
+    },
+    {
+        "id": 22,
+        "original": "diagonal",
+        "translate": "диагональный",
+        "isActive": true
+    },
+    {
+        "id": 23,
+        "original": "parallel",
+        "translate": "параллельный",
+        "isActive": true
+    },
+    {
+        "id": 24,
+        "original": "square",
+        "translate": "квадрат, квадратный",
+        "isActive": true
+    },
+    {
+        "id": 25,
+        "original": "rectangle",
+        "translate": "прямоугольник",
+        "isActive": true
+    },
+    {
+        "id": 26,
+        "original": "rectangular",
+        "translate": "прямоугольный",
+        "isActive": true
+    },
+    {
+        "id": 27,
+        "original": "triangle",
+        "translate": "треугольник",
+        "isActive": true
+    },
+    {
+        "id": 28,
+        "original": "triangular",
+        "translate": "треугольный",
+        "isActive": true
+    },
+    {
+        "id": 29,
+        "original": "cube",
+        "translate": "куб, кубик",
+        "isActive": true
+    },
+    {
+        "id": 30,
+        "original": "circle",
+        "translate": "круг",
+        "isActive": true
+    },
+    {
+        "id": 31,
+        "original": "circular/round",
+        "translate": "круглый",
+        "isActive": true
+    },
+    {
+        "id": 32,
+        "original": "semi-circle",
+        "translate": "полукруг",
+        "isActive": true
+    },
+    {
+        "id": 33,
+        "original": "semi-circular",
+        "translate": "полукруглый",
+        "isActive": true
+    },
+    {
+        "id": 34,
+        "original": "oval",
+        "translate": "овал, овальный",
+        "isActive": true
+    },
+    {
+        "id": 35,
+        "original": "sphere",
+        "translate": "шар, сфера",
+        "isActive": true
+    },
+    {
+        "id": 36,
+        "original": "three-dimensional",
+        "translate": "трёхмерный",
+        "isActive": true
+    },
+    {
+        "id": 37,
+        "original": "egg/heart/pear/star…-shaped",
+        "translate": "в форме яйца/сердца/груши/звезды…",
+        "isActive": true
+    },
+    {
+        "id": 38,
+        "original": "angle",
+        "translate": "угол",
+        "isActive": true
+    }
+]

@@ -1,0 +1,662 @@
+[
+    {
+        "id": 1,
+        "original": "amazing",
+        "translate": "удивительный, потрясающий",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "original": "awful",
+        "translate": "ужасный",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "original": "devastated",
+        "translate": "опустошённый, убитый горем",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "original": "enormous",
+        "translate": "огромный",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "original": "filthy",
+        "translate": "очень грязный",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "original": "furious",
+        "translate": "разъярённый, в бешенстве",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "original": "gorgeous",
+        "translate": "великолепный, ослепительный",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "original": "hilarious",
+        "translate": "уморительный, очень смешной",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "original": "starving",
+        "translate": "очень голодный",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "original": "terrified",
+        "translate": "напуганный до ужаса",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "original": "thrilled",
+        "translate": "в восторге, взволнованный",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "original": "tiny",
+        "translate": "крошечный",
+        "isActive": true
+    },
+    {
+        "id": 1,
+        "original": "action-packed",
+        "translate": "насыщенный действием, динамичный",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "original": "boring",
+        "translate": "скучный",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "original": "catchy",
+        "translate": "цепляющий, легко запоминающийся",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "original": "complex",
+        "translate": "сложный, многоплановый",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "original": "dull",
+        "translate": "скучный, унылый",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "original": "enjoyable",
+        "translate": "приятный",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "original": "entertaining",
+        "translate": "занимательный, развлекательный",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "original": "far-fetched",
+        "translate": "надуманный, неправдоподобный",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "original": "fascinating",
+        "translate": "увлекательный, захватывающий",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "original": "funny",
+        "translate": "смешной",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "original": "gripping",
+        "translate": "захватывающий, увлекательный",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "original": "heartbreaking",
+        "translate": "душераздирающий",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "original": "humorous",
+        "translate": "юмористический",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "original": "interesting",
+        "translate": "интересный",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "original": "masterpiece",
+        "translate": "шедевр",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "original": "moving",
+        "translate": "трогательный",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "original": "overrated",
+        "translate": "переоценённый",
+        "isActive": true
+    },
+    {
+        "id": 18,
+        "original": "(un)predictable",
+        "translate": "(не)предсказуемый",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "original": "remarkable",
+        "translate": "выдающийся, замечательный",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "original": "surprising",
+        "translate": "удивительный, неожиданный",
+        "isActive": true
+    },
+    {
+        "id": 21,
+        "original": "thought-provoking",
+        "translate": "заставляющий задуматься",
+        "isActive": true
+    },
+    {
+        "id": 22,
+        "original": "weird",
+        "translate": "странный, чудной",
+        "isActive": true
+    },
+    {
+        "id": 1,
+        "original": "nursery (school) / kindergarten",
+        "translate": "детский сад",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "original": "primary school",
+        "translate": "начальная школа",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "original": "secondary/high school",
+        "translate": "средняя школа, старшая школа",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "original": "state school",
+        "translate": "государственная школа",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "original": "vocational school",
+        "translate": "профессиональное училище",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "original": "technical school/college",
+        "translate": "техникум",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "original": "boarding school",
+        "translate": "школа-интернат",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "original": "head teacher/master",
+        "translate": "директор (школы)",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "original": "deputy head",
+        "translate": "заместитель директора",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "original": "form teacher",
+        "translate": "классный руководитель",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "original": "strict",
+        "translate": "строгий, требовательный",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "original": "term",
+        "translate": "семестр, четверть",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "original": "art",
+        "translate": "изобразительное искусство",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "original": "biology",
+        "translate": "биология",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "original": "chemistry",
+        "translate": "химия",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "original": "economics",
+        "translate": "экономика",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "original": "geography",
+        "translate": "география",
+        "isActive": true
+    },
+    {
+        "id": 18,
+        "original": "history",
+        "translate": "история",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "original": "IT (information technology)",
+        "translate": "информатика",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "original": "maths",
+        "translate": "математика",
+        "isActive": true
+    },
+    {
+        "id": 21,
+        "original": "music",
+        "translate": "музыка",
+        "isActive": true
+    },
+    {
+        "id": 22,
+        "original": "PE (physical education)",
+        "translate": "физкультура",
+        "isActive": true
+    },
+    {
+        "id": 23,
+        "original": "physics",
+        "translate": "физика",
+        "isActive": true
+    },
+    {
+        "id": 24,
+        "original": "RE (religious education)",
+        "translate": "религиоведение, закон Божий",
+        "isActive": true
+    },
+    {
+        "id": 25,
+        "original": "classes",
+        "translate": "занятия",
+        "isActive": true
+    },
+    {
+        "id": 26,
+        "original": "deadline",
+        "translate": "крайний срок",
+        "isActive": true
+    },
+    {
+        "id": 27,
+        "original": "finals",
+        "translate": "выпускные экзамены",
+        "isActive": true
+    },
+    {
+        "id": 28,
+        "original": "grade/mark",
+        "translate": "оценка",
+        "isActive": true
+    },
+    {
+        "id": 29,
+        "original": "scholarship",
+        "translate": "стипендия",
+        "isActive": true
+    },
+    {
+        "id": 30,
+        "original": "uniform",
+        "translate": "школьная форма",
+        "isActive": true
+    },
+    {
+        "id": 31,
+        "original": "gap year",
+        "translate": "год перерыва (например, перед поступлением в вуз)",
+        "isActive": true
+    },
+    {
+        "id": 32,
+        "original": "faculty",
+        "translate": "факультет",
+        "isActive": true
+    },
+    {
+        "id": 33,
+        "original": "graduate",
+        "translate": "выпускник",
+        "isActive": true
+    },
+    {
+        "id": 34,
+        "original": "postgraduate",
+        "translate": "аспирантский, последипломный",
+        "isActive": true
+    },
+    {
+        "id": 35,
+        "original": "bachelor's / master's / doctoral/PhD thesis",
+        "translate": "бакалаврская / магистерская / докторская работа",
+        "isActive": true
+    },
+    {
+        "id": 36,
+        "original": "bachelor's degree",
+        "translate": "степень бакалавра",
+        "isActive": true
+    },
+    {
+        "id": 37,
+        "original": "master's degree",
+        "translate": "степень магистра",
+        "isActive": true
+    },
+    {
+        "id": 38,
+        "original": "PhD (Doctor of Philosophy)",
+        "translate": "степень доктора (кандидата наук)",
+        "isActive": true
+    },
+    {
+        "id": 39,
+        "original": "to attend classes",
+        "translate": "посещать занятия",
+        "isActive": true
+    },
+    {
+        "id": 40,
+        "original": "to cheat in an exam",
+        "translate": "списывать на экзамене",
+        "isActive": true
+    },
+    {
+        "id": 41,
+        "original": "to cram for an exam",
+        "translate": "зубрить к экзамену",
+        "isActive": true
+    },
+    {
+        "id": 42,
+        "original": "to do one's homework",
+        "translate": "делать домашнее задание",
+        "isActive": true
+    },
+    {
+        "id": 43,
+        "original": "to drop out of school/university",
+        "translate": "бросить школу/университет",
+        "isActive": true
+    },
+    {
+        "id": 44,
+        "original": "to fail an exam",
+        "translate": "провалить экзамен",
+        "isActive": true
+    },
+    {
+        "id": 45,
+        "original": "to pass an exam",
+        "translate": "сдать экзамен",
+        "isActive": true
+    },
+    {
+        "id": 46,
+        "original": "to pay attention",
+        "translate": "быть внимательным, слушать внимательно",
+        "isActive": true
+    },
+    {
+        "id": 47,
+        "original": "to work hard",
+        "translate": "усердно работать",
+        "isActive": true
+    },
+    {
+        "id": 48,
+        "original": "to play truant / skive",
+        "translate": "прогуливать (занятия)",
+        "isActive": true
+    },
+    {
+        "id": 49,
+        "original": "to take/sit an exam",
+        "translate": "сдавать экзамен",
+        "isActive": true
+    },
+    {
+        "id": 50,
+        "original": "to retake/resit an exam",
+        "translate": "пересдавать экзамен",
+        "isActive": true
+    },
+    {
+        "id": 1,
+        "original": "to be short of breath",
+        "translate": "задыхаться, не хватать дыхания",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "original": "to be under the weather",
+        "translate": "неважно себя чувствовать",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "original": "to bleed",
+        "translate": "кровоточить, истекать кровью",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "original": "to catch a cold",
+        "translate": "простудиться",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "original": "to come down with",
+        "translate": "заболеть (чем-то)",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "original": "to feel dizzy",
+        "translate": "чувствовать головокружение",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "original": "to have a cold",
+        "translate": "быть простуженным",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "original": "to have a cough",
+        "translate": "кашлять, иметь кашель",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "original": "to have a hangover",
+        "translate": "иметь похмелье",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "original": "to have a headache / an earache / a stomach ache / a toothache",
+        "translate": "болит голова / ухо / живот / зуб",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "original": "to have a nosebleed",
+        "translate": "идёт кровь из носа",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "original": "to have a rash",
+        "translate": "иметь сыпь",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "original": "to have a runny nose",
+        "translate": "иметь насморк",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "original": "to have a sore throat",
+        "translate": "болит горло",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "original": "to have a splinter",
+        "translate": "занозить, иметь занозу",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "original": "to have a temperature/fever",
+        "translate": "иметь температуру/жар",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "original": "to have an ear/eye infection",
+        "translate": "иметь инфекцию уха/глаза",
+        "isActive": true
+    },
+    {
+        "id": 18,
+        "original": "to have diarrhea",
+        "translate": "иметь диарею, понос",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "original": "to have flu",
+        "translate": "болеть гриппом",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "original": "to have food poisoning",
+        "translate": "иметь пищевое отравление",
+        "isActive": true
+    },
+    {
+        "id": 21,
+        "original": "to have heartburn",
+        "translate": "иметь изжогу",
+        "isActive": true
+    },
+    {
+        "id": 22,
+        "original": "to have indigestion",
+        "translate": "иметь несварение",
+        "isActive": true
+    },
+    {
+        "id": 23,
+        "original": "to lose one's appetite",
+        "translate": "потерять аппетит",
+        "isActive": true
+    },
+    {
+        "id": 24,
+        "original": "to recover",
+        "translate": "выздороветь",
+        "isActive": true
+    },
+    {
+        "id": 25,
+        "original": "to sneeze",
+        "translate": "чихать",
+        "isActive": true
+    },
+    {
+        "id": 26,
+        "original": "to vomit / throw up",
+        "translate": "рвать, тошнить",
+        "isActive": true
+    }
+]
