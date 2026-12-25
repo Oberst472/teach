@@ -12,6 +12,9 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   -webkit-text-size-adjust: 100%;
+  /* iOS: no grey flash on tap, no double-tap zoom */
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 
 body {
@@ -20,6 +23,8 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
+  /* iOS: don't rubber-band the whole page, only the scrolling lists */
+  overscroll-behavior: none;
 }
 
 h1 {
@@ -38,8 +43,15 @@ button {
   cursor: pointer;
   transition: border-lor 0.25s;
 }
-button:hover {
-  border-color: #646cff;
+/* Only on devices with a real pointer: on touch screens :hover sticks after a tap */
+@media (hover: hover) {
+  button:hover {
+    border-color: #646cff;
+  }
+}
+button {
+  -webkit-user-select: none;
+  user-select: none;
 }
 button:active {
   opacity: 0.5;

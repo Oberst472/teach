@@ -913,11 +913,13 @@ onMounted(() => {
     }
   }
 
-  // Narrow screens: tabs on top, one panel at a time
-  @media (max-width: 900px) {
+  // Narrow screens, and phones in landscape (an iPhone Pro Max is 932px wide there):
+  // tabs on top, one panel at a time; padding keeps clear of the notch and the home indicator
+  @media (max-width: 900px), (max-height: 500px) and (orientation: landscape) {
     height: 100dvh;
     flex-direction: column;
-    padding: 10px;
+    padding: max(10px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right))
+      max(10px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left));
     gap: 10px;
 
     &__tabs {
@@ -967,6 +969,20 @@ onMounted(() => {
 
     &__content {
       padding: 15px;
+
+      // The card sits in the middle, the buttons at the bottom within thumb reach
+      &-label {
+        margin-top: auto;
+      }
+
+      &-inp + &-btns {
+        margin-top: auto;
+        padding-top: 20px;
+      }
+
+      &-btn {
+        height: 56px;
+      }
 
       &-current {
         font-size: 22px;
