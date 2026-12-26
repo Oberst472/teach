@@ -3,114 +3,133 @@
     "items": [
         {
             "id": 1,
+            "number": 1,
             "original": "Musical talent <b>runs in our family</b>.",
             "translate": "Музыкальный талант передаётся в нашей семье по наследству.",
             "isActive": true
         },
         {
             "id": 2,
+            "number": 2,
             "original": "You <b>look like a million dollars</b> in that dress!",
             "translate": "Ты выглядишь великолепно в этом платье!",
             "isActive": true
         },
         {
             "id": 3,
+            "number": 3,
             "original": "<b>Speak of the devil</b> — here comes Tom!",
             "translate": "Лёгок на помине — а вот и Том!",
             "isActive": true
         },
         {
             "id": 4,
+            "number": 4,
             "original": "Everyone said no, but she <b>stuck to her guns</b>.",
             "translate": "Все были против, но она стояла на своём.",
             "isActive": true
         },
         {
             "id": 5,
+            "number": 5,
             "original": "Take an umbrella — <b>better safe than sorry</b>.",
             "translate": "Возьми зонт — лучше перестраховаться.",
             "isActive": true
         },
         {
             "id": 6,
+            "number": 6,
             "original": "Don't worry, I'm just <b>pulling your leg</b>.",
             "translate": "Не волнуйся, я просто тебя разыгрываю.",
             "isActive": true
         },
         {
             "id": 7,
+            "number": 7,
             "original": "When she got the job, she <b>was on cloud nine</b>.",
             "translate": "Когда она получила эту работу, она была на седьмом небе от счастья.",
             "isActive": true
         },
         {
             "id": 8,
+            "number": 8,
             "original": "Stop eating sweets? <b>Easier said than done</b>!",
             "translate": "Перестать есть сладкое? Легче сказать, чем сделать!",
             "isActive": true
         },
         {
             "id": 9,
+            "number": 9,
             "original": "His email was polite, but if you <b>read between the lines</b>, he's angry.",
             "translate": "Его письмо вежливое, но если читать между строк, он злится.",
             "isActive": true
         },
         {
             "id": 10,
+            "number": 10,
             "original": "She <b>passed</b> her driving test <b>with flying colours</b>.",
             "translate": "Она блестяще сдала экзамен по вождению.",
             "isActive": true
         },
         {
             "id": 11,
+            "number": 11,
             "original": "After a long illness, he's finally <b>back on his feet</b>.",
             "translate": "После долгой болезни он наконец встал на ноги.",
             "isActive": true
         },
         {
             "id": 12,
+            "number": 12,
             "original": "We must finish the project on time <b>at all costs</b>.",
             "translate": "Мы должны закончить проект вовремя любой ценой.",
             "isActive": true
         },
         {
             "id": 13,
+            "number": 13,
             "original": "I <b>worked like a dog</b> all week.",
             "translate": "Я всю неделю работал не покладая рук.",
             "isActive": true
         },
         {
             "id": 14,
+            "number": 14,
             "original": "Stop <b>beating about the bush</b> and tell me what happened.",
             "translate": "Хватит ходить вокруг да около, расскажи, что случилось.",
             "isActive": true
         },
         {
             "id": 15,
+            "number": 15,
             "original": "He's <b>head over heels in love</b> with his new neighbour.",
             "translate": "Он по уши влюблён в свою новую соседку.",
             "isActive": true
         },
         {
             "id": 16,
+            "number": 16,
             "original": "You want 100 dollars, I offer 60 — let's <b>meet halfway</b> at 80.",
             "translate": "Ты хочешь 100 долларов, я предлагаю 60 — давай найдём компромисс: 80.",
             "isActive": true
         },
         {
             "id": 17,
+            "number": 17,
             "original": "My brother and I don't always <b>see eye to eye</b>.",
             "translate": "Мы с братом не всегда сходимся во мнениях.",
             "isActive": true
         },
         {
             "id": 18,
+            "number": 18,
             "original": "Just turn it off and on again — <b>it's not rocket science</b>.",
             "translate": "Просто выключи и включи снова — это не так уж сложно.",
             "isActive": true
         },
         {
             "id": 19,
+            "number": 19,
             "original": "It's late, let's <b>call it a day</b>.",
             "translate": "Уже поздно, давай закончим на сегодня.",
             "isActive": true

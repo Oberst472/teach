@@ -1,144 +1,152 @@
 [
     {
-        "id": 7,
+        "id": 1,
         "original": "only child",
         "translate": "единственный ребёнок",
         "isActive": false
     },
     {
-        "id": 10,
+        "id": 2,
+        "number": 1,
         "original": "siblings",
         "translate": "братья и сёстры",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 3,
         "original": "twin",
         "translate": "близнец",
         "isActive": false
     },
     {
-        "id": 17,
+        "id": 4,
+        "number": 2,
         "original": "nephew",
         "translate": "племянник",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 5,
         "original": "cousin",
         "translate": "двоюродный брат, двоюродная сестра",
         "isActive": false
     },
     {
-        "id": 21,
+        "id": 6,
         "original": "daughter-in-law",
         "translate": "невестка (жена сына)",
         "isActive": false
     },
     {
-        "id": 23,
+        "id": 7,
         "original": "stepmother",
         "translate": "мачеха",
         "isActive": false
     },
     {
-        "id": 3,
+        "id": 8,
         "original": "medium-height",
         "translate": "среднего роста",
         "isActive": false
     },
     {
-        "id": 5,
+        "id": 9,
         "original": "thin / skinny",
         "translate": "худой / тощий",
         "isActive": false
     },
     {
-        "id": 6,
+        "id": 10,
         "original": "fat",
         "translate": "толстый",
         "isActive": false
     },
     {
-        "id": 7,
+        "id": 11,
         "original": "overweight",
         "translate": "с лишним весом, полный",
         "isActive": false
     },
     {
-        "id": 40,
+        "id": 12,
+        "number": 3,
         "original": "plump",
         "translate": "пухлый, полненький",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 13,
         "original": "middle-aged",
         "translate": "средних лет",
         "isActive": false
     },
     {
-        "id": 10,
+        "id": 14,
         "original": "attractive / good-looking",
         "translate": "привлекательный, симпатичный",
         "isActive": false
     },
     {
-        "id": 11,
+        "id": 15,
         "original": "handsome",
         "translate": "красивый (о мужчине)",
         "isActive": false
     },
     {
-        "id": 12,
+        "id": 16,
+        "number": 4,
         "original": "pretty",
         "translate": "хорошенькая, симпатичная",
         "isActive": true
     },
     {
-        "id": 14,
+        "id": 17,
         "original": "ugly",
         "translate": "некрасивый, уродливый",
         "isActive": false
     },
     {
-        "id": 16,
+        "id": 18,
         "original": "medium-length",
         "translate": "средней длины",
         "isActive": false
     },
     {
-        "id": 17,
+        "id": 19,
         "original": "straight",
         "translate": "прямые (о волосах)",
         "isActive": false
     },
     {
-        "id": 18,
+        "id": 20,
+        "number": 5,
         "original": "wavy",
         "translate": "волнистые (о волосах)",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 21,
+        "number": 6,
         "original": "curly",
         "translate": "кудрявые, вьющиеся (о волосах)",
         "isActive": true
     },
     {
-        "id": 29,
+        "id": 22,
+        "number": 7,
         "original": "fair (fair complexion, fair hair)",
         "translate": "светлый (светлая кожа, светлые волосы)",
         "isActive": true
     },
     {
-        "id": 22,
+        "id": 23,
+        "number": 8,
         "original": "ginger / red",
         "translate": "рыжий (о волосах)",
         "isActive": true
     },
     {
-        "id": 23,
+        "id": 24,
         "original": "grey",
         "translate": "седой (о волосах)",
         "isActive": false
@@ -157,666 +165,746 @@
     },
     {
         "id": 27,
+        "number": 9,
         "original": "freckles",
         "translate": "веснушки",
         "isActive": true
     },
     {
-        "id": 41,
+        "id": 28,
+        "number": 10,
         "original": "birthmark",
         "translate": "родимое пятно",
         "isActive": true
     },
     {
-        "id": 42,
+        "id": 29,
+        "number": 11,
         "original": "mole",
         "translate": "родинка",
         "isActive": true
     },
     {
-        "id": 28,
+        "id": 30,
+        "number": 12,
         "original": "pimple / zit",
         "translate": "прыщ",
         "isActive": true
     },
     {
-        "id": 43,
+        "id": 31,
+        "number": 13,
         "original": "spot",
         "translate": "прыщик",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 32,
+        "number": 14,
         "original": "(dis)honest",
         "translate": "(не)честный",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 33,
+        "number": 15,
         "original": "(im)mature",
         "translate": "(не)зрелый",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 34,
+        "number": 16,
         "original": "(im)patient",
         "translate": "(не)терпеливый",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 35,
+        "number": 17,
         "original": "(ir)responsible",
         "translate": "(без)ответственный",
         "isActive": true
     },
     {
-        "id": 5,
+        "id": 36,
+        "number": 18,
         "original": "(un)reliable",
         "translate": "(не)надёжный, на которого (нельзя) можно положиться",
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 37,
+        "number": 19,
         "original": "absent-minded",
         "translate": "рассеянный",
         "isActive": true
     },
     {
-        "id": 7,
+        "id": 38,
         "original": "bossy",
         "translate": "властный, любящий командовать",
         "isActive": false
     },
     {
-        "id": 8,
+        "id": 39,
+        "number": 20,
         "original": "cheerful",
         "translate": "жизнерадостный, весёлый",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 40,
+        "number": 21,
         "original": "competitive",
         "translate": "амбициозный, любящий соперничество",
         "isActive": true
     },
     {
-        "id": 10,
+        "id": 41,
+        "number": 22,
         "original": "easy-going",
         "translate": "спокойный, лёгкий в общении",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 42,
+        "number": 23,
         "original": "generous",
         "translate": "щедрый",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 43,
         "original": "hard-working",
         "translate": "трудолюбивый",
         "isActive": false
     },
     {
-        "id": 13,
+        "id": 44,
         "original": "helpful",
         "translate": "готовый помочь, услужливый",
         "isActive": false
     },
     {
-        "id": 14,
+        "id": 45,
+        "number": 24,
         "original": "insecure",
         "translate": "неуверенный в себе, закомплексованный",
         "isActive": true
     },
     {
-        "id": 15,
+        "id": 46,
+        "number": 25,
         "original": "jealous",
         "translate": "ревнивый, завистливый",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 47,
         "original": "lazy",
         "translate": "ленивый",
         "isActive": false
     },
     {
-        "id": 17,
+        "id": 48,
+        "number": 26,
         "original": "mean",
         "translate": "скупой, жадный",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 49,
+        "number": 27,
         "original": "modest",
         "translate": "скромный",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 50,
+        "number": 28,
         "original": "moody",
         "translate": "капризный, с переменчивым настроением",
         "isActive": true
     },
     {
-        "id": 20,
+        "id": 51,
+        "number": 29,
         "original": "nosy",
         "translate": "любопытный, сующий нос в чужие дела",
         "isActive": true
     },
     {
-        "id": 21,
+        "id": 52,
+        "number": 30,
         "original": "open-minded",
         "translate": "непредвзятый, открытый новому",
         "isActive": true
     },
     {
-        "id": 22,
+        "id": 53,
+        "number": 31,
         "original": "outgoing",
         "translate": "общительный, открытый",
         "isActive": true
     },
     {
-        "id": 23,
+        "id": 54,
+        "number": 32,
         "original": "self-confident",
         "translate": "уверенный в себе",
         "isActive": true
     },
     {
-        "id": 24,
+        "id": 55,
+        "number": 33,
         "original": "sensible",
         "translate": "разумный, благоразумный",
         "isActive": true
     },
     {
-        "id": 25,
+        "id": 56,
+        "number": 34,
         "original": "sensitive",
         "translate": "чувствительный, ранимый",
         "isActive": true
     },
     {
-        "id": 26,
+        "id": 57,
+        "number": 35,
         "original": "shy",
         "translate": "застенчивый, робкий",
         "isActive": true
     },
     {
-        "id": 27,
+        "id": 58,
+        "number": 36,
         "original": "sociable",
         "translate": "общительный",
         "isActive": true
     },
     {
-        "id": 28,
+        "id": 59,
+        "number": 37,
         "original": "stubborn",
         "translate": "упрямый",
         "isActive": true
     },
     {
-        "id": 29,
+        "id": 60,
+        "number": 38,
         "original": "talkative",
         "translate": "разговорчивый, болтливый",
         "isActive": true
     },
     {
-        "id": 30,
+        "id": 61,
+        "number": 39,
         "original": "thoughtful",
         "translate": "заботливый, внимательный к другим",
         "isActive": true
     },
     {
-        "id": 31,
+        "id": 62,
+        "number": 40,
         "original": "vain",
         "translate": "тщеславный, самовлюблённый",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 63,
+        "number": 41,
         "original": "amazed",
         "translate": "изумлённый, поражённый",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 64,
+        "number": 42,
         "original": "anxious",
         "translate": "встревоженный, обеспокоенный",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 65,
+        "number": 43,
         "original": "ashamed",
         "translate": "пристыженный, стыдящийся",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 66,
+        "number": 44,
         "original": "bored",
         "translate": "скучающий",
         "isActive": true
     },
     {
-        "id": 5,
+        "id": 67,
+        "number": 45,
         "original": "confused",
         "translate": "сбитый с толку, растерянный",
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 68,
+        "number": 46,
         "original": "delighted",
         "translate": "восхищённый, очень довольный",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 69,
         "original": "disgusted",
         "translate": "испытывающий отвращение",
         "isActive": false
     },
     {
-        "id": 11,
+        "id": 70,
+        "number": 47,
         "original": "embarrassed",
         "translate": "смущённый, сконфуженный",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 71,
+        "number": 48,
         "original": "excited",
         "translate": "взволнованный (в предвкушении)",
         "isActive": true
     },
     {
-        "id": 13,
+        "id": 72,
         "original": "exhausted",
         "translate": "измученный, обессиленный",
         "isActive": false
     },
     {
-        "id": 14,
+        "id": 73,
+        "number": 49,
         "original": "grateful",
         "translate": "благодарный",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 74,
+        "number": 50,
         "original": "relieved",
         "translate": "испытывающий облегчение",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 75,
         "original": "surprised",
         "translate": "удивлённый",
         "isActive": false
     },
     {
-        "id": 19,
+        "id": 76,
+        "number": 51,
         "original": "terrified",
         "translate": "напуганный, в ужасе",
         "isActive": true
     },
     {
-        "id": 21,
+        "id": 77,
+        "number": 52,
         "original": "thrilled",
         "translate": "в восторге, взволнованный",
         "isActive": true
     },
     {
-        "id": 23,
+        "id": 78,
+        "number": 53,
         "original": "upset",
         "translate": "расстроенный, огорчённый",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 79,
+        "number": 54,
         "original": "to achieve",
         "translate": "достигать",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 80,
+        "number": 55,
         "original": "to afford sth",
         "translate": "позволить себе что-то (по деньгам)",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 81,
         "original": "to agree",
         "translate": "соглашаться",
         "isActive": false
     },
     {
-        "id": 4,
+        "id": 82,
         "original": "to cancel",
         "translate": "отменять",
         "isActive": false
     },
     {
-        "id": 5,
+        "id": 83,
         "original": "to check",
         "translate": "проверять",
         "isActive": false
     },
     {
-        "id": 6,
+        "id": 84,
         "original": "to complain",
         "translate": "жаловаться",
         "isActive": false
     },
     {
-        "id": 7,
+        "id": 85,
         "original": "to discover",
         "translate": "обнаружить, узнать",
         "isActive": false
     },
     {
-        "id": 8,
+        "id": 86,
         "original": "to disturb",
         "translate": "беспокоить, мешать",
         "isActive": false
     },
     {
-        "id": 9,
+        "id": 87,
         "original": "to expect (sb to do sth)",
         "translate": "ожидать (что кто-то что-то сделает)",
         "isActive": false
     },
     {
-        "id": 10,
+        "id": 88,
+        "number": 56,
         "original": "to fancy",
         "translate": "хотеть, быть не прочь (чего-то)",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 89,
+        "number": 57,
         "original": "to guess",
         "translate": "угадывать, догадываться",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 90,
         "original": "to include",
         "translate": "включать (в себя)",
         "isActive": false
     },
     {
-        "id": 13,
+        "id": 91,
         "original": "to lower",
         "translate": "понижать, снижать (например, голос)",
         "isActive": false
     },
     {
-        "id": 14,
+        "id": 92,
+        "number": 58,
         "original": "to mind",
         "translate": "возражать, иметь что-то против (обычно в отрицаниях и вопросах: Do you mind…? / I don't mind…)",
         "isActive": true
     },
     {
-        "id": 15,
+        "id": 93,
+        "number": 59,
         "original": "to pass",
         "translate": "передавать (подать что-то)",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 94,
+        "number": 60,
         "original": "to pretend",
         "translate": "притворяться",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 95,
+        "number": 61,
         "original": "to pull",
         "translate": "тянуть",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 96,
+        "number": 62,
         "original": "to push",
         "translate": "толкать",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 97,
+        "number": 63,
         "original": "to solve",
         "translate": "решать (проблему)",
         "isActive": true
     },
     {
-        "id": 20,
+        "id": 98,
+        "number": 64,
         "original": "to use",
         "translate": "использовать, пользоваться",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 99,
+        "number": 65,
         "original": "accountant",
         "translate": "бухгалтер",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 100,
+        "number": 66,
         "original": "bank clerk",
         "translate": "банковский служащий",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 101,
+        "number": 67,
         "original": "beautician",
         "translate": "косметолог",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 102,
+        "number": 68,
         "original": "chef",
         "translate": "повар (в ресторане)",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 103,
+        "number": 69,
         "original": "estate agent",
         "translate": "агент по недвижимости, риелтор",
         "isActive": true
     },
     {
-        "id": 10,
+        "id": 104,
+        "number": 70,
         "original": "fashion/interior designer",
         "translate": "модельер / дизайнер интерьеров",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 105,
         "original": "firefighter/fireman",
         "translate": "пожарный",
         "isActive": false
     },
     {
-        "id": 12,
+        "id": 106,
+        "number": 71,
         "original": "flight attendant",
         "translate": "бортпроводник, стюардесса",
         "isActive": true
     },
     {
-        "id": 13,
+        "id": 107,
         "original": "hairdresser",
         "translate": "парикмахер",
         "isActive": false
     },
     {
-        "id": 15,
+        "id": 108,
+        "number": 72,
         "original": "lorry/taxi driver",
         "translate": "водитель грузовика / таксист",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 109,
+        "number": 73,
         "original": "nurse",
         "translate": "медсестра",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 110,
+        "number": 74,
         "original": "plumber",
         "translate": "сантехник",
         "isActive": true
     },
     {
-        "id": 24,
+        "id": 111,
         "original": "receptionist",
         "translate": "администратор на ресепшене",
         "isActive": false
     },
     {
-        "id": 26,
+        "id": 112,
+        "number": 75,
         "original": "sales rep (representative)",
         "translate": "торговый представитель",
         "isActive": true
     },
     {
-        "id": 29,
+        "id": 113,
+        "number": 76,
         "original": "shoemaker/cobbler",
         "translate": "сапожник",
         "isActive": true
     },
     {
-        "id": 31,
+        "id": 114,
+        "number": 77,
         "original": "tailor",
         "translate": "портной",
         "isActive": true
     },
     {
-        "id": 33,
+        "id": 115,
+        "number": 78,
         "original": "tour guide",
         "translate": "экскурсовод, гид",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 116,
+        "number": 79,
         "original": "(weather) forecast",
         "translate": "прогноз (погоды)",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 117,
         "original": "boiling (hot)",
         "translate": "знойный, очень жарко",
         "isActive": false
     },
     {
-        "id": 5,
+        "id": 118,
         "original": "cool/chilly",
         "translate": "прохладный, прохладно",
         "isActive": false
     },
     {
-        "id": 7,
+        "id": 119,
         "original": "freezing",
         "translate": "морозный, морозно",
         "isActive": false
     },
     {
-        "id": 12,
+        "id": 120,
         "original": "foggy",
         "translate": "туманный, туманно",
         "isActive": false
     },
     {
-        "id": 15,
+        "id": 121,
         "original": "dry",
         "translate": "сухой, сухо",
         "isActive": false
     },
     {
-        "id": 16,
+        "id": 122,
+        "number": 80,
         "original": "wet",
         "translate": "мокрый, сыро",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 123,
         "original": "clear",
         "translate": "ясный, чистый",
         "isActive": false
     },
     {
-        "id": 18,
+        "id": 124,
         "original": "cloudless sky",
         "translate": "безоблачное небо",
         "isActive": false
     },
     {
-        "id": 19,
+        "id": 125,
         "original": "breeze",
         "translate": "лёгкий ветерок, бриз",
         "isActive": false
     },
     {
-        "id": 20,
+        "id": 126,
+        "number": 81,
         "original": "drizzle",
         "translate": "морось, мелкий дождь",
         "isActive": true
     },
     {
-        "id": 21,
+        "id": 127,
         "original": "shower",
         "translate": "кратковременный дождь, ливень",
         "isActive": false
     },
     {
-        "id": 22,
+        "id": 128,
         "original": "heavy rain",
         "translate": "проливной дождь",
         "isActive": false
     },
     {
-        "id": 23,
+        "id": 129,
+        "number": 82,
         "original": "lightning",
         "translate": "молния",
         "isActive": true
     },
     {
-        "id": 24,
+        "id": 130,
         "original": "thunder",
         "translate": "гром",
         "isActive": false
     },
     {
-        "id": 26,
+        "id": 131,
         "original": "shade",
         "translate": "тень",
         "isActive": false
     },
     {
-        "id": 29,
+        "id": 132,
+        "number": 83,
         "original": "mild",
         "translate": "мягкий (о погоде, климате)",
         "isActive": true
     },
     {
-        "id": 30,
+        "id": 133,
+        "number": 84,
         "original": "to clear up",
         "translate": "проясняться (о погоде)",
         "isActive": true
     },
     {
-        "id": 31,
+        "id": 134,
+        "number": 85,
         "original": "to cloud over",
         "translate": "затягиваться облаками",
         "isActive": true
     },
     {
-        "id": 32,
+        "id": 135,
+        "number": 86,
         "original": "to rise",
         "translate": "восходить (о солнце)",
         "isActive": true
     },
     {
-        "id": 33,
+        "id": 136,
+        "number": 87,
         "original": "to set",
         "translate": "заходить, садиться (о солнце)",
         "isActive": true
     },
     {
-        "id": 34,
+        "id": 137,
+        "number": 88,
         "original": "to shine",
         "translate": "светить, сиять",
         "isActive": true

@@ -1,564 +1,658 @@
 [
     {
         "id": 1,
+        "number": 1,
         "original": "rich/wealthy/well-off",
         "translate": "богатый, состоятельный",
         "isActive": true
     },
     {
         "id": 2,
+        "number": 2,
         "original": "broke / hard up",
         "translate": "на мели, без денег",
         "isActive": true
     },
     {
         "id": 3,
+        "number": 3,
         "original": "poor",
         "translate": "бедный",
         "isActive": true
     },
     {
         "id": 4,
+        "number": 4,
         "original": "poverty",
         "translate": "бедность, нищета",
         "isActive": true
     },
     {
         "id": 5,
+        "number": 5,
         "original": "can't afford",
         "translate": "не мочь себе позволить (что-то)",
         "isActive": true
     },
     {
         "id": 6,
+        "number": 6,
         "original": "debt",
         "translate": "долг",
         "isActive": true
     },
     {
         "id": 7,
+        "number": 7,
         "original": "loan",
         "translate": "заём, кредит",
         "isActive": true
     },
     {
         "id": 8,
+        "number": 8,
         "original": "mortgage",
         "translate": "ипотека",
         "isActive": true
     },
     {
         "id": 9,
+        "number": 9,
         "original": "overdraft",
         "translate": "овердрафт, превышение кредита",
         "isActive": true
     },
     {
         "id": 10,
+        "number": 10,
         "original": "instalment",
         "translate": "взнос (при рассрочке)",
         "isActive": true
     },
     {
         "id": 11,
+        "number": 11,
         "original": "interest",
         "translate": "проценты (по кредиту)",
         "isActive": true
     },
     {
         "id": 12,
+        "number": 12,
         "original": "account",
         "translate": "счёт (в банке)",
         "isActive": true
     },
     {
         "id": 13,
+        "number": 13,
         "original": "cash machine / cashpoint / ATM",
         "translate": "банкомат",
         "isActive": true
     },
     {
         "id": 14,
+        "number": 14,
         "original": "currency",
         "translate": "валюта",
         "isActive": true
     },
     {
         "id": 15,
+        "number": 15,
         "original": "exchange rate",
         "translate": "курс обмена валют",
         "isActive": true
     },
     {
         "id": 16,
+        "number": 16,
         "original": "tax",
         "translate": "налог",
         "isActive": true
     },
     {
         "id": 17,
+        "number": 17,
         "original": "tip",
         "translate": "чаевые",
         "isActive": true
     },
     {
         "id": 18,
+        "number": 18,
         "original": "refund",
         "translate": "возврат денег",
         "isActive": true
     },
     {
         "id": 19,
+        "number": 19,
         "original": "savings",
         "translate": "сбережения",
         "isActive": true
     },
     {
         "id": 20,
+        "number": 20,
         "original": "to borrow",
         "translate": "брать взаймы (у кого-то)",
         "isActive": true
     },
     {
         "id": 21,
+        "number": 21,
         "original": "to lend",
         "translate": "давать взаймы (кому-то)",
         "isActive": true
     },
     {
         "id": 22,
+        "number": 22,
         "original": "to owe sb",
         "translate": "быть должным кому-то",
         "isActive": true
     },
     {
         "id": 23,
+        "number": 23,
         "original": "to pay back",
         "translate": "вернуть долг",
         "isActive": true
     },
     {
         "id": 24,
+        "number": 24,
         "original": "to earn peanuts",
         "translate": "получать гроши",
         "isActive": true
     },
     {
         "id": 25,
+        "number": 25,
         "original": "to make ends meet",
         "translate": "сводить концы с концами",
         "isActive": true
     },
     {
         "id": 26,
+        "number": 26,
         "original": "to be/live on the breadline",
         "translate": "жить за чертой бедности",
         "isActive": true
     },
     {
         "id": 27,
+        "number": 27,
         "original": "to tighten one's belt",
         "translate": "затянуть пояс",
         "isActive": true
     },
     {
         "id": 28,
+        "number": 28,
         "original": "to pay in(to)",
         "translate": "внести (деньги на счёт)",
         "isActive": true
     },
     {
         "id": 29,
+        "number": 29,
         "original": "to take out / to withdraw",
         "translate": "снять (деньги)",
         "isActive": true
     },
     {
         "id": 30,
+        "number": 30,
         "original": "to pay by (credit) card",
         "translate": "платить (кредитной) картой",
         "isActive": true
     },
     {
         "id": 31,
+        "number": 31,
         "original": "to pay (in) cash",
         "translate": "платить наличными",
         "isActive": true
     },
     {
         "id": 32,
+        "number": 32,
         "original": "to inherit money",
         "translate": "унаследовать деньги",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 33,
+        "number": 33,
         "original": "company",
         "translate": "компания, фирма",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 34,
+        "number": 34,
         "original": "office",
         "translate": "офис",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 35,
+        "number": 35,
         "original": "(job) interview",
         "translate": "собеседование (при приёме на работу)",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 36,
+        "number": 36,
         "original": "experience",
         "translate": "опыт",
         "isActive": true
     },
     {
-        "id": 5,
+        "id": 37,
+        "number": 37,
         "original": "qualifications",
         "translate": "квалификация",
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 38,
+        "number": 38,
         "original": "contract",
         "translate": "контракт, договор",
         "isActive": true
     },
     {
-        "id": 7,
+        "id": 39,
+        "number": 39,
         "original": "department",
         "translate": "отдел",
         "isActive": true
     },
     {
-        "id": 8,
+        "id": 40,
+        "number": 40,
         "original": "duty/responsibility",
         "translate": "обязанность",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 41,
+        "number": 41,
         "original": "full-time",
         "translate": "на полную ставку",
         "isActive": true
     },
     {
-        "id": 10,
+        "id": 42,
+        "number": 42,
         "original": "part-time",
         "translate": "на неполную ставку, на полставки",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 43,
+        "number": 43,
         "original": "onboarding/orientation/induction",
         "translate": "адаптация, введение нового сотрудника в должность",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 44,
+        "number": 44,
         "original": "self-employed",
         "translate": "самозанятый, работающий на себя",
         "isActive": true
     },
     {
-        "id": 13,
+        "id": 45,
+        "number": 45,
         "original": "reception",
         "translate": "ресепшен, приёмная",
         "isActive": true
     },
     {
-        "id": 14,
+        "id": 46,
+        "number": 46,
         "original": "staff",
         "translate": "персонал",
         "isActive": true
     },
     {
-        "id": 15,
+        "id": 47,
+        "number": 47,
         "original": "colleague/workmate",
         "translate": "коллега",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 48,
+        "number": 48,
         "original": "boss",
         "translate": "начальник",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 49,
+        "number": 49,
         "original": "client/customer",
         "translate": "клиент",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 50,
+        "number": 50,
         "original": "meeting",
         "translate": "встреча, совещание",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 51,
+        "number": 51,
         "original": "report",
         "translate": "отчёт",
         "isActive": true
     },
     {
-        "id": 20,
+        "id": 52,
+        "number": 52,
         "original": "goal",
         "translate": "цель",
         "isActive": true
     },
     {
-        "id": 21,
+        "id": 53,
+        "number": 53,
         "original": "flexible working hours",
         "translate": "гибкий рабочий график",
         "isActive": true
     },
     {
-        "id": 22,
+        "id": 54,
+        "number": 54,
         "original": "lunchtime",
         "translate": "обеденное время",
         "isActive": true
     },
     {
-        "id": 23,
+        "id": 55,
+        "number": 55,
         "original": "to do an internship",
         "translate": "проходить стажировку",
         "isActive": true
     },
     {
-        "id": 24,
+        "id": 56,
+        "number": 56,
         "original": "intern",
         "translate": "стажёр, практикант",
         "isActive": true
     },
     {
-        "id": 25,
+        "id": 57,
+        "number": 57,
         "original": "to get a job",
         "translate": "получить работу",
         "isActive": true
     },
     {
-        "id": 26,
+        "id": 58,
+        "number": 58,
         "original": "to get a (pay) rise",
         "translate": "получить повышение зарплаты",
         "isActive": true
     },
     {
-        "id": 27,
+        "id": 59,
+        "number": 59,
         "original": "to get promoted",
         "translate": "получить повышение (в должности)",
         "isActive": true
     },
     {
-        "id": 28,
+        "id": 60,
+        "number": 60,
         "original": "to do business with",
         "translate": "вести дела с",
         "isActive": true
     },
     {
-        "id": 29,
+        "id": 61,
+        "number": 61,
         "original": "to fill in",
         "translate": "заполнять",
         "isActive": true
     },
     {
-        "id": 30,
+        "id": 62,
+        "number": 62,
         "original": "to sign",
         "translate": "подписывать",
         "isActive": true
     },
     {
-        "id": 31,
+        "id": 63,
+        "number": 63,
         "original": "to invest in",
         "translate": "инвестировать в",
         "isActive": true
     },
     {
-        "id": 32,
+        "id": 64,
+        "number": 64,
         "original": "to earn",
         "translate": "зарабатывать",
         "isActive": true
     },
     {
-        "id": 33,
+        "id": 65,
+        "number": 65,
         "original": "to work as",
         "translate": "работать кем-то",
         "isActive": true
     },
     {
-        "id": 34,
+        "id": 66,
+        "number": 66,
         "original": "to work for",
         "translate": "работать на (какую-то компанию)",
         "isActive": true
     },
     {
-        "id": 35,
+        "id": 67,
+        "number": 67,
         "original": "to work long hours",
         "translate": "работать допоздна, много часов",
         "isActive": true
     },
     {
-        "id": 36,
+        "id": 68,
+        "number": 68,
         "original": "to work overtime",
         "translate": "работать сверхурочно",
         "isActive": true
     },
     {
-        "id": 37,
+        "id": 69,
+        "number": 69,
         "original": "to hire",
         "translate": "нанимать",
         "isActive": true
     },
     {
-        "id": 38,
+        "id": 70,
+        "number": 70,
         "original": "to fire sb",
         "translate": "увольнять кого-то",
         "isActive": true
     },
     {
-        "id": 39,
+        "id": 71,
+        "number": 71,
         "original": "to be fired",
         "translate": "быть уволенным",
         "isActive": true
     },
     {
-        "id": 40,
+        "id": 72,
+        "number": 72,
         "original": "to make sb redundant",
         "translate": "сократить кого-то (по сокращению штата)",
         "isActive": true
     },
     {
-        "id": 41,
+        "id": 73,
+        "number": 73,
         "original": "to be made redundant",
         "translate": "попасть под сокращение",
         "isActive": true
     },
     {
-        "id": 42,
+        "id": 74,
+        "number": 74,
         "original": "to resign / to quit one's job / to give in one's notice",
         "translate": "уволиться по собственному желанию / бросить работу / подать заявление об уходе",
         "isActive": true
     },
     {
-        "id": 43,
+        "id": 75,
+        "number": 75,
         "original": "to retire",
         "translate": "уйти на пенсию",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 76,
+        "number": 76,
         "original": "to be born",
         "translate": "родиться",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 77,
+        "number": 77,
         "original": "newborn",
         "translate": "новорождённый",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 78,
+        "number": 78,
         "original": "baby",
         "translate": "младенец",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 79,
+        "number": 79,
         "original": "toddler",
         "translate": "малыш (который учится ходить)",
         "isActive": true
     },
     {
-        "id": 5,
+        "id": 80,
+        "number": 80,
         "original": "childhood",
         "translate": "детство",
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 81,
+        "number": 81,
         "original": "adolescence",
         "translate": "подростковый возраст, период взросления",
         "isActive": true
     },
     {
-        "id": 7,
+        "id": 82,
+        "number": 82,
         "original": "teenager/teen",
         "translate": "подросток",
         "isActive": true
     },
     {
-        "id": 8,
+        "id": 83,
+        "number": 83,
         "original": "to grow up",
         "translate": "вырасти, взрослеть",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 84,
+        "number": 84,
         "original": "to bring up",
         "translate": "воспитывать",
         "isActive": true
     },
     {
-        "id": 10,
+        "id": 85,
+        "number": 85,
         "original": "to be brought up",
         "translate": "быть воспитанным",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 86,
+        "number": 86,
         "original": "to move house",
         "translate": "переехать (в другой дом)",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 87,
+        "number": 87,
         "original": "to get married",
         "translate": "выйти замуж / жениться",
         "isActive": true
     },
     {
-        "id": 13,
+        "id": 88,
+        "number": 88,
         "original": "newlyweds",
         "translate": "молодожёны",
         "isActive": true
     },
     {
-        "id": 14,
+        "id": 89,
+        "number": 89,
         "original": "turning point",
         "translate": "поворотный момент",
         "isActive": true
     },
     {
-        "id": 15,
+        "id": 90,
+        "number": 90,
         "original": "young",
         "translate": "молодой",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 91,
+        "number": 91,
         "original": "middle-aged",
         "translate": "средних лет",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 92,
+        "number": 92,
         "original": "old",
         "translate": "старый",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 93,
+        "number": 93,
         "original": "elderly",
         "translate": "пожилой",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 94,
+        "number": 94,
         "original": "to retire",
         "translate": "уйти на пенсию",
         "isActive": true

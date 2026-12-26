@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "deploy": "npx gh-pages -d dist"
+    "deploy": "npx gh-pages -d dist",
+    "renumber": "node scripts/renumber.mjs"
   },
   "dependencies": {
     "vue": "^3.2.47"

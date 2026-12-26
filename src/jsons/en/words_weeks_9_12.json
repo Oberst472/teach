@@ -1,660 +1,770 @@
 [
     {
         "id": 1,
+        "number": 1,
         "original": "amazing",
         "translate": "удивительный, потрясающий",
         "isActive": true
     },
     {
         "id": 2,
+        "number": 2,
         "original": "awful",
         "translate": "ужасный",
         "isActive": true
     },
     {
         "id": 3,
+        "number": 3,
         "original": "devastated",
         "translate": "опустошённый, убитый горем",
         "isActive": true
     },
     {
         "id": 4,
+        "number": 4,
         "original": "enormous",
         "translate": "огромный",
         "isActive": true
     },
     {
         "id": 5,
+        "number": 5,
         "original": "filthy",
         "translate": "очень грязный",
         "isActive": true
     },
     {
         "id": 6,
+        "number": 6,
         "original": "furious",
         "translate": "разъярённый, в бешенстве",
         "isActive": true
     },
     {
         "id": 7,
+        "number": 7,
         "original": "gorgeous",
         "translate": "великолепный, ослепительный",
         "isActive": true
     },
     {
         "id": 8,
+        "number": 8,
         "original": "hilarious",
         "translate": "уморительный, очень смешной",
         "isActive": true
     },
     {
         "id": 9,
+        "number": 9,
         "original": "starving",
         "translate": "очень голодный",
         "isActive": true
     },
     {
         "id": 10,
+        "number": 10,
         "original": "terrified",
         "translate": "напуганный до ужаса",
         "isActive": true
     },
     {
         "id": 11,
+        "number": 11,
         "original": "thrilled",
         "translate": "в восторге, взволнованный",
         "isActive": true
     },
     {
         "id": 12,
+        "number": 12,
         "original": "tiny",
         "translate": "крошечный",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 13,
+        "number": 13,
         "original": "action-packed",
         "translate": "насыщенный действием, динамичный",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 14,
+        "number": 14,
         "original": "boring",
         "translate": "скучный",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 15,
+        "number": 15,
         "original": "catchy",
         "translate": "цепляющий, легко запоминающийся",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 16,
+        "number": 16,
         "original": "complex",
         "translate": "сложный, многоплановый",
         "isActive": true
     },
     {
-        "id": 5,
+        "id": 17,
+        "number": 17,
         "original": "dull",
         "translate": "скучный, унылый",
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 18,
+        "number": 18,
         "original": "enjoyable",
         "translate": "приятный",
         "isActive": true
     },
     {
-        "id": 7,
+        "id": 19,
+        "number": 19,
         "original": "entertaining",
         "translate": "занимательный, развлекательный",
         "isActive": true
     },
     {
-        "id": 8,
+        "id": 20,
+        "number": 20,
         "original": "far-fetched",
         "translate": "надуманный, неправдоподобный",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 21,
+        "number": 21,
         "original": "fascinating",
         "translate": "увлекательный, захватывающий",
         "isActive": true
     },
     {
-        "id": 10,
+        "id": 22,
+        "number": 22,
         "original": "funny",
         "translate": "смешной",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 23,
+        "number": 23,
         "original": "gripping",
         "translate": "захватывающий, увлекательный",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 24,
+        "number": 24,
         "original": "heartbreaking",
         "translate": "душераздирающий",
         "isActive": true
     },
     {
-        "id": 13,
+        "id": 25,
+        "number": 25,
         "original": "humorous",
         "translate": "юмористический",
         "isActive": true
     },
     {
-        "id": 14,
+        "id": 26,
+        "number": 26,
         "original": "interesting",
         "translate": "интересный",
         "isActive": true
     },
     {
-        "id": 15,
+        "id": 27,
+        "number": 27,
         "original": "masterpiece",
         "translate": "шедевр",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 28,
+        "number": 28,
         "original": "moving",
         "translate": "трогательный",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 29,
+        "number": 29,
         "original": "overrated",
         "translate": "переоценённый",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 30,
+        "number": 30,
         "original": "(un)predictable",
         "translate": "(не)предсказуемый",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 31,
+        "number": 31,
         "original": "remarkable",
         "translate": "выдающийся, замечательный",
         "isActive": true
     },
     {
-        "id": 20,
+        "id": 32,
+        "number": 32,
         "original": "surprising",
         "translate": "удивительный, неожиданный",
         "isActive": true
     },
     {
-        "id": 21,
+        "id": 33,
+        "number": 33,
         "original": "thought-provoking",
         "translate": "заставляющий задуматься",
         "isActive": true
     },
     {
-        "id": 22,
+        "id": 34,
+        "number": 34,
         "original": "weird",
         "translate": "странный, чудной",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 35,
+        "number": 35,
         "original": "nursery (school) / kindergarten",
         "translate": "детский сад",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 36,
+        "number": 36,
         "original": "primary school",
         "translate": "начальная школа",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 37,
+        "number": 37,
         "original": "secondary/high school",
         "translate": "средняя школа, старшая школа",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 38,
+        "number": 38,
         "original": "state school",
         "translate": "государственная школа",
         "isActive": true
     },
     {
-        "id": 5,
+        "id": 39,
+        "number": 39,
         "original": "vocational school",
         "translate": "профессиональное училище",
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 40,
+        "number": 40,
         "original": "technical school/college",
         "translate": "техникум",
         "isActive": true
     },
     {
-        "id": 7,
+        "id": 41,
+        "number": 41,
         "original": "boarding school",
         "translate": "школа-интернат",
         "isActive": true
     },
     {
-        "id": 8,
+        "id": 42,
+        "number": 42,
         "original": "head teacher/master",
         "translate": "директор (школы)",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 43,
+        "number": 43,
         "original": "deputy head",
         "translate": "заместитель директора",
         "isActive": true
     },
     {
-        "id": 10,
+        "id": 44,
+        "number": 44,
         "original": "form teacher",
         "translate": "классный руководитель",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 45,
+        "number": 45,
         "original": "strict",
         "translate": "строгий, требовательный",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 46,
+        "number": 46,
         "original": "term",
         "translate": "семестр, четверть",
         "isActive": true
     },
     {
-        "id": 13,
+        "id": 47,
+        "number": 47,
         "original": "art",
         "translate": "изобразительное искусство",
         "isActive": true
     },
     {
-        "id": 14,
+        "id": 48,
+        "number": 48,
         "original": "biology",
         "translate": "биология",
         "isActive": true
     },
     {
-        "id": 15,
+        "id": 49,
+        "number": 49,
         "original": "chemistry",
         "translate": "химия",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 50,
+        "number": 50,
         "original": "economics",
         "translate": "экономика",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 51,
+        "number": 51,
         "original": "geography",
         "translate": "география",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 52,
+        "number": 52,
         "original": "history",
         "translate": "история",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 53,
+        "number": 53,
         "original": "IT (information technology)",
         "translate": "информатика",
         "isActive": true
     },
     {
-        "id": 20,
+        "id": 54,
+        "number": 54,
         "original": "maths",
         "translate": "математика",
         "isActive": true
     },
     {
-        "id": 21,
+        "id": 55,
+        "number": 55,
         "original": "music",
         "translate": "музыка",
         "isActive": true
     },
     {
-        "id": 22,
+        "id": 56,
+        "number": 56,
         "original": "PE (physical education)",
         "translate": "физкультура",
         "isActive": true
     },
     {
-        "id": 23,
+        "id": 57,
+        "number": 57,
         "original": "physics",
         "translate": "физика",
         "isActive": true
     },
     {
-        "id": 24,
+        "id": 58,
+        "number": 58,
         "original": "RE (religious education)",
         "translate": "религиоведение, закон Божий",
         "isActive": true
     },
     {
-        "id": 25,
+        "id": 59,
+        "number": 59,
         "original": "classes",
         "translate": "занятия",
         "isActive": true
     },
     {
-        "id": 26,
+        "id": 60,
+        "number": 60,
         "original": "deadline",
         "translate": "крайний срок",
         "isActive": true
     },
     {
-        "id": 27,
+        "id": 61,
+        "number": 61,
         "original": "finals",
         "translate": "выпускные экзамены",
         "isActive": true
     },
     {
-        "id": 28,
+        "id": 62,
+        "number": 62,
         "original": "grade/mark",
         "translate": "оценка",
         "isActive": true
     },
     {
-        "id": 29,
+        "id": 63,
+        "number": 63,
         "original": "scholarship",
         "translate": "стипендия",
         "isActive": true
     },
     {
-        "id": 30,
+        "id": 64,
+        "number": 64,
         "original": "uniform",
         "translate": "школьная форма",
         "isActive": true
     },
     {
-        "id": 31,
+        "id": 65,
+        "number": 65,
         "original": "gap year",
         "translate": "год перерыва (например, перед поступлением в вуз)",
         "isActive": true
     },
     {
-        "id": 32,
+        "id": 66,
+        "number": 66,
         "original": "faculty",
         "translate": "факультет",
         "isActive": true
     },
     {
-        "id": 33,
+        "id": 67,
+        "number": 67,
         "original": "graduate",
         "translate": "выпускник",
         "isActive": true
     },
     {
-        "id": 34,
+        "id": 68,
+        "number": 68,
         "original": "postgraduate",
         "translate": "аспирантский, последипломный",
         "isActive": true
     },
     {
-        "id": 35,
+        "id": 69,
+        "number": 69,
         "original": "bachelor's / master's / doctoral/PhD thesis",
         "translate": "бакалаврская / магистерская / докторская работа",
         "isActive": true
     },
     {
-        "id": 36,
+        "id": 70,
+        "number": 70,
         "original": "bachelor's degree",
         "translate": "степень бакалавра",
         "isActive": true
     },
     {
-        "id": 37,
+        "id": 71,
+        "number": 71,
         "original": "master's degree",
         "translate": "степень магистра",
         "isActive": true
     },
     {
-        "id": 38,
+        "id": 72,
+        "number": 72,
         "original": "PhD (Doctor of Philosophy)",
         "translate": "степень доктора (кандидата наук)",
         "isActive": true
     },
     {
-        "id": 39,
+        "id": 73,
+        "number": 73,
         "original": "to attend classes",
         "translate": "посещать занятия",
         "isActive": true
     },
     {
-        "id": 40,
+        "id": 74,
+        "number": 74,
         "original": "to cheat in an exam",
         "translate": "списывать на экзамене",
         "isActive": true
     },
     {
-        "id": 41,
+        "id": 75,
+        "number": 75,
         "original": "to cram for an exam",
         "translate": "зубрить к экзамену",
         "isActive": true
     },
     {
-        "id": 42,
+        "id": 76,
+        "number": 76,
         "original": "to do one's homework",
         "translate": "делать домашнее задание",
         "isActive": true
     },
     {
-        "id": 43,
+        "id": 77,
+        "number": 77,
         "original": "to drop out of school/university",
         "translate": "бросить школу/университет",
         "isActive": true
     },
     {
-        "id": 44,
+        "id": 78,
+        "number": 78,
         "original": "to fail an exam",
         "translate": "провалить экзамен",
         "isActive": true
     },
     {
-        "id": 45,
+        "id": 79,
+        "number": 79,
         "original": "to pass an exam",
         "translate": "сдать экзамен",
         "isActive": true
     },
     {
-        "id": 46,
+        "id": 80,
+        "number": 80,
         "original": "to pay attention",
         "translate": "быть внимательным, слушать внимательно",
         "isActive": true
     },
     {
-        "id": 47,
+        "id": 81,
+        "number": 81,
         "original": "to work hard",
         "translate": "усердно работать",
         "isActive": true
     },
     {
-        "id": 48,
+        "id": 82,
+        "number": 82,
         "original": "to play truant / skive",
         "translate": "прогуливать (занятия)",
         "isActive": true
     },
     {
-        "id": 49,
+        "id": 83,
+        "number": 83,
         "original": "to take/sit an exam",
         "translate": "сдавать экзамен",
         "isActive": true
     },
     {
-        "id": 50,
+        "id": 84,
+        "number": 84,
         "original": "to retake/resit an exam",
         "translate": "пересдавать экзамен",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 85,
+        "number": 85,
         "original": "to be short of breath",
         "translate": "задыхаться, не хватать дыхания",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 86,
+        "number": 86,
         "original": "to be under the weather",
         "translate": "неважно себя чувствовать",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 87,
+        "number": 87,
         "original": "to bleed",
         "translate": "кровоточить, истекать кровью",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 88,
+        "number": 88,
         "original": "to catch a cold",
         "translate": "простудиться",
         "isActive": true
     },
     {
-        "id": 5,
+        "id": 89,
+        "number": 89,
         "original": "to come down with",
         "translate": "заболеть (чем-то)",
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 90,
+        "number": 90,
         "original": "to feel dizzy",
         "translate": "чувствовать головокружение",
         "isActive": true
     },
     {
-        "id": 7,
+        "id": 91,
+        "number": 91,
         "original": "to have a cold",
         "translate": "быть простуженным",
         "isActive": true
     },
     {
-        "id": 8,
+        "id": 92,
+        "number": 92,
         "original": "to have a cough",
         "translate": "кашлять, иметь кашель",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 93,
+        "number": 93,
         "original": "to have a hangover",
         "translate": "иметь похмелье",
         "isActive": true
     },
     {
-        "id": 10,
+        "id": 94,
+        "number": 94,
         "original": "to have a headache / an earache / a stomach ache / a toothache",
         "translate": "болит голова / ухо / живот / зуб",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 95,
+        "number": 95,
         "original": "to have a nosebleed",
         "translate": "идёт кровь из носа",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 96,
+        "number": 96,
         "original": "to have a rash",
         "translate": "иметь сыпь",
         "isActive": true
     },
     {
-        "id": 13,
+        "id": 97,
+        "number": 97,
         "original": "to have a runny nose",
         "translate": "иметь насморк",
         "isActive": true
     },
     {
-        "id": 14,
+        "id": 98,
+        "number": 98,
         "original": "to have a sore throat",
         "translate": "болит горло",
         "isActive": true
     },
     {
-        "id": 15,
+        "id": 99,
+        "number": 99,
         "original": "to have a splinter",
         "translate": "занозить, иметь занозу",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 100,
+        "number": 100,
         "original": "to have a temperature/fever",
         "translate": "иметь температуру/жар",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 101,
+        "number": 101,
         "original": "to have an ear/eye infection",
         "translate": "иметь инфекцию уха/глаза",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 102,
+        "number": 102,
         "original": "to have diarrhea",
         "translate": "иметь диарею, понос",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 103,
+        "number": 103,
         "original": "to have flu",
         "translate": "болеть гриппом",
         "isActive": true
     },
     {
-        "id": 20,
+        "id": 104,
+        "number": 104,
         "original": "to have food poisoning",
         "translate": "иметь пищевое отравление",
         "isActive": true
     },
     {
-        "id": 21,
+        "id": 105,
+        "number": 105,
         "original": "to have heartburn",
         "translate": "иметь изжогу",
         "isActive": true
     },
     {
-        "id": 22,
+        "id": 106,
+        "number": 106,
         "original": "to have indigestion",
         "translate": "иметь несварение",
         "isActive": true
     },
     {
-        "id": 23,
+        "id": 107,
+        "number": 107,
         "original": "to lose one's appetite",
         "translate": "потерять аппетит",
         "isActive": true
     },
     {
-        "id": 24,
+        "id": 108,
+        "number": 108,
         "original": "to recover",
         "translate": "выздороветь",
         "isActive": true
     },
     {
-        "id": 25,
+        "id": 109,
+        "number": 109,
         "original": "to sneeze",
         "translate": "чихать",
         "isActive": true
     },
     {
-        "id": 26,
+        "id": 110,
+        "number": 110,
         "original": "to vomit / throw up",
         "translate": "рвать, тошнить",
         "isActive": true

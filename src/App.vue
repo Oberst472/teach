@@ -86,7 +86,8 @@
           v-html='descriptions[data.activeCategoryWord]'
       ></li>
 
-      <li class='app__nav-item' v-for='item in data.currentCategoryWords'>
+      <li class='app__nav-item' v-for='item in data.currentCategoryWords' :key='item.id'>
+        <span class="app__nav-num" v-if="item.number">{{ item.number }}.</span>
         <span class="app__nav-word" v-html="item.original"></span>
         <span class="app__nav-word-sep">—</span>
         <span class="app__nav-word-translate" v-html="item.translate"></span>
@@ -95,6 +96,7 @@
 
     <div class='app__content'>
       <div class='app__content-stats'>
+        <span class='app__content-stat app__content-stat--number' v-if='data.current?.number' title='Card number in the word list'>№ {{ data.current.number }}</span>
         <span class='app__content-stat app__content-stat--correct' title='Correct answers'>✓ {{ data.score.correct }}</span>
         <span class='app__content-stat app__content-stat--wrong' title='Wrong answers'>✗ {{ data.score.wrong }}</span>
         <span class='app__content-stat' :class="{'app__content-stat--accent': cardsLeft === 1}"
@@ -142,19 +144,19 @@
 
       <div class='app__content-btns'>
         <button class='app__content-btn show' @click='showAnswer' :disabled='!data.hidePrompt'>Show answer <span class='app__content-key'>1</span></button>
-        <button class='app__content-btn' @click='showNextWord'>Next → <span class='app__content-key'>2</span></button>
       </div>
 
       <div class='app__content-btns'>
-        <button class='app__content-btn correct' @click='markCorrect'>✓ Correct <span class='app__content-key'>3</span></button>
-        <button class='app__content-btn wrong' @click='markWrong'>✗ Incorrect <span class='app__content-key'>4</span></button>
+        <!-- Grading opens only once the answer is visible -->
+        <button class='app__content-btn correct' @click='markCorrect' :disabled='data.hidePrompt'>✓ Correct <span class='app__content-key'>3</span></button>
+        <button class='app__content-btn wrong' @click='markWrong' :disabled='data.hidePrompt'>✗ Incorrect <span class='app__content-key'>4</span></button>
       </div>
       </template>
 
       <p class='app__content-help'>
-        <b>1</b> — show answer, <b>2</b> — next card, <b>3</b> — correct (card leaves the deck),
-        <b>4</b> — incorrect (card stays). In the input digits work only while it's empty.<br>
-        <b>Enter</b> — check, then next card · empty <b>Enter</b> — show answer.
+        <b>1</b> / empty <b>Enter</b> — show answer, then <b>3</b> — correct (card leaves the deck)
+        or <b>4</b> — incorrect (card stays). In the input digits work only while it's empty.<br>
+        Typed answer + <b>Enter</b> — check it: a right one moves on by itself, after a wrong one <b>Enter</b> — next card.
       </p>
     </div>
     <SectionKeyboard
@@ -229,7 +231,7 @@ const acceptedAnswers = computed(() => {
 const feedbackText = computed(() => ({
   correct: 'Correct! Next card…',
   wrong: 'Not quite — compare with the answer above. Enter — next card.',
-  shown: 'Enter — next card.',
+  shown: 'Did you know it? Correct (3) or Incorrect (4).',
 }[data.result]))
 
 const tabs = [
@@ -266,14 +268,14 @@ const checkAnswer = function () {
 
 // Self-check buttons: "correct" removes the card from the deck, "incorrect" keeps it
 const markCorrect = function () {
-  if (isFinished.value) return
+  if (isFinished.value || data.hidePrompt) return
   if (data.result !== 'correct') data.score.correct++
   if (!isLearned(data.current)) data.learned.push(cardKey(data.current))
   showNextWord()
 }
 
 const markWrong = function () {
-  if (isFinished.value) return
+  if (isFinished.value || data.hidePrompt) return
   if (data.result !== 'wrong') data.score.wrong++
   showNextWord()
 }
@@ -347,8 +349,10 @@ const restartLearning = function () {
   showNextWord()
 }
 
-// Enter: empty input shows the answer, typed input is checked, after a result goes next
+// Enter: empty input shows the answer, typed input is checked; after a checked answer goes next,
+// but a merely shown answer waits for Correct / Incorrect
 const onEnter = function () {
+  if (data.result === 'shown') return
   if (data.result) return showNextWord()
   if (!data.inpValue.trim()) return showAnswer()
   checkAnswer()
@@ -444,16 +448,15 @@ const goNextWord = function (e) {
   // While typing an answer, keys belong to the input (Enter is handled by it)
   if (['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return
   if (isFinished.value) return
-  if (['Space', 'Digit1', 'Numpad1'].includes(e.code)) showAnswer()
-  if (['Enter', 'ArrowRight', 'Digit2', 'Numpad2'].includes(e.code)) showNextWord()
+  if (['Space', 'Enter', 'Digit1', 'Numpad1'].includes(e.code)) showAnswer()
   if (['Digit3', 'Numpad3'].includes(e.code)) markCorrect()
   if (['Digit4', 'Numpad4'].includes(e.code)) markWrong()
 }
 
-// 1 / 2 in the input: hotkeys while it's empty or the card is already answered,
+// 1 / 3 / 4 in the input: hotkeys while it's empty or the card is already answered,
 // otherwise they're typed as usual (answers like "in 2005")
 const onInputHotkey = function (e) {
-  const actions = {1: showAnswer, 2: showNextWord, 3: markCorrect, 4: markWrong}
+  const actions = {1: showAnswer, 3: markCorrect, 4: markWrong}
   if (!actions[e.key] || e.ctrlKey || e.metaKey || e.altKey) return
   if (data.inpValue && !data.result) return
   e.preventDefault()
@@ -561,7 +564,7 @@ onMounted(() => {
         font-size: 12px;
         margin-left: 10px;
         background-color: #4efff0;
-        color: #333333;
+        color: #ffffff;
 
         &--green {
           background-color: #ff50c0;
@@ -651,6 +654,15 @@ onMounted(() => {
       }
     }
 
+    &-num {
+      display: inline-block;
+      min-width: 28px;
+      margin-right: 4px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.35);
+      font-variant-numeric: tabular-nums;
+    }
+
     &-word {
       font-size: 15px;
       font-weight: 600;
@@ -716,6 +728,10 @@ onMounted(() => {
       &--wrong {
         color: #ff8a8a;
         opacity: 0.9;
+      }
+
+      &--number {
+        margin-right: auto;
       }
 
       &--accent {
@@ -861,6 +877,7 @@ onMounted(() => {
       background-color: #ff7f2e;
 
       &.show {
+        flex-basis: 100%;
         background-color: #2d6cff;
       }
 

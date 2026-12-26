@@ -1,792 +1,924 @@
 [
     {
         "id": 1,
+        "number": 1,
         "original": "relationship",
         "translate": "отношения",
         "isActive": true
     },
     {
         "id": 2,
+        "number": 2,
         "original": "girlfriend",
         "translate": "девушка (подруга)",
         "isActive": true
     },
     {
         "id": 3,
+        "number": 3,
         "original": "boyfriend",
         "translate": "парень (друг)",
         "isActive": true
     },
     {
         "id": 4,
+        "number": 4,
         "original": "fiancée",
         "translate": "невеста (до свадьбы)",
         "isActive": true
     },
     {
         "id": 5,
+        "number": 5,
         "original": "fiancé",
         "translate": "жених (до свадьбы)",
         "isActive": true
     },
     {
         "id": 6,
+        "number": 6,
         "original": "bride",
         "translate": "невеста (на свадьбе)",
         "isActive": true
     },
     {
         "id": 7,
+        "number": 7,
         "original": "groom",
         "translate": "жених (на свадьбе)",
         "isActive": true
     },
     {
         "id": 8,
+        "number": 8,
         "original": "bridesmaid",
         "translate": "подружка невесты",
         "isActive": true
     },
     {
         "id": 9,
+        "number": 9,
         "original": "maid of honour",
         "translate": "главная подружка невесты, свидетельница",
         "isActive": true
     },
     {
         "id": 10,
+        "number": 10,
         "original": "best man",
         "translate": "шафер, свидетель",
         "isActive": true
     },
     {
         "id": 11,
+        "number": 11,
         "original": "hen party/night",
         "translate": "девичник",
         "isActive": true
     },
     {
         "id": 12,
+        "number": 12,
         "original": "stag party/night",
         "translate": "мальчишник",
         "isActive": true
     },
     {
         "id": 13,
+        "number": 13,
         "original": "wedding",
         "translate": "свадьба",
         "isActive": true
     },
     {
         "id": 14,
+        "number": 14,
         "original": "wedding reception",
         "translate": "свадебный банкет",
         "isActive": true
     },
     {
         "id": 15,
+        "number": 15,
         "original": "wife",
         "translate": "жена",
         "isActive": true
     },
     {
         "id": 16,
+        "number": 16,
         "original": "husband",
         "translate": "муж",
         "isActive": true
     },
     {
         "id": 17,
+        "number": 17,
         "original": "honeymoon",
         "translate": "медовый месяц, свадебное путешествие",
         "isActive": true
     },
     {
         "id": 18,
+        "number": 18,
         "original": "to fancy sb",
         "translate": "запасть на кого-то, нравиться",
         "isActive": true
     },
     {
         "id": 19,
+        "number": 19,
         "original": "to go out with sb / see sb",
         "translate": "встречаться с кем-то",
         "isActive": true
     },
     {
         "id": 20,
+        "number": 20,
         "original": "to kiss sb",
         "translate": "поцеловать кого-то",
         "isActive": true
     },
     {
         "id": 21,
+        "number": 21,
         "original": "to hug sb",
         "translate": "обнять кого-то",
         "isActive": true
     },
     {
         "id": 22,
+        "number": 22,
         "original": "to love sb",
         "translate": "любить кого-то",
         "isActive": true
     },
     {
         "id": 23,
+        "number": 23,
         "original": "to trust sb",
         "translate": "доверять кому-то",
         "isActive": true
     },
     {
         "id": 24,
+        "number": 24,
         "original": "to get engaged (to sb)",
         "translate": "обручиться (с кем-то)",
         "isActive": true
     },
     {
         "id": 25,
+        "number": 25,
         "original": "to get married",
         "translate": "выйти замуж / жениться",
         "isActive": true
     },
     {
         "id": 26,
+        "number": 26,
         "original": "to break up / split up (with sb)",
         "translate": "расстаться (с кем-то)",
         "isActive": true
     },
     {
         "id": 27,
+        "number": 27,
         "original": "to get divorced",
         "translate": "развестись",
         "isActive": true
     },
     {
         "id": 28,
+        "number": 28,
         "original": "to get custody of the children",
         "translate": "получить опеку над детьми",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 29,
+        "number": 29,
         "original": "bicycle/bike",
         "translate": "велосипед",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 30,
+        "number": 30,
         "original": "boat",
         "translate": "лодка",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 31,
+        "number": 31,
         "original": "bus",
         "translate": "автобус",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 32,
+        "number": 32,
         "original": "car",
         "translate": "машина, автомобиль",
         "isActive": true
     },
     {
-        "id": 5,
+        "id": 33,
+        "number": 33,
         "original": "coach",
         "translate": "междугородний автобус",
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 34,
+        "number": 34,
         "original": "ferry",
         "translate": "паром",
         "isActive": true
     },
     {
-        "id": 7,
+        "id": 35,
+        "number": 35,
         "original": "lorry",
         "translate": "грузовик",
         "isActive": true
     },
     {
-        "id": 8,
+        "id": 36,
+        "number": 36,
         "original": "motorcycle/motorbike",
         "translate": "мотоцикл",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 37,
+        "number": 37,
         "original": "(air)plane",
         "translate": "самолёт",
         "isActive": true
     },
     {
-        "id": 10,
+        "id": 38,
+        "number": 38,
         "original": "ship",
         "translate": "корабль",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 39,
+        "number": 39,
         "original": "train",
         "translate": "поезд",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 40,
+        "number": 40,
         "original": "tram",
         "translate": "трамвай",
         "isActive": true
     },
     {
-        "id": 13,
+        "id": 41,
+        "number": 41,
         "original": "arrivals (to arrive)",
         "translate": "прилёт, зона прилёта (прибывать)",
         "isActive": true
     },
     {
-        "id": 14,
+        "id": 42,
+        "number": 42,
         "original": "departures (to depart)",
         "translate": "вылет, зона вылета (отправляться)",
         "isActive": true
     },
     {
-        "id": 15,
+        "id": 43,
+        "number": 43,
         "original": "boarding pass/card",
         "translate": "посадочный талон",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 44,
+        "number": 44,
         "original": "gate",
         "translate": "выход на посадку (в аэропорту)",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 45,
+        "number": 45,
         "original": "baggage (re)claim area",
         "translate": "зона выдачи багажа",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 46,
+        "number": 46,
         "original": "direct flight",
         "translate": "прямой рейс",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 47,
+        "number": 47,
         "original": "delayed",
         "translate": "задержанный",
         "isActive": true
     },
     {
-        "id": 20,
+        "id": 48,
+        "number": 48,
         "original": "cancelled",
         "translate": "отменённый",
         "isActive": true
     },
     {
-        "id": 21,
+        "id": 49,
+        "number": 49,
         "original": "railway station",
         "translate": "железнодорожный вокзал",
         "isActive": true
     },
     {
-        "id": 22,
+        "id": 50,
+        "number": 50,
         "original": "platform",
         "translate": "платформа, перрон",
         "isActive": true
     },
     {
-        "id": 23,
+        "id": 51,
+        "number": 51,
         "original": "compartment",
         "translate": "купе",
         "isActive": true
     },
     {
-        "id": 24,
+        "id": 52,
+        "number": 52,
         "original": "ticket office",
         "translate": "билетная касса",
         "isActive": true
     },
     {
-        "id": 25,
+        "id": 53,
+        "number": 53,
         "original": "return ticket / round-trip ticket (≠ one way ticket)",
         "translate": "билет туда и обратно (≠ билет в одну сторону)",
         "isActive": true
     },
     {
-        "id": 26,
+        "id": 54,
+        "number": 54,
         "original": "timetable",
         "translate": "расписание",
         "isActive": true
     },
     {
-        "id": 27,
+        "id": 55,
+        "number": 55,
         "original": "motorway/highway",
         "translate": "автомагистраль, шоссе",
         "isActive": true
     },
     {
-        "id": 28,
+        "id": 56,
+        "number": 56,
         "original": "petrol/gas station",
         "translate": "заправка, АЗС",
         "isActive": true
     },
     {
-        "id": 29,
+        "id": 57,
+        "number": 57,
         "original": "directions",
         "translate": "указания, как пройти/проехать",
         "isActive": true
     },
     {
-        "id": 30,
+        "id": 58,
+        "number": 58,
         "original": "travel agency",
         "translate": "туристическое агентство",
         "isActive": true
     },
     {
-        "id": 31,
+        "id": 59,
+        "number": 59,
         "original": "to travel",
         "translate": "путешествовать",
         "isActive": true
     },
     {
-        "id": 32,
+        "id": 60,
+        "number": 60,
         "original": "to set off/out",
         "translate": "отправляться в путь",
         "isActive": true
     },
     {
-        "id": 33,
+        "id": 61,
+        "number": 61,
         "original": "to take off",
         "translate": "взлетать (о самолёте)",
         "isActive": true
     },
     {
-        "id": 34,
+        "id": 62,
+        "number": 62,
         "original": "to fly",
         "translate": "летать, лететь",
         "isActive": true
     },
     {
-        "id": 35,
+        "id": 63,
+        "number": 63,
         "original": "to take a taxi",
         "translate": "взять такси",
         "isActive": true
     },
     {
-        "id": 36,
+        "id": 64,
+        "number": 64,
         "original": "to catch (e.g. a bus)",
         "translate": "успеть на (например, автобус)",
         "isActive": true
     },
     {
-        "id": 37,
+        "id": 65,
+        "number": 65,
         "original": "to miss (e.g. a bus)",
         "translate": "опоздать на, не успеть (например, на автобус)",
         "isActive": true
     },
     {
-        "id": 38,
+        "id": 66,
+        "number": 66,
         "original": "to fasten one's seat belt (to belt up, to buckle up)",
         "translate": "пристегнуть ремень безопасности",
         "isActive": true
     },
     {
-        "id": 39,
+        "id": 67,
+        "number": 67,
         "original": "to change",
         "translate": "делать пересадку",
         "isActive": true
     },
     {
-        "id": 40,
+        "id": 68,
+        "number": 68,
         "original": "to fill up the car / tank up",
         "translate": "заправить машину",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 69,
+        "number": 69,
         "original": "absolutely",
         "translate": "абсолютно, совершенно",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 70,
+        "number": 70,
         "original": "actually",
         "translate": "на самом деле, вообще-то",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 71,
+        "number": 71,
         "original": "certainly",
         "translate": "конечно, безусловно",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 72,
+        "number": 72,
         "original": "completely",
         "translate": "полностью, совершенно",
         "isActive": true
     },
     {
-        "id": 5,
+        "id": 73,
+        "number": 73,
         "original": "easily",
         "translate": "легко, без труда",
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 74,
+        "number": 74,
         "original": "especially",
         "translate": "особенно",
         "isActive": true
     },
     {
-        "id": 7,
+        "id": 75,
+        "number": 75,
         "original": "even",
         "translate": "даже",
         "isActive": true
     },
     {
-        "id": 8,
+        "id": 76,
+        "number": 76,
         "original": "except (for)",
         "translate": "кроме, за исключением",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 77,
+        "number": 77,
         "original": "extremely",
         "translate": "чрезвычайно, крайне",
         "isActive": true
     },
     {
-        "id": 10,
+        "id": 78,
+        "number": 78,
         "original": "finally",
         "translate": "наконец, в конце концов",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 79,
+        "number": 79,
         "original": "hard",
         "translate": "усердно, тяжело",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 80,
+        "number": 80,
         "original": "hardly",
         "translate": "едва, почти не (I can hardly hear you — Я тебя едва слышу)",
         "isActive": true
     },
     {
-        "id": 13,
+        "id": 81,
+        "number": 81,
         "original": "hopefully",
         "translate": "надеюсь, будем надеяться",
         "isActive": true
     },
     {
-        "id": 14,
+        "id": 82,
+        "number": 82,
         "original": "immediately",
         "translate": "немедленно",
         "isActive": true
     },
     {
-        "id": 15,
+        "id": 83,
+        "number": 83,
         "original": "kindly",
         "translate": "любезно, вежливо",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 84,
+        "number": 84,
         "original": "madly",
         "translate": "безумно",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 85,
+        "number": 85,
         "original": "nearly",
         "translate": "почти",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 86,
+        "number": 86,
         "original": "particularly",
         "translate": "особенно, в частности",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 87,
+        "number": 87,
         "original": "probably",
         "translate": "вероятно",
         "isActive": true
     },
     {
-        "id": 20,
+        "id": 88,
+        "number": 88,
         "original": "quickly",
         "translate": "быстро",
         "isActive": true
     },
     {
-        "id": 21,
+        "id": 89,
+        "number": 89,
         "original": "quite",
         "translate": "довольно, вполне",
         "isActive": true
     },
     {
-        "id": 22,
+        "id": 90,
+        "number": 90,
         "original": "recently",
         "translate": "недавно",
         "isActive": true
     },
     {
-        "id": 23,
+        "id": 91,
+        "number": 91,
         "original": "shortly",
         "translate": "вскоре",
         "isActive": true
     },
     {
-        "id": 24,
+        "id": 92,
+        "number": 92,
         "original": "slightly",
         "translate": "слегка, немного",
         "isActive": true
     },
     {
-        "id": 25,
+        "id": 93,
+        "number": 93,
         "original": "slowly",
         "translate": "медленно",
         "isActive": true
     },
     {
-        "id": 26,
+        "id": 94,
+        "number": 94,
         "original": "unfortunately",
         "translate": "к сожалению",
         "isActive": true
     },
     {
-        "id": 1,
+        "id": 95,
+        "number": 95,
         "original": "long",
         "translate": "длинный",
         "isActive": true
     },
     {
-        "id": 2,
+        "id": 96,
+        "number": 96,
         "original": "length",
         "translate": "длина",
         "isActive": true
     },
     {
-        "id": 3,
+        "id": 97,
+        "number": 97,
         "original": "high/tall",
         "translate": "высокий",
         "isActive": true
     },
     {
-        "id": 4,
+        "id": 98,
+        "number": 98,
         "original": "height",
         "translate": "высота",
         "isActive": true
     },
     {
-        "id": 5,
+        "id": 99,
+        "number": 99,
         "original": "wide",
         "translate": "широкий",
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 100,
+        "number": 100,
         "original": "width",
         "translate": "ширина",
         "isActive": true
     },
     {
-        "id": 7,
+        "id": 101,
+        "number": 101,
         "original": "deep",
         "translate": "глубокий",
         "isActive": true
     },
     {
-        "id": 8,
+        "id": 102,
+        "number": 102,
         "original": "depth",
         "translate": "глубина",
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 103,
+        "number": 103,
         "original": "How wide/deep is…",
         "translate": "Какой ширины/глубины…",
         "isActive": true
     },
     {
-        "id": 10,
+        "id": 104,
+        "number": 104,
         "original": "large/huge/enormous",
         "translate": "большой, огромный",
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 105,
+        "number": 105,
         "original": "vast",
         "translate": "обширный",
         "isActive": true
     },
     {
-        "id": 12,
+        "id": 106,
+        "number": 106,
         "original": "small",
         "translate": "маленький",
         "isActive": true
     },
     {
-        "id": 13,
+        "id": 107,
+        "number": 107,
         "original": "tiny",
         "translate": "крошечный",
         "isActive": true
     },
     {
-        "id": 14,
+        "id": 108,
+        "number": 108,
         "original": "narrow",
         "translate": "узкий",
         "isActive": true
     },
     {
-        "id": 15,
+        "id": 109,
+        "number": 109,
         "original": "short",
         "translate": "короткий, низкий",
         "isActive": true
     },
     {
-        "id": 16,
+        "id": 110,
+        "number": 110,
         "original": "low",
         "translate": "низкий",
         "isActive": true
     },
     {
-        "id": 17,
+        "id": 111,
+        "number": 111,
         "original": "shallow",
         "translate": "мелкий, неглубокий",
         "isActive": true
     },
     {
-        "id": 18,
+        "id": 112,
+        "number": 112,
         "original": "thin",
         "translate": "тонкий",
         "isActive": true
     },
     {
-        "id": 19,
+        "id": 113,
+        "number": 113,
         "original": "thick",
         "translate": "толстый",
         "isActive": true
     },
     {
-        "id": 20,
+        "id": 114,
+        "number": 114,
         "original": "vertical",
         "translate": "вертикальный",
         "isActive": true
     },
     {
-        "id": 21,
+        "id": 115,
+        "number": 115,
         "original": "horizontal",
         "translate": "горизонтальный",
         "isActive": true
     },
     {
-        "id": 22,
+        "id": 116,
+        "number": 116,
         "original": "diagonal",
         "translate": "диагональный",
         "isActive": true
     },
     {
-        "id": 23,
+        "id": 117,
+        "number": 117,
         "original": "parallel",
         "translate": "параллельный",
         "isActive": true
     },
     {
-        "id": 24,
+        "id": 118,
+        "number": 118,
         "original": "square",
         "translate": "квадрат, квадратный",
         "isActive": true
     },
     {
-        "id": 25,
+        "id": 119,
+        "number": 119,
         "original": "rectangle",
         "translate": "прямоугольник",
         "isActive": true
     },
     {
-        "id": 26,
+        "id": 120,
+        "number": 120,
         "original": "rectangular",
         "translate": "прямоугольный",
         "isActive": true
     },
     {
-        "id": 27,
+        "id": 121,
+        "number": 121,
         "original": "triangle",
         "translate": "треугольник",
         "isActive": true
     },
     {
-        "id": 28,
+        "id": 122,
+        "number": 122,
         "original": "triangular",
         "translate": "треугольный",
         "isActive": true
     },
     {
-        "id": 29,
+        "id": 123,
+        "number": 123,
         "original": "cube",
         "translate": "куб, кубик",
         "isActive": true
     },
     {
-        "id": 30,
+        "id": 124,
+        "number": 124,
         "original": "circle",
         "translate": "круг",
         "isActive": true
     },
     {
-        "id": 31,
+        "id": 125,
+        "number": 125,
         "original": "circular/round",
         "translate": "круглый",
         "isActive": true
     },
     {
-        "id": 32,
+        "id": 126,
+        "number": 126,
         "original": "semi-circle",
         "translate": "полукруг",
         "isActive": true
     },
     {
-        "id": 33,
+        "id": 127,
+        "number": 127,
         "original": "semi-circular",
         "translate": "полукруглый",
         "isActive": true
     },
     {
-        "id": 34,
+        "id": 128,
+        "number": 128,
         "original": "oval",
         "translate": "овал, овальный",
         "isActive": true
     },
     {
-        "id": 35,
+        "id": 129,
+        "number": 129,
         "original": "sphere",
         "translate": "шар, сфера",
         "isActive": true
     },
     {
-        "id": 36,
+        "id": 130,
+        "number": 130,
         "original": "three-dimensional",
         "translate": "трёхмерный",
         "isActive": true
     },
     {
-        "id": 37,
+        "id": 131,
+        "number": 131,
         "original": "egg/heart/pear/star…-shaped",
         "translate": "в форме яйца/сердца/груши/звезды…",
         "isActive": true
     },
     {
-        "id": 38,
+        "id": 132,
+        "number": 132,
         "original": "angle",
         "translate": "угол",
         "isActive": true

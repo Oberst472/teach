@@ -4,78 +4,91 @@
         "items": [
             {
                 "id": 1,
+                "number": 1,
                 "original": "to handle<br>We need to <b>handle</b> errors properly.",
                 "translate": "обрабатывать / справляться<br>Нам нужно правильно <b>обрабатывать</b> ошибки.",
                 "isActive": true
             },
             {
                 "id": 2,
+                "number": 2,
                 "original": "to retrieve<br>This query <b>retrieves</b> all active users.",
                 "translate": "извлекать, получать<br>Этот запрос <b>извлекает</b> всех активных пользователей.",
                 "isActive": true
             },
             {
                 "id": 3,
+                "number": 3,
                 "original": "appropriate<br>Choose an <b>appropriate</b> data structure.",
                 "translate": "подходящий, целесообразный, приемлемый<br>Выбери <b>подходящую</b> структуру данных.",
                 "isActive": true
             },
             {
                 "id": 4,
+                "number": 4,
                 "original": "frequently<br>We deploy <b>frequently</b>, several times a day.",
                 "translate": "зачастую, нередко, регулярно<br>Мы <b>регулярно</b> деплоим, несколько раз в день.",
                 "isActive": true
             },
             {
                 "id": 5,
+                "number": 5,
                 "original": "to consume<br>These tabs <b>consume</b> a lot of memory.",
                 "translate": "потреблять<br>Эти вкладки <b>потребляют</b> много памяти.",
                 "isActive": true
             },
             {
                 "id": 6,
+                "number": 6,
                 "original": "consumers<br>The queue has three <b>consumers</b>.",
                 "translate": "потребители<br>У очереди три <b>потребителя</b>.",
                 "isActive": true
             },
             {
                 "id": 7,
+                "number": 7,
                 "original": "to ensure<br>Tests <b>ensure</b> that the code works.",
                 "translate": "обеспечивать, гарантировать<br>Тесты <b>гарантируют</b>, что код работает.",
                 "isActive": true
             },
             {
                 "id": 8,
+                "number": 8,
                 "original": "to insure<br>I want to <b>insure</b> my car.",
                 "translate": "страховать<br>Я хочу <b>застраховать</b> машину.",
                 "isActive": true
             },
             {
                 "id": 9,
+                "number": 9,
                 "original": "downsides<br>What are the <b>downsides</b> of this approach?",
                 "translate": "недостатки, минусы<br>Какие <b>недостатки</b> у этого подхода?",
                 "isActive": true
             },
             {
                 "id": 10,
+                "number": 10,
                 "original": "comprehensive<br>We wrote <b>comprehensive</b> documentation.",
                 "translate": "комплексный, всесторонний, исчерпывающий<br>Мы написали <b>подробную</b> документацию.",
                 "isActive": true
             },
             {
                 "id": 11,
+                "number": 11,
                 "original": "outdated<br>This library is <b>outdated</b>.",
                 "translate": "устаревший<br>Эта библиотека <b>устарела</b>.",
                 "isActive": true
             },
             {
                 "id": 12,
+                "number": 12,
                 "original": "to expose<br>The module <b>exposes</b> a public method.",
                 "translate": "сделать доступным, открыть наружу<br>Модуль <b>делает доступным</b> публичный метод.",
                 "isActive": true
             },
             {
                 "id": 13,
+                "number": 13,
                 "original": "various<br>The app supports <b>various</b> file formats.",
                 "translate": "различный, разнообразный<br>Приложение поддерживает <b>различные</b> форматы файлов.",
                 "isActive": true
