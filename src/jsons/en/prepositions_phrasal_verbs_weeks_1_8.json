@@ -216,7 +216,7 @@
     {
         "id": 35,
         "number": 11,
-        "original": "What's the weather <b>like</b> today?",
+        "original": "What's the weather <b>like</b> today?<br><small>What + be + … + <b>like</b>? — «какой?», просьба описать (like ≠ «нравиться»).<br>What's your boss like? — Какой у тебя начальник?<br>What was the hotel like? — Каким был отель?</small>",
         "translate": "Какая сегодня погода?",
         "isActive": true
     },
