@@ -7,6 +7,8 @@
                 "number": 1,
                 "original": "to appreciate",
                 "translate": "ценить",
+                "typingOriginal": "I really <b>appreciate</b> your help.",
+                "typingTranslate": "Я очень <b>ценю</b> твою помощь.",
                 "isActive": true
             },
             {
@@ -14,6 +16,8 @@
                 "number": 2,
                 "original": "to avoid",
                 "translate": "избегать",
+                "typingOriginal": "Try to <b>avoid</b> sugar and fast food.",
+                "typingTranslate": "Старайся <b>избегать</b> сахара и фастфуда.",
                 "isActive": true
             },
             {
@@ -21,6 +25,8 @@
                 "number": 3,
                 "original": "to change",
                 "translate": "менять, изменять",
+                "typingOriginal": "I want to <b>change</b> my password.",
+                "typingTranslate": "Я хочу <b>изменить</b> свой пароль.",
                 "isActive": true
             },
             {
@@ -28,6 +34,8 @@
                 "number": 4,
                 "original": "to confirm",
                 "translate": "подтверждать",
+                "typingOriginal": "Please <b>confirm</b> your email address.",
+                "typingTranslate": "Пожалуйста, <b>подтвердите</b> ваш адрес электронной почты.",
                 "isActive": true
             },
             {
@@ -35,6 +43,8 @@
                 "number": 5,
                 "original": "to decide (to do sth)",
                 "translate": "решить (что-то сделать)",
+                "typingOriginal": "We <b>decided</b> to stay at home.",
+                "typingTranslate": "Мы <b>решили</b> остаться дома.",
                 "isActive": true
             },
             {
@@ -42,6 +52,8 @@
                 "number": 6,
                 "original": "to face",
                 "translate": "столкнуться с, смотреть в лицо (трудностям)",
+                "typingOriginal": "We <b>face</b> the same problem every year.",
+                "typingTranslate": "Мы <b>сталкиваемся с</b> одной и той же проблемой каждый год.",
                 "isActive": true
             },
             {
@@ -49,6 +61,8 @@
                 "number": 7,
                 "original": "to guess",
                 "translate": "угадывать, догадываться",
+                "typingOriginal": "Can you <b>guess</b> how old I am?",
+                "typingTranslate": "Можешь <b>угадать</b>, сколько мне лет?",
                 "isActive": true
             },
             {
@@ -56,6 +70,8 @@
                 "number": 8,
                 "original": "to hurry up",
                 "translate": "поторопиться",
+                "typingOriginal": "<b>Hurry up</b>, we are late!",
+                "typingTranslate": "<b>Поторопись</b>, мы опаздываем!",
                 "isActive": true
             },
             {
@@ -63,6 +79,8 @@
                 "number": 9,
                 "original": "to improve",
                 "translate": "улучшить",
+                "typingOriginal": "I want to <b>improve</b> my English.",
+                "typingTranslate": "Я хочу <b>улучшить</b> свой английский.",
                 "isActive": true
             },
             {
@@ -70,6 +88,8 @@
                 "number": 10,
                 "original": "to join",
                 "translate": "присоединиться",
+                "typingOriginal": "Would you like to <b>join</b> us for dinner?",
+                "typingTranslate": "Не хочешь <b>присоединиться</b> к нам за ужином?",
                 "isActive": true
             },
             {
@@ -77,6 +97,8 @@
                 "number": 11,
                 "original": "to let sb do sth",
                 "translate": "позволить кому-то что-то сделать",
+                "typingOriginal": "My parents never <b>let</b> me stay out late.",
+                "typingTranslate": "Мои родители никогда не <b>позволяли</b> мне гулять допоздна.",
                 "isActive": true
             },
             {
@@ -84,6 +106,8 @@
                 "number": 12,
                 "original": "to mean",
                 "translate": "иметь в виду",
+                "typingOriginal": "What do you <b>mean</b>?",
+                "typingTranslate": "Что ты <b>имеешь в виду</b>?",
                 "isActive": true
             },
             {
@@ -91,6 +115,8 @@
                 "number": 13,
                 "original": "to promise (to do sth)",
                 "translate": "обещать (что-то сделать)",
+                "typingOriginal": "He <b>promised</b> to call me tonight.",
+                "typingTranslate": "Он <b>обещал</b> позвонить мне сегодня вечером.",
                 "isActive": true
             },
             {
@@ -98,6 +124,8 @@
                 "number": 14,
                 "original": "to realise",
                 "translate": "осознать, понять",
+                "typingOriginal": "I didn't <b>realise</b> it was so late.",
+                "typingTranslate": "Я не <b>осознавал</b>, что уже так поздно.",
                 "isActive": true
             },
             {
@@ -105,6 +133,8 @@
                 "number": 15,
                 "original": "to receive",
                 "translate": "получить",
+                "typingOriginal": "I <b>received</b> your letter yesterday.",
+                "typingTranslate": "Вчера я <b>получил</b> твоё письмо.",
                 "isActive": true
             },
             {
@@ -112,6 +142,8 @@
                 "number": 16,
                 "original": "to require",
                 "translate": "требовать",
+                "typingOriginal": "This work <b>requires</b> patience.",
+                "typingTranslate": "Эта работа <b>требует</b> терпения.",
                 "isActive": true
             },
             {
@@ -119,6 +151,8 @@
                 "number": 17,
                 "original": "to seem",
                 "translate": "казаться",
+                "typingOriginal": "You <b>seem</b> tired today.",
+                "typingTranslate": "Ты <b>кажешься</b> уставшим сегодня.",
                 "isActive": true
             },
             {
@@ -126,6 +160,8 @@
                 "number": 18,
                 "original": "to support",
                 "translate": "поддерживать",
+                "typingOriginal": "My friends always <b>support</b> me.",
+                "typingTranslate": "Мои друзья всегда меня <b>поддерживают</b>.",
                 "isActive": true
             },
             {
@@ -133,6 +169,8 @@
                 "number": 19,
                 "original": "to suppose",
                 "translate": "предполагать",
+                "typingOriginal": "I <b>suppose</b> you are right.",
+                "typingTranslate": "<b>Полагаю</b>, ты прав.",
                 "isActive": true
             },
             {
@@ -140,6 +178,8 @@
                 "number": 20,
                 "original": "to try",
                 "translate": "пытаться, пробовать",
+                "typingOriginal": "I will <b>try</b> to help you.",
+                "typingTranslate": "Я <b>попробую</b> тебе помочь.",
                 "isActive": true
             }
         ]
@@ -152,6 +192,8 @@
                 "number": 1,
                 "original": "to comment <b>on</b> sth",
                 "translate": "комментировать что-то",
+                "typingOriginal": "He refused to <b>comment on</b> the news.",
+                "typingTranslate": "Он отказался <b>комментировать</b> новости.",
                 "isActive": true
             },
             {
@@ -159,6 +201,8 @@
                 "number": 2,
                 "original": "to criticise sb <b>for</b> (sth / doing sth)",
                 "translate": "критиковать кого-то за (что-то)",
+                "typingOriginal": "She <b>criticised</b> him <b>for</b> being late.",
+                "typingTranslate": "Она <b>раскритиковала</b> его <b>за</b> опоздание.",
                 "isActive": true
             },
             {
@@ -166,6 +210,8 @@
                 "number": 3,
                 "original": "to differ <b>from</b>",
                 "translate": "отличаться от",
+                "typingOriginal": "My opinion <b>differs from</b> yours.",
+                "typingTranslate": "Моё мнение <b>отличается от</b> твоего.",
                 "isActive": true
             },
             {
@@ -173,6 +219,8 @@
                 "number": 4,
                 "original": "to disapprove <b>of</b> (sth / doing sth) (≠ to approve <b>of</b>)",
                 "translate": "не одобрять (что-то) (≠ одобрять)",
+                "typingOriginal": "My parents <b>disapprove of</b> smoking.",
+                "typingTranslate": "Мои родители <b>не одобряют</b> курение.",
                 "isActive": true
             },
             {
@@ -180,6 +228,8 @@
                 "number": 5,
                 "original": "to result <b>from</b>",
                 "translate": "быть результатом, происходить из",
+                "typingOriginal": "The accident <b>resulted from</b> a mistake.",
+                "typingTranslate": "Авария <b>произошла из-за</b> ошибки.",
                 "isActive": true
             },
             {
@@ -187,6 +237,8 @@
                 "number": 6,
                 "original": "to result <b>in</b>",
                 "translate": "приводить к, заканчиваться (чем-то)",
+                "typingOriginal": "The talks <b>resulted in</b> a new contract.",
+                "typingTranslate": "Переговоры <b>привели к</b> новому контракту.",
                 "isActive": true
             }
         ]
@@ -199,6 +251,8 @@
                 "number": 1,
                 "original": "to fall out with sb (over sth)",
                 "translate": "поссориться с кем-то (из-за чего-то)",
+                "typingOriginal": "She <b>fell out with</b> her sister over money.",
+                "typingTranslate": "Она <b>поссорилась с</b> сестрой из-за денег.",
                 "isActive": true
             },
             {
@@ -206,6 +260,8 @@
                 "number": 2,
                 "original": "to fall behind",
                 "translate": "отставать, иметь задолженность",
+                "typingOriginal": "I was ill and <b>fell behind</b> at school.",
+                "typingTranslate": "Я болел и <b>отстал</b> в школе.",
                 "isActive": true
             },
             {
@@ -213,6 +269,8 @@
                 "number": 3,
                 "original": "to fall for sth",
                 "translate": "попасться на (уловку)",
+                "typingOriginal": "I can't believe you <b>fell for</b> that trick.",
+                "typingTranslate": "Не могу поверить, что ты <b>попался на</b> эту уловку.",
                 "isActive": true
             },
             {
@@ -220,6 +278,8 @@
                 "number": 4,
                 "original": "to fall for sb",
                 "translate": "влюбиться в кого-то",
+                "typingOriginal": "He <b>fell for</b> her at first sight.",
+                "typingTranslate": "Он <b>влюбился в</b> неё с первого взгляда.",
                 "isActive": true
             },
             {
@@ -227,6 +287,8 @@
                 "number": 5,
                 "original": "to fall through",
                 "translate": "провалиться, сорваться (о планах)",
+                "typingOriginal": "Our holiday plans <b>fell through</b>.",
+                "typingTranslate": "Наши планы на отпуск <b>сорвались</b>.",
                 "isActive": true
             }
         ]

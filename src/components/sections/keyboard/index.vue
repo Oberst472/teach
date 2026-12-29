@@ -4,7 +4,7 @@
       <header class="section-keyboard__header">
         <span class="section-keyboard__title">Typing practice</span>
         <span class="section-keyboard__stat">{{ Math.min(data.index + 1, queue.length) }} / {{ queue.length }}</span>
-        <span class="section-keyboard__stat section-keyboard__stat--mistakes">mistakes: {{ data.mistakes }}</span>
+        <span class="section-keyboard__stat section-keyboard__stat--mistakes">with mistakes: {{ data.mistakes }}</span>
         <label class="section-keyboard__toggle">
           <input type="checkbox" v-model="data.hideTarget" @change="focusInput">
           hide English
@@ -13,16 +13,17 @@
       </header>
 
       <template v-if="current">
-        <div class="section-keyboard__hint">{{ current.hint }}</div>
+        <div class="section-keyboard__hint" v-html="current.hint"></div>
 
         <div class="section-keyboard__target" :class="{'section-keyboard__target--done': isDone}">
           <span
               v-for="(char, index) in current.target"
               :key="index"
               class="section-keyboard__char"
-              :class="`section-keyboard__char--${charStatus(index)}`"
+              :class="[`section-keyboard__char--${charStatus(index)}`, {'section-keyboard__char--key': isDone && current.isKey[index]}]"
           >{{ charView(char, index) }}</span>
         </div>
+        <div v-if="isDone && current.note" class="section-keyboard__note" v-html="current.note"></div>
 
         <!-- A one-line textarea: browsers don't offer autofill suggestions for it, unlike <input> -->
         <textarea
@@ -38,7 +39,7 @@
             autocapitalize="off"
             spellcheck="false"
             @keydown.esc="emits('onClose')"
-            @keydown.enter.prevent
+            @keydown.enter.prevent="onEnter"
         ></textarea>
 
         <div class="section-keyboard__actions">
@@ -48,13 +49,13 @@
 
         <p class="section-keyboard__help">
           Type the English for the Russian hint. Mistakes turn red — fix them with Backspace.
-          The phrase is accepted automatically. Capital letters don't matter.
+          The phrase is accepted automatically, Enter skips the pause after it. Capital letters don't matter.
         </p>
       </template>
 
       <div v-else class="section-keyboard__finish">
         <div class="section-keyboard__finish-title">Done! 🎉</div>
-        <div>{{ queue.length }} phrases, {{ data.mistakes }} mistakes, {{ data.skipped }} skipped</div>
+        <div>{{ queue.length }} phrases, {{ data.mistakes }} with mistakes, {{ data.skipped }} skipped</div>
         <button class="section-keyboard__btn" @click="restart">Again</button>
       </div>
     </div>
@@ -70,13 +71,15 @@ export default {
 
 <script setup lang="ts">
 
-import {computed, nextTick, onMounted, reactive, ref, watch} from "vue";
+import {computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch} from "vue";
 
 interface Props {
   items: {
     id: number,
     original: string,
     translate: string,
+    typingOriginal?: string,
+    typingTranslate?: string,
     isActive: boolean,
   }[]
 }
@@ -88,15 +91,41 @@ const input = ref(null)
 const data = reactive({
   value: '',
   index: 0,
-  mistakes: 0,
+  mistakes: 0, // cards with at least one wrong letter
+  hasMistake: false, // in the current card
   skipped: 0,
   hideTarget: true,
   seed: 1
 })
 
-const stripHtml = (text: string) => text.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()
-// Case-insensitive, and typographic apostrophes match the plain one
-const normalize = (char: string) => char.toLowerCase().replace(/[’‘`]/g, "'")
+let nextTimer = null
+
+// Splits a card side into its first line and the rest: an example or a note
+const splitLines = function (text: string) {
+  const [first, ...rest] = text.split(/<br\s*\/?>/i)
+  return {first: first.trim(), rest: rest.join('<br>')}
+}
+
+// Plain characters to type, and which of them were inside <b>
+const parseTarget = function (html: string) {
+  let target = ''
+  const isKey = []
+  let isBold = false
+  for (const part of html.replace(/\s+/g, ' ').trim().split(/(<[^>]*>)/)) {
+    if (part.startsWith('<')) {
+      if (/^<\/?b>$/i.test(part)) isBold = !part.startsWith('</')
+      continue
+    }
+    for (const char of part) {
+      target += char
+      isKey.push(isBold)
+    }
+  }
+  return {target, isKey}
+}
+
+// Case-insensitive, accents are optional (fiancé), and typographic apostrophes and dashes match the plain ones
+const normalize = (char: string) => char.normalize('NFD')[0].toLowerCase().replace(/[’‘`]/g, "'").replace(/[–—]/g, '-')
 
 const shuffle = function (array) {
   const arr = [...array]
@@ -107,13 +136,21 @@ const shuffle = function (array) {
   return arr
 }
 
-// English (`original`) is typed; Russian (`translate`) is the hint
+// English is typed, Russian is the hint. A card can have its own sentence for this mode
+// (`typingOriginal` / `typingTranslate`); otherwise the first line of the card is used.
+// The note is shown once the phrase is typed: the card itself, or what followed its first line
 const queue = computed(() => {
   data.seed
-  return shuffle(props.items.map(item => ({
-    target: stripHtml(item.original),
-    hint: stripHtml(item.translate),
-  })))
+  return shuffle(props.items.map(item => {
+    const original = splitLines(item.original)
+    const translate = splitLines(item.translate)
+    const hasSentence = Boolean(item.typingOriginal && item.typingTranslate)
+    return {
+      ...parseTarget(hasSentence ? item.typingOriginal : original.first),
+      hint: hasSentence ? item.typingTranslate : translate.first,
+      note: hasSentence ? `${original.first} — ${translate.first}` : original.rest,
+    }
+  }))
 })
 
 const current = computed(() => queue.value[data.index])
@@ -134,17 +171,23 @@ const charStatus = function (index: number) {
 const charView = function (char: string, index: number) {
   const status = charStatus(index)
   if (status === 'wrong') return data.value[index] === ' ' ? '␣' : data.value[index]
-  if (data.hideTarget && (status === 'pending' || status === 'current') && /[a-z0-9]/i.test(char)) return '_'
+  if (data.hideTarget && (status === 'pending' || status === 'current') && /[\p{L}\p{N}]/u.test(char)) return '_'
   return char
 }
 
 const focusInput = () => nextTick(() => input.value?.focus())
 
 const next = function () {
+  clearTimeout(nextTimer)
   if (!isDone.value) data.skipped++
   data.value = ''
+  data.hasMistake = false
   data.index++
   focusInput()
+}
+
+const onEnter = function (event) {
+  if (isDone.value && !event.repeat) next()
 }
 
 // Replaces everything from the first mistake with the correct next letter
@@ -157,7 +200,9 @@ const giveHint = function () {
 }
 
 const restart = function () {
+  clearTimeout(nextTimer)
   data.value = ''
+  data.hasMistake = false
   data.index = 0
   data.mistakes = 0
   data.skipped = 0
@@ -166,13 +211,18 @@ const restart = function () {
 }
 
 watch(() => data.value, (value, oldValue = '') => {
-  if (value.length > oldValue.length && !isCorrectAt(value.length - 1)) data.mistakes++
-  if (isDone.value) setTimeout(next, 700)
+  if (!data.hasMistake && value.length > oldValue.length && !isCorrectAt(value.length - 1)) {
+    data.hasMistake = true
+    data.mistakes++
+  }
+  // Leave time to read the note
+  if (isDone.value) nextTimer = setTimeout(next, current.value.note ? 2500 : 700)
 })
 
 watch(() => props.items, restart)
 
 onMounted(focusInput)
+onBeforeUnmount(() => clearTimeout(nextTimer))
 
 </script>
 
@@ -259,7 +309,19 @@ onMounted(focusInput)
     }
   }
 
+  &__note {
+    margin: -10px 0 20px;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+  }
+
   &__char {
+    &--key {
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 6px;
+    }
+
     &--pending {
       color: rgba(255, 255, 255, 0.35);
     }

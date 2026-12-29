@@ -232,6 +232,8 @@
         "number": 1,
         "original": "cheerful",
         "translate": "жизнерадостный, весёлый",
+        "typingOriginal": "She is always <b>cheerful</b> in the morning.",
+        "typingTranslate": "Утром она всегда <b>жизнерадостная</b>.",
         "isActive": true
     },
     {
@@ -245,6 +247,8 @@
         "number": 2,
         "original": "easy-going",
         "translate": "спокойный, лёгкий в общении",
+        "typingOriginal": "My boss is friendly and <b>easy-going</b>.",
+        "typingTranslate": "Мой начальник дружелюбный и <b>лёгкий в общении</b>.",
         "isActive": true
     },
     {
@@ -252,6 +256,8 @@
         "number": 3,
         "original": "generous",
         "translate": "щедрый",
+        "typingOriginal": "It was very <b>generous</b> of you to pay.",
+        "typingTranslate": "Очень <b>щедро</b> с твоей стороны, что ты заплатил.",
         "isActive": true
     },
     {
@@ -277,6 +283,8 @@
         "number": 4,
         "original": "jealous",
         "translate": "ревнивый, завистливый",
+        "typingOriginal": "He gets <b>jealous</b> when she talks to other men.",
+        "typingTranslate": "Он <b>ревнует</b>, когда она разговаривает с другими мужчинами.",
         "isActive": true
     },
     {
@@ -290,6 +298,8 @@
         "number": 5,
         "original": "mean",
         "translate": "скупой, жадный",
+        "typingOriginal": "He is too <b>mean</b> to buy us a coffee.",
+        "typingTranslate": "Он слишком <b>скупой</b>, чтобы купить нам кофе.",
         "isActive": true
     },
     {
@@ -309,6 +319,8 @@
         "number": 6,
         "original": "nosy",
         "translate": "любопытный, сующий нос в чужие дела",
+        "typingOriginal": "Our <b>nosy</b> neighbour asks too many questions.",
+        "typingTranslate": "Наш <b>любопытный</b> сосед задаёт слишком много вопросов.",
         "isActive": true
     },
     {
@@ -322,6 +334,8 @@
         "number": 7,
         "original": "outgoing",
         "translate": "общительный, открытый",
+        "typingOriginal": "She is <b>outgoing</b> and makes friends easily.",
+        "typingTranslate": "Она <b>общительная</b> и легко заводит друзей.",
         "isActive": true
     },
     {
@@ -371,6 +385,8 @@
         "number": 8,
         "original": "thoughtful",
         "translate": "заботливый, внимательный к другим",
+        "typingOriginal": "Thank you for the flowers, that was very <b>thoughtful</b>.",
+        "typingTranslate": "Спасибо за цветы, это было очень <b>заботливо</b>.",
         "isActive": true
     },
     {
@@ -378,6 +394,8 @@
         "number": 9,
         "original": "vain",
         "translate": "тщеславный, самовлюблённый",
+        "typingOriginal": "He is so <b>vain</b> that he loves every mirror.",
+        "typingTranslate": "Он такой <b>самовлюблённый</b>, что любит каждое зеркало.",
         "isActive": true
     },
     {
@@ -385,6 +403,8 @@
         "number": 10,
         "original": "amazed",
         "translate": "изумлённый, поражённый",
+        "typingOriginal": "I was <b>amazed</b> by the view.",
+        "typingTranslate": "Я был <b>поражён</b> видом.",
         "isActive": true
     },
     {
@@ -392,6 +412,8 @@
         "number": 11,
         "original": "anxious",
         "translate": "встревоженный, обеспокоенный",
+        "typingOriginal": "She feels <b>anxious</b> before every flight.",
+        "typingTranslate": "Она чувствует себя <b>встревоженной</b> перед каждым полётом.",
         "isActive": true
     },
     {
@@ -417,6 +439,8 @@
         "number": 12,
         "original": "delighted",
         "translate": "восхищённый, очень довольный",
+        "typingOriginal": "We were <b>delighted</b> with our new house.",
+        "typingTranslate": "Мы были <b>очень довольны</b> нашим новым домом.",
         "isActive": true
     },
     {
@@ -430,6 +454,8 @@
         "number": 13,
         "original": "embarrassed",
         "translate": "смущённый, сконфуженный",
+        "typingOriginal": "I was <b>embarrassed</b> because I forgot his name.",
+        "typingTranslate": "Я был <b>смущён</b>, потому что забыл его имя.",
         "isActive": true
     },
     {
@@ -449,6 +475,8 @@
         "number": 14,
         "original": "grateful",
         "translate": "благодарный",
+        "typingOriginal": "I am very <b>grateful</b> for your help.",
+        "typingTranslate": "Я очень <b>благодарен</b> за твою помощь.",
         "isActive": true
     },
     {
@@ -480,6 +508,8 @@
         "number": 15,
         "original": "upset",
         "translate": "расстроенный, огорчённый",
+        "typingOriginal": "She was <b>upset</b> about the bad news.",
+        "typingTranslate": "Она была <b>расстроена</b> из-за плохих новостей.",
         "isActive": true
     },
     {
@@ -541,6 +571,8 @@
         "number": 16,
         "original": "to fancy",
         "translate": "хотеть, быть не прочь (чего-то)",
+        "typingOriginal": "Do you <b>fancy</b> a cup of tea?",
+        "typingTranslate": "<b>Хочешь</b> чашку чая?",
         "isActive": true
     },
     {
@@ -566,6 +598,8 @@
         "number": 17,
         "original": "to mind",
         "translate": "возражать, иметь что-то против (обычно в отрицаниях и вопросах: Do you mind…? / I don't mind…)",
+        "typingOriginal": "Do you <b>mind</b> if I open the window?",
+        "typingTranslate": "Ты не <b>против</b>, если я открою окно?",
         "isActive": true
     },
     {
@@ -579,6 +613,8 @@
         "number": 18,
         "original": "to pretend",
         "translate": "притворяться",
+        "typingOriginal": "He <b>pretended</b> to be asleep.",
+        "typingTranslate": "Он <b>притворился</b> спящим.",
         "isActive": true
     },
     {
@@ -628,6 +664,8 @@
         "number": 19,
         "original": "chef",
         "translate": "повар (в ресторане)",
+        "typingOriginal": "The <b>chef</b> prepared a special dinner for us.",
+        "typingTranslate": "<b>Повар</b> приготовил для нас особый ужин.",
         "isActive": true
     },
     {
@@ -635,6 +673,8 @@
         "number": 20,
         "original": "estate agent",
         "translate": "агент по недвижимости, риелтор",
+        "typingOriginal": "The <b>estate agent</b> showed us three flats.",
+        "typingTranslate": "<b>Риелтор</b> показал нам три квартиры.",
         "isActive": true
     },
     {
@@ -702,6 +742,8 @@
         "number": 21,
         "original": "tailor",
         "translate": "портной",
+        "typingOriginal": "The <b>tailor</b> made him a new suit.",
+        "typingTranslate": "<b>Портной</b> сшил ему новый костюм.",
         "isActive": true
     },
     {
@@ -811,6 +853,8 @@
         "number": 22,
         "original": "mild",
         "translate": "мягкий (о погоде, климате)",
+        "typingOriginal": "The winters here are quite <b>mild</b>.",
+        "typingTranslate": "Зимы здесь довольно <b>мягкие</b>.",
         "isActive": true
     },
     {
@@ -818,6 +862,8 @@
         "number": 23,
         "original": "to clear up",
         "translate": "проясняться (о погоде)",
+        "typingOriginal": "I hope the weather <b>clears up</b> by noon.",
+        "typingTranslate": "Надеюсь, погода <b>прояснится</b> к полудню.",
         "isActive": true
     },
     {

@@ -4,6 +4,8 @@
         "number": 1,
         "original": "rich/wealthy/well-off",
         "translate": "богатый, состоятельный",
+        "typingOriginal": "His parents are very <b>wealthy</b>.",
+        "typingTranslate": "Его родители очень <b>богатые</b>.",
         "isActive": true
     },
     {
@@ -11,6 +13,8 @@
         "number": 2,
         "original": "broke / hard up",
         "translate": "на мели, без денег",
+        "typingOriginal": "I can't go out, I'm <b>broke</b>.",
+        "typingTranslate": "Я не могу никуда пойти, я <b>на мели</b>.",
         "isActive": true
     },
     {
@@ -18,6 +22,8 @@
         "number": 3,
         "original": "poor",
         "translate": "бедный",
+        "typingOriginal": "She grew up in a <b>poor</b> family.",
+        "typingTranslate": "Она выросла в <b>бедной</b> семье.",
         "isActive": true
     },
     {
@@ -25,6 +31,8 @@
         "number": 4,
         "original": "poverty",
         "translate": "бедность, нищета",
+        "typingOriginal": "Many people here live in <b>poverty</b>.",
+        "typingTranslate": "Многие люди здесь живут в <b>бедности</b>.",
         "isActive": true
     },
     {
@@ -32,6 +40,8 @@
         "number": 5,
         "original": "can't afford",
         "translate": "не мочь себе позволить (что-то)",
+        "typingOriginal": "We <b>can't afford</b> a new car.",
+        "typingTranslate": "Мы <b>не можем позволить себе</b> новую машину.",
         "isActive": true
     },
     {
@@ -39,6 +49,8 @@
         "number": 6,
         "original": "debt",
         "translate": "долг",
+        "typingOriginal": "He finally paid off his <b>debt</b>.",
+        "typingTranslate": "Он наконец выплатил свой <b>долг</b>.",
         "isActive": true
     },
     {
@@ -46,6 +58,8 @@
         "number": 7,
         "original": "loan",
         "translate": "заём, кредит",
+        "typingOriginal": "She took out a <b>loan</b> to open a cafe.",
+        "typingTranslate": "Она взяла <b>кредит</b>, чтобы открыть кафе.",
         "isActive": true
     },
     {
@@ -53,6 +67,8 @@
         "number": 8,
         "original": "mortgage",
         "translate": "ипотека",
+        "typingOriginal": "We pay our <b>mortgage</b> every month.",
+        "typingTranslate": "Мы платим <b>ипотеку</b> каждый месяц.",
         "isActive": true
     },
     {
@@ -60,6 +76,8 @@
         "number": 9,
         "original": "overdraft",
         "translate": "овердрафт, превышение кредита",
+        "typingOriginal": "The bank gave me an <b>overdraft</b>.",
+        "typingTranslate": "Банк предоставил мне <b>овердрафт</b>.",
         "isActive": true
     },
     {
@@ -67,6 +85,8 @@
         "number": 10,
         "original": "instalment",
         "translate": "взнос (при рассрочке)",
+        "typingOriginal": "We are paying for the sofa in <b>instalments</b>.",
+        "typingTranslate": "Мы платим за диван <b>взносами</b>.",
         "isActive": true
     },
     {
@@ -74,6 +94,8 @@
         "number": 11,
         "original": "interest",
         "translate": "проценты (по кредиту)",
+        "typingOriginal": "How much <b>interest</b> does the bank charge?",
+        "typingTranslate": "Какие <b>проценты</b> берёт банк?",
         "isActive": true
     },
     {
@@ -81,6 +103,8 @@
         "number": 12,
         "original": "account",
         "translate": "счёт (в банке)",
+        "typingOriginal": "I would like to open an <b>account</b>.",
+        "typingTranslate": "Я хотел бы открыть <b>счёт</b>.",
         "isActive": true
     },
     {
@@ -88,6 +112,8 @@
         "number": 13,
         "original": "cash machine / cashpoint / ATM",
         "translate": "банкомат",
+        "typingOriginal": "Is there a <b>cash machine</b> near here?",
+        "typingTranslate": "Здесь поблизости есть <b>банкомат</b>?",
         "isActive": true
     },
     {
@@ -95,6 +121,8 @@
         "number": 14,
         "original": "currency",
         "translate": "валюта",
+        "typingOriginal": "What is the <b>currency</b> of Japan?",
+        "typingTranslate": "Какая <b>валюта</b> в Японии?",
         "isActive": true
     },
     {
@@ -102,6 +130,8 @@
         "number": 15,
         "original": "exchange rate",
         "translate": "курс обмена валют",
+        "typingOriginal": "The <b>exchange rate</b> is better at the bank.",
+        "typingTranslate": "В банке <b>курс обмена</b> лучше.",
         "isActive": true
     },
     {
@@ -109,6 +139,8 @@
         "number": 16,
         "original": "tax",
         "translate": "налог",
+        "typingOriginal": "How much <b>tax</b> do you pay?",
+        "typingTranslate": "Какой <b>налог</b> ты платишь?",
         "isActive": true
     },
     {
@@ -116,6 +148,8 @@
         "number": 17,
         "original": "tip",
         "translate": "чаевые",
+        "typingOriginal": "We left the waiter a good <b>tip</b>.",
+        "typingTranslate": "Мы оставили официанту хорошие <b>чаевые</b>.",
         "isActive": true
     },
     {
@@ -123,6 +157,8 @@
         "number": 18,
         "original": "refund",
         "translate": "возврат денег",
+        "typingOriginal": "I would like a <b>refund</b>, please.",
+        "typingTranslate": "Я хотел бы <b>возврат денег</b>, пожалуйста.",
         "isActive": true
     },
     {
@@ -130,6 +166,8 @@
         "number": 19,
         "original": "savings",
         "translate": "сбережения",
+        "typingOriginal": "She spent all her <b>savings</b> on the trip.",
+        "typingTranslate": "Она потратила все свои <b>сбережения</b> на поездку.",
         "isActive": true
     },
     {
@@ -137,6 +175,8 @@
         "number": 20,
         "original": "to borrow",
         "translate": "брать взаймы (у кого-то)",
+        "typingOriginal": "Can I <b>borrow</b> some money from you?",
+        "typingTranslate": "Можно мне <b>занять</b> у тебя немного денег?",
         "isActive": true
     },
     {
@@ -144,6 +184,8 @@
         "number": 21,
         "original": "to lend",
         "translate": "давать взаймы (кому-то)",
+        "typingOriginal": "Can you <b>lend</b> me ten dollars?",
+        "typingTranslate": "Можешь <b>одолжить</b> мне десять долларов?",
         "isActive": true
     },
     {
@@ -151,6 +193,8 @@
         "number": 22,
         "original": "to owe sb",
         "translate": "быть должным кому-то",
+        "typingOriginal": "You still <b>owe</b> me twenty pounds.",
+        "typingTranslate": "Ты всё ещё <b>должен</b> мне двадцать фунтов.",
         "isActive": true
     },
     {
@@ -158,6 +202,8 @@
         "number": 23,
         "original": "to pay back",
         "translate": "вернуть долг",
+        "typingOriginal": "I will <b>pay</b> you <b>back</b> on Friday.",
+        "typingTranslate": "Я <b>верну</b> тебе <b>долг</b> в пятницу.",
         "isActive": true
     },
     {
@@ -165,6 +211,8 @@
         "number": 24,
         "original": "to earn peanuts",
         "translate": "получать гроши",
+        "typingOriginal": "He works all day and <b>earns peanuts</b>.",
+        "typingTranslate": "Он работает весь день и <b>получает гроши</b>.",
         "isActive": true
     },
     {
@@ -172,6 +220,8 @@
         "number": 25,
         "original": "to make ends meet",
         "translate": "сводить концы с концами",
+        "typingOriginal": "It is hard to <b>make ends meet</b> these days.",
+        "typingTranslate": "В наши дни трудно <b>сводить концы с концами</b>.",
         "isActive": true
     },
     {
@@ -179,6 +229,8 @@
         "number": 26,
         "original": "to be/live on the breadline",
         "translate": "жить за чертой бедности",
+        "typingOriginal": "Many families <b>live on the breadline</b>.",
+        "typingTranslate": "Многие семьи <b>живут за чертой бедности</b>.",
         "isActive": true
     },
     {
@@ -186,6 +238,8 @@
         "number": 27,
         "original": "to tighten one's belt",
         "translate": "затянуть пояс",
+        "typingOriginal": "We will have to <b>tighten our belts</b> this year.",
+        "typingTranslate": "В этом году нам придётся <b>затянуть пояса</b>.",
         "isActive": true
     },
     {
@@ -193,6 +247,8 @@
         "number": 28,
         "original": "to pay in(to)",
         "translate": "внести (деньги на счёт)",
+        "typingOriginal": "I want to <b>pay in</b> some money.",
+        "typingTranslate": "Я хочу <b>внести</b> немного денег на счёт.",
         "isActive": true
     },
     {
@@ -200,6 +256,8 @@
         "number": 29,
         "original": "to take out / to withdraw",
         "translate": "снять (деньги)",
+        "typingOriginal": "I need to <b>withdraw</b> some money.",
+        "typingTranslate": "Мне нужно <b>снять</b> немного денег.",
         "isActive": true
     },
     {
@@ -207,6 +265,8 @@
         "number": 30,
         "original": "to pay by (credit) card",
         "translate": "платить (кредитной) картой",
+        "typingOriginal": "Can I <b>pay by card</b>?",
+        "typingTranslate": "Можно <b>заплатить картой</b>?",
         "isActive": true
     },
     {
@@ -214,6 +274,8 @@
         "number": 31,
         "original": "to pay (in) cash",
         "translate": "платить наличными",
+        "typingOriginal": "I would like to <b>pay in cash</b>.",
+        "typingTranslate": "Я хотел бы <b>заплатить наличными</b>.",
         "isActive": true
     },
     {
@@ -221,6 +283,8 @@
         "number": 32,
         "original": "to inherit money",
         "translate": "унаследовать деньги",
+        "typingOriginal": "She <b>inherited money</b> from her aunt.",
+        "typingTranslate": "Она <b>унаследовала деньги</b> от тёти.",
         "isActive": true
     },
     {
@@ -228,6 +292,8 @@
         "number": 33,
         "original": "company",
         "translate": "компания, фирма",
+        "typingOriginal": "He runs a small <b>company</b>.",
+        "typingTranslate": "Он управляет небольшой <b>компанией</b>.",
         "isActive": true
     },
     {
@@ -235,6 +301,8 @@
         "number": 34,
         "original": "office",
         "translate": "офис",
+        "typingOriginal": "I left my keys at the <b>office</b>.",
+        "typingTranslate": "Я оставил ключи в <b>офисе</b>.",
         "isActive": true
     },
     {
@@ -242,6 +310,8 @@
         "number": 35,
         "original": "(job) interview",
         "translate": "собеседование (при приёме на работу)",
+        "typingOriginal": "I have a <b>job interview</b> tomorrow.",
+        "typingTranslate": "Завтра у меня <b>собеседование</b>.",
         "isActive": true
     },
     {
@@ -249,6 +319,8 @@
         "number": 36,
         "original": "experience",
         "translate": "опыт",
+        "typingOriginal": "Do you have any <b>experience</b> in sales?",
+        "typingTranslate": "У тебя есть <b>опыт</b> в продажах?",
         "isActive": true
     },
     {
@@ -256,6 +328,8 @@
         "number": 37,
         "original": "qualifications",
         "translate": "квалификация",
+        "typingOriginal": "She has the right <b>qualifications</b> for this job.",
+        "typingTranslate": "У неё подходящая <b>квалификация</b> для этой работы.",
         "isActive": true
     },
     {
@@ -263,6 +337,8 @@
         "number": 38,
         "original": "contract",
         "translate": "контракт, договор",
+        "typingOriginal": "Read the <b>contract</b> before you sign it.",
+        "typingTranslate": "Прочитай <b>договор</b>, прежде чем подписать его.",
         "isActive": true
     },
     {
@@ -270,6 +346,8 @@
         "number": 39,
         "original": "department",
         "translate": "отдел",
+        "typingOriginal": "She works in the sales <b>department</b>.",
+        "typingTranslate": "Она работает в <b>отделе</b> продаж.",
         "isActive": true
     },
     {
@@ -277,6 +355,8 @@
         "number": 40,
         "original": "duty/responsibility",
         "translate": "обязанность",
+        "typingOriginal": "Answering emails is one of my <b>duties</b>.",
+        "typingTranslate": "Отвечать на письма — одна из моих <b>обязанностей</b>.",
         "isActive": true
     },
     {
@@ -284,6 +364,8 @@
         "number": 41,
         "original": "full-time",
         "translate": "на полную ставку",
+        "typingOriginal": "He found a <b>full-time</b> job.",
+        "typingTranslate": "Он нашёл работу <b>на полную ставку</b>.",
         "isActive": true
     },
     {
@@ -291,6 +373,8 @@
         "number": 42,
         "original": "part-time",
         "translate": "на неполную ставку, на полставки",
+        "typingOriginal": "She works <b>part-time</b> in a bookshop.",
+        "typingTranslate": "Она работает <b>на полставки</b> в книжном магазине.",
         "isActive": true
     },
     {
@@ -298,6 +382,8 @@
         "number": 43,
         "original": "onboarding/orientation/induction",
         "translate": "адаптация, введение нового сотрудника в должность",
+        "typingOriginal": "<b>Onboarding</b> takes two weeks in our company.",
+        "typingTranslate": "<b>Адаптация</b> в нашей компании занимает две недели.",
         "isActive": true
     },
     {
@@ -305,6 +391,8 @@
         "number": 44,
         "original": "self-employed",
         "translate": "самозанятый, работающий на себя",
+        "typingOriginal": "I have been <b>self-employed</b> for five years.",
+        "typingTranslate": "Я уже пять лет <b>работаю на себя</b>.",
         "isActive": true
     },
     {
@@ -312,6 +400,8 @@
         "number": 45,
         "original": "reception",
         "translate": "ресепшен, приёмная",
+        "typingOriginal": "Please leave your key at <b>reception</b>.",
+        "typingTranslate": "Пожалуйста, оставьте ключ на <b>ресепшене</b>.",
         "isActive": true
     },
     {
@@ -319,6 +409,8 @@
         "number": 46,
         "original": "staff",
         "translate": "персонал",
+        "typingOriginal": "The hotel <b>staff</b> were very helpful.",
+        "typingTranslate": "<b>Персонал</b> отеля был очень отзывчивым.",
         "isActive": true
     },
     {
@@ -326,6 +418,8 @@
         "number": 47,
         "original": "colleague/workmate",
         "translate": "коллега",
+        "typingOriginal": "I had lunch with a <b>colleague</b>.",
+        "typingTranslate": "Я обедал с <b>коллегой</b>.",
         "isActive": true
     },
     {
@@ -333,6 +427,8 @@
         "number": 48,
         "original": "boss",
         "translate": "начальник",
+        "typingOriginal": "My <b>boss</b> is on holiday this week.",
+        "typingTranslate": "Мой <b>начальник</b> на этой неделе в отпуске.",
         "isActive": true
     },
     {
@@ -340,6 +436,8 @@
         "number": 49,
         "original": "client/customer",
         "translate": "клиент",
+        "typingOriginal": "I am meeting a <b>client</b> at three.",
+        "typingTranslate": "В три я встречаюсь с <b>клиентом</b>.",
         "isActive": true
     },
     {
@@ -347,6 +445,8 @@
         "number": 50,
         "original": "meeting",
         "translate": "встреча, совещание",
+        "typingOriginal": "The <b>meeting</b> lasted two hours.",
+        "typingTranslate": "<b>Совещание</b> длилось два часа.",
         "isActive": true
     },
     {
@@ -354,6 +454,8 @@
         "number": 51,
         "original": "report",
         "translate": "отчёт",
+        "typingOriginal": "I have to finish this <b>report</b> today.",
+        "typingTranslate": "Я должен закончить этот <b>отчёт</b> сегодня.",
         "isActive": true
     },
     {
@@ -361,6 +463,8 @@
         "number": 52,
         "original": "goal",
         "translate": "цель",
+        "typingOriginal": "My <b>goal</b> is to speak English well.",
+        "typingTranslate": "Моя <b>цель</b> — хорошо говорить по-английски.",
         "isActive": true
     },
     {
@@ -368,6 +472,8 @@
         "number": 53,
         "original": "flexible working hours",
         "translate": "гибкий рабочий график",
+        "typingOriginal": "Our company offers <b>flexible working hours</b>.",
+        "typingTranslate": "Наша компания предлагает <b>гибкий рабочий график</b>.",
         "isActive": true
     },
     {
@@ -375,6 +481,8 @@
         "number": 54,
         "original": "lunchtime",
         "translate": "обеденное время",
+        "typingOriginal": "I usually go for a walk at <b>lunchtime</b>.",
+        "typingTranslate": "В <b>обеденное время</b> я обычно хожу гулять.",
         "isActive": true
     },
     {
@@ -382,6 +490,8 @@
         "number": 55,
         "original": "to do an internship",
         "translate": "проходить стажировку",
+        "typingOriginal": "She is <b>doing an internship</b> at a bank.",
+        "typingTranslate": "Она <b>проходит стажировку</b> в банке.",
         "isActive": true
     },
     {
@@ -389,6 +499,8 @@
         "number": 56,
         "original": "intern",
         "translate": "стажёр, практикант",
+        "typingOriginal": "The new <b>intern</b> is very clever.",
+        "typingTranslate": "Новый <b>стажёр</b> очень умный.",
         "isActive": true
     },
     {
@@ -396,6 +508,8 @@
         "number": 57,
         "original": "to get a job",
         "translate": "получить работу",
+        "typingOriginal": "He <b>got a job</b> at a hospital.",
+        "typingTranslate": "Он <b>получил работу</b> в больнице.",
         "isActive": true
     },
     {
@@ -403,6 +517,8 @@
         "number": 58,
         "original": "to get a (pay) rise",
         "translate": "получить повышение зарплаты",
+        "typingOriginal": "I <b>got a pay rise</b> last month.",
+        "typingTranslate": "В прошлом месяце я <b>получил повышение зарплаты</b>.",
         "isActive": true
     },
     {
@@ -410,6 +526,8 @@
         "number": 59,
         "original": "to get promoted",
         "translate": "получить повышение (в должности)",
+        "typingOriginal": "She <b>got promoted</b> after two years.",
+        "typingTranslate": "Она <b>получила повышение</b> через два года.",
         "isActive": true
     },
     {
@@ -417,6 +535,8 @@
         "number": 60,
         "original": "to do business with",
         "translate": "вести дела с",
+        "typingOriginal": "We <b>do business with</b> a German company.",
+        "typingTranslate": "Мы <b>ведём дела с</b> немецкой компанией.",
         "isActive": true
     },
     {
@@ -424,6 +544,8 @@
         "number": 61,
         "original": "to fill in",
         "translate": "заполнять",
+        "typingOriginal": "Please <b>fill in</b> this form.",
+        "typingTranslate": "Пожалуйста, <b>заполните</b> эту анкету.",
         "isActive": true
     },
     {
@@ -431,6 +553,8 @@
         "number": 62,
         "original": "to sign",
         "translate": "подписывать",
+        "typingOriginal": "Where do I have to <b>sign</b>?",
+        "typingTranslate": "Где я должен <b>подписать</b>?",
         "isActive": true
     },
     {
@@ -438,6 +562,8 @@
         "number": 63,
         "original": "to invest in",
         "translate": "инвестировать в",
+        "typingOriginal": "They <b>invested in</b> a new factory.",
+        "typingTranslate": "Они <b>инвестировали в</b> новый завод.",
         "isActive": true
     },
     {
@@ -445,6 +571,8 @@
         "number": 64,
         "original": "to earn",
         "translate": "зарабатывать",
+        "typingOriginal": "How much does a teacher <b>earn</b>?",
+        "typingTranslate": "Сколько <b>зарабатывает</b> учитель?",
         "isActive": true
     },
     {
@@ -452,6 +580,8 @@
         "number": 65,
         "original": "to work as",
         "translate": "работать кем-то",
+        "typingOriginal": "She <b>works as</b> a nurse.",
+        "typingTranslate": "Она <b>работает</b> медсестрой.",
         "isActive": true
     },
     {
@@ -459,6 +589,8 @@
         "number": 66,
         "original": "to work for",
         "translate": "работать на (какую-то компанию)",
+        "typingOriginal": "He <b>works for</b> a big company.",
+        "typingTranslate": "Он <b>работает на</b> большую компанию.",
         "isActive": true
     },
     {
@@ -466,6 +598,8 @@
         "number": 67,
         "original": "to work long hours",
         "translate": "работать допоздна, много часов",
+        "typingOriginal": "Doctors often <b>work long hours</b>.",
+        "typingTranslate": "Врачи часто <b>работают допоздна</b>.",
         "isActive": true
     },
     {
@@ -473,6 +607,8 @@
         "number": 68,
         "original": "to work overtime",
         "translate": "работать сверхурочно",
+        "typingOriginal": "I had to <b>work overtime</b> last week.",
+        "typingTranslate": "На прошлой неделе мне пришлось <b>работать сверхурочно</b>.",
         "isActive": true
     },
     {
@@ -480,6 +616,8 @@
         "number": 69,
         "original": "to hire",
         "translate": "нанимать",
+        "typingOriginal": "We need to <b>hire</b> a new driver.",
+        "typingTranslate": "Нам нужно <b>нанять</b> нового водителя.",
         "isActive": true
     },
     {
@@ -487,6 +625,8 @@
         "number": 70,
         "original": "to fire sb",
         "translate": "увольнять кого-то",
+        "typingOriginal": "They <b>fired</b> him for stealing.",
+        "typingTranslate": "Они <b>уволили</b> его за воровство.",
         "isActive": true
     },
     {
@@ -494,6 +634,8 @@
         "number": 71,
         "original": "to be fired",
         "translate": "быть уволенным",
+        "typingOriginal": "He <b>was fired</b> for being late.",
+        "typingTranslate": "Он <b>был уволен</b> за опоздания.",
         "isActive": true
     },
     {
@@ -501,6 +643,8 @@
         "number": 72,
         "original": "to make sb redundant",
         "translate": "сократить кого-то (по сокращению штата)",
+        "typingOriginal": "The company <b>made</b> fifty people <b>redundant</b>.",
+        "typingTranslate": "Компания <b>сократила</b> пятьдесят человек.",
         "isActive": true
     },
     {
@@ -508,6 +652,8 @@
         "number": 73,
         "original": "to be made redundant",
         "translate": "попасть под сокращение",
+        "typingOriginal": "She <b>was made redundant</b> last year.",
+        "typingTranslate": "В прошлом году она <b>попала под сокращение</b>.",
         "isActive": true
     },
     {
@@ -515,6 +661,8 @@
         "number": 74,
         "original": "to resign / to quit one's job / to give in one's notice",
         "translate": "уволиться по собственному желанию / бросить работу / подать заявление об уходе",
+        "typingOriginal": "He <b>quit his job</b> and moved to Spain.",
+        "typingTranslate": "Он <b>бросил работу</b> и переехал в Испанию.",
         "isActive": true
     },
     {
@@ -522,6 +670,8 @@
         "number": 75,
         "original": "to retire",
         "translate": "уйти на пенсию",
+        "typingOriginal": "My father <b>retired</b> at sixty-five.",
+        "typingTranslate": "Мой отец <b>вышел на пенсию</b> в шестьдесят пять.",
         "isActive": true
     },
     {
@@ -529,6 +679,8 @@
         "number": 76,
         "original": "to be born",
         "translate": "родиться",
+        "typingOriginal": "I <b>was born</b> in a small town.",
+        "typingTranslate": "Я <b>родился</b> в маленьком городе.",
         "isActive": true
     },
     {
@@ -536,6 +688,8 @@
         "number": 77,
         "original": "newborn",
         "translate": "новорождённый",
+        "typingOriginal": "The <b>newborn</b> is sleeping.",
+        "typingTranslate": "<b>Новорождённый</b> спит.",
         "isActive": true
     },
     {
@@ -543,6 +697,8 @@
         "number": 78,
         "original": "baby",
         "translate": "младенец",
+        "typingOriginal": "The <b>baby</b> cried all night.",
+        "typingTranslate": "<b>Младенец</b> плакал всю ночь.",
         "isActive": true
     },
     {
@@ -550,6 +706,8 @@
         "number": 79,
         "original": "toddler",
         "translate": "малыш (который учится ходить)",
+        "typingOriginal": "The <b>toddler</b> is learning to walk.",
+        "typingTranslate": "<b>Малыш</b> учится ходить.",
         "isActive": true
     },
     {
@@ -557,6 +715,8 @@
         "number": 80,
         "original": "childhood",
         "translate": "детство",
+        "typingOriginal": "I had a happy <b>childhood</b>.",
+        "typingTranslate": "У меня было счастливое <b>детство</b>.",
         "isActive": true
     },
     {
@@ -564,6 +724,8 @@
         "number": 81,
         "original": "adolescence",
         "translate": "подростковый возраст, период взросления",
+        "typingOriginal": "<b>Adolescence</b> can be a difficult time.",
+        "typingTranslate": "<b>Подростковый возраст</b> может быть трудным временем.",
         "isActive": true
     },
     {
@@ -571,6 +733,8 @@
         "number": 82,
         "original": "teenager/teen",
         "translate": "подросток",
+        "typingOriginal": "Every <b>teenager</b> needs a phone.",
+        "typingTranslate": "Каждому <b>подростку</b> нужен телефон.",
         "isActive": true
     },
     {
@@ -578,6 +742,8 @@
         "number": 83,
         "original": "to grow up",
         "translate": "вырасти, взрослеть",
+        "typingOriginal": "I <b>grew up</b> near the sea.",
+        "typingTranslate": "Я <b>вырос</b> у моря.",
         "isActive": true
     },
     {
@@ -585,6 +751,8 @@
         "number": 84,
         "original": "to bring up",
         "translate": "воспитывать",
+        "typingOriginal": "She <b>brought up</b> three children alone.",
+        "typingTranslate": "Она <b>воспитала</b> троих детей одна.",
         "isActive": true
     },
     {
@@ -592,6 +760,8 @@
         "number": 85,
         "original": "to be brought up",
         "translate": "быть воспитанным",
+        "typingOriginal": "He <b>was brought up</b> by his grandmother.",
+        "typingTranslate": "Он <b>был воспитан</b> бабушкой.",
         "isActive": true
     },
     {
@@ -599,6 +769,8 @@
         "number": 86,
         "original": "to move house",
         "translate": "переехать (в другой дом)",
+        "typingOriginal": "We are <b>moving house</b> next month.",
+        "typingTranslate": "В следующем месяце мы <b>переезжаем</b>.",
         "isActive": true
     },
     {
@@ -606,6 +778,8 @@
         "number": 87,
         "original": "to get married",
         "translate": "выйти замуж / жениться",
+        "typingOriginal": "They <b>got married</b> in June.",
+        "typingTranslate": "Они <b>поженились</b> в июне.",
         "isActive": true
     },
     {
@@ -613,6 +787,8 @@
         "number": 88,
         "original": "newlyweds",
         "translate": "молодожёны",
+        "typingOriginal": "The <b>newlyweds</b> went to Paris.",
+        "typingTranslate": "<b>Молодожёны</b> поехали в Париж.",
         "isActive": true
     },
     {
@@ -620,6 +796,8 @@
         "number": 89,
         "original": "turning point",
         "translate": "поворотный момент",
+        "typingOriginal": "It was a <b>turning point</b> in my life.",
+        "typingTranslate": "Это был <b>поворотный момент</b> в моей жизни.",
         "isActive": true
     },
     {
@@ -627,6 +805,8 @@
         "number": 90,
         "original": "young",
         "translate": "молодой",
+        "typingOriginal": "He is too <b>young</b> to drive.",
+        "typingTranslate": "Он слишком <b>молод</b>, чтобы водить машину.",
         "isActive": true
     },
     {
@@ -634,6 +814,8 @@
         "number": 91,
         "original": "middle-aged",
         "translate": "средних лет",
+        "typingOriginal": "A <b>middle-aged</b> man opened the door.",
+        "typingTranslate": "Дверь открыл мужчина <b>средних лет</b>.",
         "isActive": true
     },
     {
@@ -641,6 +823,8 @@
         "number": 92,
         "original": "old",
         "translate": "старый",
+        "typingOriginal": "My car is <b>old</b> but reliable.",
+        "typingTranslate": "Моя машина <b>старая</b>, но надёжная.",
         "isActive": true
     },
     {
@@ -648,6 +832,8 @@
         "number": 93,
         "original": "elderly",
         "translate": "пожилой",
+        "typingOriginal": "She looks after her <b>elderly</b> parents.",
+        "typingTranslate": "Она заботится о своих <b>пожилых</b> родителях.",
         "isActive": true
     },
     {
@@ -655,6 +841,8 @@
         "number": 94,
         "original": "to retire",
         "translate": "уйти на пенсию",
+        "typingOriginal": "I want to travel when I <b>retire</b>.",
+        "typingTranslate": "Я хочу путешествовать, когда <b>выйду на пенсию</b>.",
         "isActive": true
     }
 ]

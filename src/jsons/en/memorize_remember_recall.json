@@ -6,6 +6,8 @@
             "number": 1,
             "original": "to memorize<br>Try to <b>memorize</b> these 10 new words.",
             "translate": "запомнить, выучить наизусть<br>Попробуй <b>запомнить</b> эти 10 новых слов.",
+            "typingOriginal": "Try to <b>memorize</b> these 10 new words.",
+            "typingTranslate": "Попробуй <b>запомнить</b> эти 10 новых слов.",
             "isActive": true
         },
         {
@@ -13,6 +15,8 @@
             "number": 2,
             "original": "to remember<br>I <b>remember</b> our first meeting.",
             "translate": "помнить<br>Я <b>помню</b> нашу первую встречу.",
+            "typingOriginal": "I <b>remember</b> our first meeting.",
+            "typingTranslate": "Я <b>помню</b> нашу первую встречу.",
             "isActive": true
         },
         {
@@ -20,6 +24,8 @@
             "number": 3,
             "original": "to recall<br>I can't <b>recall</b> her phone number.",
             "translate": "вспомнить<br>Я не могу <b>вспомнить</b> её номер телефона.",
+            "typingOriginal": "I can't <b>recall</b> her phone number.",
+            "typingTranslate": "Я не могу <b>вспомнить</b> её номер телефона.",
             "isActive": true
         },
         {

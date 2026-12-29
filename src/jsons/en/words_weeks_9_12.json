@@ -4,6 +4,8 @@
         "number": 1,
         "original": "amazing",
         "translate": "удивительный, потрясающий",
+        "typingOriginal": "We had an <b>amazing</b> holiday in Italy.",
+        "typingTranslate": "У нас был <b>потрясающий</b> отпуск в Италии.",
         "isActive": true
     },
     {
@@ -11,6 +13,8 @@
         "number": 2,
         "original": "awful",
         "translate": "ужасный",
+        "typingOriginal": "The food in that cafe was <b>awful</b>.",
+        "typingTranslate": "Еда в том кафе была <b>ужасной</b>.",
         "isActive": true
     },
     {
@@ -18,6 +22,8 @@
         "number": 3,
         "original": "devastated",
         "translate": "опустошённый, убитый горем",
+        "typingOriginal": "She was <b>devastated</b> when her dog died.",
+        "typingTranslate": "Она была <b>убита горем</b>, когда умерла её собака.",
         "isActive": true
     },
     {
@@ -25,6 +31,8 @@
         "number": 4,
         "original": "enormous",
         "translate": "огромный",
+        "typingOriginal": "They live in an <b>enormous</b> house.",
+        "typingTranslate": "Они живут в <b>огромном</b> доме.",
         "isActive": true
     },
     {
@@ -32,6 +40,8 @@
         "number": 5,
         "original": "filthy",
         "translate": "очень грязный",
+        "typingOriginal": "Take off those <b>filthy</b> boots!",
+        "typingTranslate": "Сними эти <b>грязнущие</b> ботинки!",
         "isActive": true
     },
     {
@@ -39,6 +49,8 @@
         "number": 6,
         "original": "furious",
         "translate": "разъярённый, в бешенстве",
+        "typingOriginal": "My dad was <b>furious</b> when I broke his phone.",
+        "typingTranslate": "Папа был <b>в бешенстве</b>, когда я разбил его телефон.",
         "isActive": true
     },
     {
@@ -46,6 +58,8 @@
         "number": 7,
         "original": "gorgeous",
         "translate": "великолепный, ослепительный",
+        "typingOriginal": "You look <b>gorgeous</b> in that dress.",
+        "typingTranslate": "Ты выглядишь <b>великолепно</b> в этом платье.",
         "isActive": true
     },
     {
@@ -53,6 +67,8 @@
         "number": 8,
         "original": "hilarious",
         "translate": "уморительный, очень смешной",
+        "typingOriginal": "His stories are absolutely <b>hilarious</b>.",
+        "typingTranslate": "Его истории просто <b>уморительные</b>.",
         "isActive": true
     },
     {
@@ -60,6 +76,8 @@
         "number": 9,
         "original": "starving",
         "translate": "очень голодный",
+        "typingOriginal": "When is dinner? I'm <b>starving</b>!",
+        "typingTranslate": "Когда ужин? Я <b>умираю с голоду</b>!",
         "isActive": true
     },
     {
@@ -67,6 +85,8 @@
         "number": 10,
         "original": "terrified",
         "translate": "напуганный до ужаса",
+        "typingOriginal": "I am <b>terrified</b> of spiders.",
+        "typingTranslate": "Я <b>до ужаса боюсь</b> пауков.",
         "isActive": true
     },
     {
@@ -74,6 +94,8 @@
         "number": 11,
         "original": "thrilled",
         "translate": "в восторге, взволнованный",
+        "typingOriginal": "She was <b>thrilled</b> with her present.",
+        "typingTranslate": "Она была <b>в восторге</b> от своего подарка.",
         "isActive": true
     },
     {
@@ -81,6 +103,8 @@
         "number": 12,
         "original": "tiny",
         "translate": "крошечный",
+        "typingOriginal": "Their kitchen is <b>tiny</b> but cosy.",
+        "typingTranslate": "Их кухня <b>крошечная</b>, но уютная.",
         "isActive": true
     },
     {
@@ -88,6 +112,8 @@
         "number": 13,
         "original": "action-packed",
         "translate": "насыщенный действием, динамичный",
+        "typingOriginal": "I love <b>action-packed</b> films.",
+        "typingTranslate": "Я люблю <b>динамичные</b> фильмы.",
         "isActive": true
     },
     {
@@ -95,6 +121,8 @@
         "number": 14,
         "original": "boring",
         "translate": "скучный",
+        "typingOriginal": "The lecture was so <b>boring</b> that I fell asleep.",
+        "typingTranslate": "Лекция была такой <b>скучной</b>, что я уснул.",
         "isActive": true
     },
     {
@@ -102,6 +130,8 @@
         "number": 15,
         "original": "catchy",
         "translate": "цепляющий, легко запоминающийся",
+        "typingOriginal": "This song is really <b>catchy</b>.",
+        "typingTranslate": "Эта песня очень <b>цепляющая</b>.",
         "isActive": true
     },
     {
@@ -109,6 +139,8 @@
         "number": 16,
         "original": "complex",
         "translate": "сложный, многоплановый",
+        "typingOriginal": "The film has a <b>complex</b> plot.",
+        "typingTranslate": "У фильма <b>сложный</b> сюжет.",
         "isActive": true
     },
     {
@@ -116,6 +148,8 @@
         "number": 17,
         "original": "dull",
         "translate": "скучный, унылый",
+        "typingOriginal": "It was a <b>dull</b> and rainy day.",
+        "typingTranslate": "Это был <b>унылый</b> и дождливый день.",
         "isActive": true
     },
     {
@@ -123,6 +157,8 @@
         "number": 18,
         "original": "enjoyable",
         "translate": "приятный",
+        "typingOriginal": "We had a very <b>enjoyable</b> evening.",
+        "typingTranslate": "Мы провели очень <b>приятный</b> вечер.",
         "isActive": true
     },
     {
@@ -130,6 +166,8 @@
         "number": 19,
         "original": "entertaining",
         "translate": "занимательный, развлекательный",
+        "typingOriginal": "The show was <b>entertaining</b> for the whole family.",
+        "typingTranslate": "Шоу было <b>занимательным</b> для всей семьи.",
         "isActive": true
     },
     {
@@ -137,6 +175,8 @@
         "number": 20,
         "original": "far-fetched",
         "translate": "надуманный, неправдоподобный",
+        "typingOriginal": "His excuse sounds a bit <b>far-fetched</b>.",
+        "typingTranslate": "Его оправдание звучит немного <b>неправдоподобно</b>.",
         "isActive": true
     },
     {
@@ -144,6 +184,8 @@
         "number": 21,
         "original": "fascinating",
         "translate": "увлекательный, захватывающий",
+        "typingOriginal": "I watched a <b>fascinating</b> film about space.",
+        "typingTranslate": "Я посмотрел <b>увлекательный</b> фильм о космосе.",
         "isActive": true
     },
     {
@@ -151,6 +193,8 @@
         "number": 22,
         "original": "funny",
         "translate": "смешной",
+        "typingOriginal": "He told us a <b>funny</b> joke.",
+        "typingTranslate": "Он рассказал нам <b>смешную</b> шутку.",
         "isActive": true
     },
     {
@@ -158,6 +202,8 @@
         "number": 23,
         "original": "gripping",
         "translate": "захватывающий, увлекательный",
+        "typingOriginal": "The book was so <b>gripping</b> that I read all night.",
+        "typingTranslate": "Книга была такой <b>захватывающей</b>, что я читал всю ночь.",
         "isActive": true
     },
     {
@@ -165,6 +211,8 @@
         "number": 24,
         "original": "heartbreaking",
         "translate": "душераздирающий",
+        "typingOriginal": "The end of the film is <b>heartbreaking</b>.",
+        "typingTranslate": "Конец фильма <b>душераздирающий</b>.",
         "isActive": true
     },
     {
@@ -172,6 +220,8 @@
         "number": 25,
         "original": "humorous",
         "translate": "юмористический",
+        "typingOriginal": "She writes <b>humorous</b> stories for children.",
+        "typingTranslate": "Она пишет <b>юмористические</b> рассказы для детей.",
         "isActive": true
     },
     {
@@ -179,6 +229,8 @@
         "number": 26,
         "original": "interesting",
         "translate": "интересный",
+        "typingOriginal": "I read an <b>interesting</b> article yesterday.",
+        "typingTranslate": "Вчера я прочитал <b>интересную</b> статью.",
         "isActive": true
     },
     {
@@ -186,6 +238,8 @@
         "number": 27,
         "original": "masterpiece",
         "translate": "шедевр",
+        "typingOriginal": "This painting is a real <b>masterpiece</b>.",
+        "typingTranslate": "Эта картина — настоящий <b>шедевр</b>.",
         "isActive": true
     },
     {
@@ -193,6 +247,8 @@
         "number": 28,
         "original": "moving",
         "translate": "трогательный",
+        "typingOriginal": "His speech at the wedding was very <b>moving</b>.",
+        "typingTranslate": "Его речь на свадьбе была очень <b>трогательной</b>.",
         "isActive": true
     },
     {
@@ -200,6 +256,8 @@
         "number": 29,
         "original": "overrated",
         "translate": "переоценённый",
+        "typingOriginal": "I think this film is <b>overrated</b>.",
+        "typingTranslate": "Я думаю, этот фильм <b>переоценён</b>.",
         "isActive": true
     },
     {
@@ -207,6 +265,8 @@
         "number": 30,
         "original": "(un)predictable",
         "translate": "(не)предсказуемый",
+        "typingOriginal": "The ending was too <b>predictable</b>.",
+        "typingTranslate": "Концовка была слишком <b>предсказуемой</b>.",
         "isActive": true
     },
     {
@@ -214,6 +274,8 @@
         "number": 31,
         "original": "remarkable",
         "translate": "выдающийся, замечательный",
+        "typingOriginal": "She is a <b>remarkable</b> woman.",
+        "typingTranslate": "Она <b>выдающаяся</b> женщина.",
         "isActive": true
     },
     {
@@ -221,6 +283,8 @@
         "number": 32,
         "original": "surprising",
         "translate": "удивительный, неожиданный",
+        "typingOriginal": "The results were quite <b>surprising</b>.",
+        "typingTranslate": "Результаты были довольно <b>неожиданными</b>.",
         "isActive": true
     },
     {
@@ -228,6 +292,8 @@
         "number": 33,
         "original": "thought-provoking",
         "translate": "заставляющий задуматься",
+        "typingOriginal": "It is a <b>thought-provoking</b> book.",
+        "typingTranslate": "Это книга, <b>заставляющая задуматься</b>.",
         "isActive": true
     },
     {
@@ -235,6 +301,8 @@
         "number": 34,
         "original": "weird",
         "translate": "странный, чудной",
+        "typingOriginal": "I had a <b>weird</b> dream last night.",
+        "typingTranslate": "Прошлой ночью мне приснился <b>странный</b> сон.",
         "isActive": true
     },
     {
@@ -242,6 +310,8 @@
         "number": 35,
         "original": "nursery (school) / kindergarten",
         "translate": "детский сад",
+        "typingOriginal": "My son goes to <b>kindergarten</b>.",
+        "typingTranslate": "Мой сын ходит в <b>детский сад</b>.",
         "isActive": true
     },
     {
@@ -249,6 +319,8 @@
         "number": 36,
         "original": "primary school",
         "translate": "начальная школа",
+        "typingOriginal": "She teaches at a <b>primary school</b>.",
+        "typingTranslate": "Она преподаёт в <b>начальной школе</b>.",
         "isActive": true
     },
     {
@@ -256,6 +328,8 @@
         "number": 37,
         "original": "secondary/high school",
         "translate": "средняя школа, старшая школа",
+        "typingOriginal": "We met at <b>secondary school</b>.",
+        "typingTranslate": "Мы познакомились в <b>средней школе</b>.",
         "isActive": true
     },
     {
@@ -263,6 +337,8 @@
         "number": 38,
         "original": "state school",
         "translate": "государственная школа",
+        "typingOriginal": "Both of my children go to a <b>state school</b>.",
+        "typingTranslate": "Оба моих ребёнка ходят в <b>государственную школу</b>.",
         "isActive": true
     },
     {
@@ -270,6 +346,8 @@
         "number": 39,
         "original": "vocational school",
         "translate": "профессиональное училище",
+        "typingOriginal": "He learned to cook at a <b>vocational school</b>.",
+        "typingTranslate": "Он научился готовить в <b>профессиональном училище</b>.",
         "isActive": true
     },
     {
@@ -277,6 +355,8 @@
         "number": 40,
         "original": "technical school/college",
         "translate": "техникум",
+        "typingOriginal": "She studied design at a <b>technical college</b>.",
+        "typingTranslate": "Она изучала дизайн в <b>техникуме</b>.",
         "isActive": true
     },
     {
@@ -284,6 +364,8 @@
         "number": 41,
         "original": "boarding school",
         "translate": "школа-интернат",
+        "typingOriginal": "He was sent to a <b>boarding school</b> at the age of ten.",
+        "typingTranslate": "Его отправили в <b>школу-интернат</b> в возрасте десяти лет.",
         "isActive": true
     },
     {
@@ -291,6 +373,8 @@
         "number": 42,
         "original": "head teacher/master",
         "translate": "директор (школы)",
+        "typingOriginal": "The <b>head teacher</b> wants to see your parents.",
+        "typingTranslate": "<b>Директор</b> хочет видеть твоих родителей.",
         "isActive": true
     },
     {
@@ -298,6 +382,8 @@
         "number": 43,
         "original": "deputy head",
         "translate": "заместитель директора",
+        "typingOriginal": "The <b>deputy head</b> is responsible for the timetable.",
+        "typingTranslate": "<b>Заместитель директора</b> отвечает за расписание.",
         "isActive": true
     },
     {
@@ -305,6 +391,8 @@
         "number": 44,
         "original": "form teacher",
         "translate": "классный руководитель",
+        "typingOriginal": "Our <b>form teacher</b> is very kind.",
+        "typingTranslate": "Наш <b>классный руководитель</b> очень добрый.",
         "isActive": true
     },
     {
@@ -312,6 +400,8 @@
         "number": 45,
         "original": "strict",
         "translate": "строгий, требовательный",
+        "typingOriginal": "My parents were very <b>strict</b>.",
+        "typingTranslate": "Мои родители были очень <b>строгими</b>.",
         "isActive": true
     },
     {
@@ -319,6 +409,8 @@
         "number": 46,
         "original": "term",
         "translate": "семестр, четверть",
+        "typingOriginal": "We have three exams this <b>term</b>.",
+        "typingTranslate": "В этом <b>семестре</b> у нас три экзамена.",
         "isActive": true
     },
     {
@@ -326,6 +418,8 @@
         "number": 47,
         "original": "art",
         "translate": "изобразительное искусство",
+        "typingOriginal": "We painted a vase in our <b>art</b> class.",
+        "typingTranslate": "На уроке <b>изобразительного искусства</b> мы рисовали вазу.",
         "isActive": true
     },
     {
@@ -333,6 +427,8 @@
         "number": 48,
         "original": "biology",
         "translate": "биология",
+        "typingOriginal": "We study plants in <b>biology</b>.",
+        "typingTranslate": "На <b>биологии</b> мы изучаем растения.",
         "isActive": true
     },
     {
@@ -340,6 +436,8 @@
         "number": 49,
         "original": "chemistry",
         "translate": "химия",
+        "typingOriginal": "He did an experiment in the <b>chemistry</b> lesson.",
+        "typingTranslate": "Он провёл опыт на уроке <b>химии</b>.",
         "isActive": true
     },
     {
@@ -347,6 +445,8 @@
         "number": 50,
         "original": "economics",
         "translate": "экономика",
+        "typingOriginal": "She is studying <b>economics</b> at university.",
+        "typingTranslate": "Она изучает <b>экономику</b> в университете.",
         "isActive": true
     },
     {
@@ -354,6 +454,8 @@
         "number": 51,
         "original": "geography",
         "translate": "география",
+        "typingOriginal": "I like <b>geography</b> because I love maps.",
+        "typingTranslate": "Я люблю <b>географию</b>, потому что обожаю карты.",
         "isActive": true
     },
     {
@@ -361,6 +463,8 @@
         "number": 52,
         "original": "history",
         "translate": "история",
+        "typingOriginal": "He knows a lot about Russian <b>history</b>.",
+        "typingTranslate": "Он много знает о русской <b>истории</b>.",
         "isActive": true
     },
     {
@@ -368,6 +472,8 @@
         "number": 53,
         "original": "IT (information technology)",
         "translate": "информатика",
+        "typingOriginal": "We learn to write code in <b>IT</b>.",
+        "typingTranslate": "На <b>информатике</b> мы учимся писать код.",
         "isActive": true
     },
     {
@@ -375,6 +481,8 @@
         "number": 54,
         "original": "maths",
         "translate": "математика",
+        "typingOriginal": "I was never good at <b>maths</b>.",
+        "typingTranslate": "Мне никогда не давалась <b>математика</b>.",
         "isActive": true
     },
     {
@@ -382,6 +490,8 @@
         "number": 55,
         "original": "music",
         "translate": "музыка",
+        "typingOriginal": "We sing songs in our <b>music</b> lessons.",
+        "typingTranslate": "На уроках <b>музыки</b> мы поём песни.",
         "isActive": true
     },
     {
@@ -389,6 +499,8 @@
         "number": 56,
         "original": "PE (physical education)",
         "translate": "физкультура",
+        "typingOriginal": "We played football in <b>PE</b> today.",
+        "typingTranslate": "Сегодня на <b>физкультуре</b> мы играли в футбол.",
         "isActive": true
     },
     {
@@ -396,6 +508,8 @@
         "number": 57,
         "original": "physics",
         "translate": "физика",
+        "typingOriginal": "<b>Physics</b> is my favourite subject.",
+        "typingTranslate": "<b>Физика</b> — мой любимый предмет.",
         "isActive": true
     },
     {
@@ -403,6 +517,8 @@
         "number": 58,
         "original": "RE (religious education)",
         "translate": "религиоведение, закон Божий",
+        "typingOriginal": "We talk about different religions in <b>RE</b>.",
+        "typingTranslate": "На <b>религиоведении</b> мы говорим о разных религиях.",
         "isActive": true
     },
     {
@@ -410,6 +526,8 @@
         "number": 59,
         "original": "classes",
         "translate": "занятия",
+        "typingOriginal": "My <b>classes</b> start at nine.",
+        "typingTranslate": "Мои <b>занятия</b> начинаются в девять.",
         "isActive": true
     },
     {
@@ -417,6 +535,8 @@
         "number": 60,
         "original": "deadline",
         "translate": "крайний срок",
+        "typingOriginal": "The <b>deadline</b> is next Friday.",
+        "typingTranslate": "<b>Крайний срок</b> — следующая пятница.",
         "isActive": true
     },
     {
@@ -424,6 +544,8 @@
         "number": 61,
         "original": "finals",
         "translate": "выпускные экзамены",
+        "typingOriginal": "She is preparing for her <b>finals</b>.",
+        "typingTranslate": "Она готовится к <b>выпускным экзаменам</b>.",
         "isActive": true
     },
     {
@@ -431,6 +553,8 @@
         "number": 62,
         "original": "grade/mark",
         "translate": "оценка",
+        "typingOriginal": "I got a good <b>mark</b> in English.",
+        "typingTranslate": "Я получил хорошую <b>оценку</b> по английскому.",
         "isActive": true
     },
     {
@@ -438,6 +562,8 @@
         "number": 63,
         "original": "scholarship",
         "translate": "стипендия",
+        "typingOriginal": "He won a <b>scholarship</b> to Oxford.",
+        "typingTranslate": "Он получил <b>стипендию</b> в Оксфорд.",
         "isActive": true
     },
     {
@@ -445,6 +571,8 @@
         "number": 64,
         "original": "uniform",
         "translate": "школьная форма",
+        "typingOriginal": "Do you have to wear a <b>uniform</b> at school?",
+        "typingTranslate": "Ты должен носить <b>форму</b> в школе?",
         "isActive": true
     },
     {
@@ -452,6 +580,8 @@
         "number": 65,
         "original": "gap year",
         "translate": "год перерыва (например, перед поступлением в вуз)",
+        "typingOriginal": "She travelled around Asia in her <b>gap year</b>.",
+        "typingTranslate": "Она путешествовала по Азии во время <b>года перерыва</b>.",
         "isActive": true
     },
     {
@@ -459,6 +589,8 @@
         "number": 66,
         "original": "faculty",
         "translate": "факультет",
+        "typingOriginal": "He works at the <b>faculty</b> of law.",
+        "typingTranslate": "Он работает на юридическом <b>факультете</b>.",
         "isActive": true
     },
     {
@@ -466,6 +598,8 @@
         "number": 67,
         "original": "graduate",
         "translate": "выпускник",
+        "typingOriginal": "She is a <b>graduate</b> of Moscow University.",
+        "typingTranslate": "Она <b>выпускница</b> Московского университета.",
         "isActive": true
     },
     {
@@ -473,6 +607,8 @@
         "number": 68,
         "original": "postgraduate",
         "translate": "аспирантский, последипломный",
+        "typingOriginal": "He is doing a <b>postgraduate</b> course in London.",
+        "typingTranslate": "Он проходит <b>последипломный</b> курс в Лондоне.",
         "isActive": true
     },
     {
@@ -480,6 +616,8 @@
         "number": 69,
         "original": "bachelor's / master's / doctoral/PhD thesis",
         "translate": "бакалаврская / магистерская / докторская работа",
+        "typingOriginal": "I am writing my <b>master's thesis</b> this year.",
+        "typingTranslate": "В этом году я пишу <b>магистерскую работу</b>.",
         "isActive": true
     },
     {
@@ -487,6 +625,8 @@
         "number": 70,
         "original": "bachelor's degree",
         "translate": "степень бакалавра",
+        "typingOriginal": "He has a <b>bachelor's degree</b> in history.",
+        "typingTranslate": "У него <b>степень бакалавра</b> по истории.",
         "isActive": true
     },
     {
@@ -494,6 +634,8 @@
         "number": 71,
         "original": "master's degree",
         "translate": "степень магистра",
+        "typingOriginal": "She got her <b>master's degree</b> last year.",
+        "typingTranslate": "В прошлом году она получила <b>степень магистра</b>.",
         "isActive": true
     },
     {
@@ -501,6 +643,8 @@
         "number": 72,
         "original": "PhD (Doctor of Philosophy)",
         "translate": "степень доктора (кандидата наук)",
+        "typingOriginal": "My sister has a <b>PhD</b> in physics.",
+        "typingTranslate": "У моей сестры <b>докторская степень</b> по физике.",
         "isActive": true
     },
     {
@@ -508,6 +652,8 @@
         "number": 73,
         "original": "to attend classes",
         "translate": "посещать занятия",
+        "typingOriginal": "You must <b>attend classes</b> every day.",
+        "typingTranslate": "Ты должен <b>посещать занятия</b> каждый день.",
         "isActive": true
     },
     {
@@ -515,6 +661,8 @@
         "number": 74,
         "original": "to cheat in an exam",
         "translate": "списывать на экзамене",
+        "typingOriginal": "He was caught <b>cheating in an exam</b>.",
+        "typingTranslate": "Его поймали, когда он <b>списывал на экзамене</b>.",
         "isActive": true
     },
     {
@@ -522,6 +670,8 @@
         "number": 75,
         "original": "to cram for an exam",
         "translate": "зубрить к экзамену",
+        "typingOriginal": "I stayed up all night <b>cramming for an exam</b>.",
+        "typingTranslate": "Я не спал всю ночь, <b>зубря к экзамену</b>.",
         "isActive": true
     },
     {
@@ -529,6 +679,8 @@
         "number": 76,
         "original": "to do one's homework",
         "translate": "делать домашнее задание",
+        "typingOriginal": "Have you <b>done your homework</b> yet?",
+        "typingTranslate": "Ты уже <b>сделал домашнее задание</b>?",
         "isActive": true
     },
     {
@@ -536,6 +688,8 @@
         "number": 77,
         "original": "to drop out of school/university",
         "translate": "бросить школу/университет",
+        "typingOriginal": "He <b>dropped out of university</b> after a year.",
+        "typingTranslate": "Он <b>бросил университет</b> через год.",
         "isActive": true
     },
     {
@@ -543,6 +697,8 @@
         "number": 78,
         "original": "to fail an exam",
         "translate": "провалить экзамен",
+        "typingOriginal": "She <b>failed the exam</b> because she was ill.",
+        "typingTranslate": "Она <b>провалила экзамен</b>, потому что болела.",
         "isActive": true
     },
     {
@@ -550,6 +706,8 @@
         "number": 79,
         "original": "to pass an exam",
         "translate": "сдать экзамен",
+        "typingOriginal": "I hope I will <b>pass the exam</b>.",
+        "typingTranslate": "Надеюсь, я <b>сдам экзамен</b>.",
         "isActive": true
     },
     {
@@ -557,6 +715,8 @@
         "number": 80,
         "original": "to pay attention",
         "translate": "быть внимательным, слушать внимательно",
+        "typingOriginal": "Please <b>pay attention</b> to the teacher.",
+        "typingTranslate": "Пожалуйста, <b>слушай внимательно</b> учителя.",
         "isActive": true
     },
     {
@@ -564,6 +724,8 @@
         "number": 81,
         "original": "to work hard",
         "translate": "усердно работать",
+        "typingOriginal": "She <b>works hard</b> to support her family.",
+        "typingTranslate": "Она <b>усердно работает</b>, чтобы содержать семью.",
         "isActive": true
     },
     {
@@ -571,6 +733,8 @@
         "number": 82,
         "original": "to play truant / skive",
         "translate": "прогуливать (занятия)",
+        "typingOriginal": "They <b>played truant</b> and went to the cinema.",
+        "typingTranslate": "Они <b>прогуляли занятия</b> и пошли в кино.",
         "isActive": true
     },
     {
@@ -578,6 +742,8 @@
         "number": 83,
         "original": "to take/sit an exam",
         "translate": "сдавать экзамен",
+        "typingOriginal": "We are <b>taking an exam</b> tomorrow.",
+        "typingTranslate": "Завтра мы <b>сдаём экзамен</b>.",
         "isActive": true
     },
     {
@@ -585,6 +751,8 @@
         "number": 84,
         "original": "to retake/resit an exam",
         "translate": "пересдавать экзамен",
+        "typingOriginal": "He has to <b>retake the exam</b> in September.",
+        "typingTranslate": "Ему придётся <b>пересдавать экзамен</b> в сентябре.",
         "isActive": true
     },
     {
@@ -592,6 +760,8 @@
         "number": 85,
         "original": "to be short of breath",
         "translate": "задыхаться, не хватать дыхания",
+        "typingOriginal": "I was <b>short of breath</b> after the run.",
+        "typingTranslate": "После пробежки я <b>задыхался</b>.",
         "isActive": true
     },
     {
@@ -599,6 +769,8 @@
         "number": 86,
         "original": "to be under the weather",
         "translate": "неважно себя чувствовать",
+        "typingOriginal": "I am a bit <b>under the weather</b> today.",
+        "typingTranslate": "Сегодня я немного <b>неважно себя чувствую</b>.",
         "isActive": true
     },
     {
@@ -606,6 +778,8 @@
         "number": 87,
         "original": "to bleed",
         "translate": "кровоточить, истекать кровью",
+        "typingOriginal": "Your finger is <b>bleeding</b>.",
+        "typingTranslate": "У тебя палец <b>кровоточит</b>.",
         "isActive": true
     },
     {
@@ -613,6 +787,8 @@
         "number": 88,
         "original": "to catch a cold",
         "translate": "простудиться",
+        "typingOriginal": "Put on a hat or you will <b>catch a cold</b>.",
+        "typingTranslate": "Надень шапку, а то <b>простудишься</b>.",
         "isActive": true
     },
     {
@@ -620,6 +796,8 @@
         "number": 89,
         "original": "to come down with",
         "translate": "заболеть (чем-то)",
+        "typingOriginal": "I think I am <b>coming down with</b> something.",
+        "typingTranslate": "Кажется, я чем-то <b>заболеваю</b>.",
         "isActive": true
     },
     {
@@ -627,6 +805,8 @@
         "number": 90,
         "original": "to feel dizzy",
         "translate": "чувствовать головокружение",
+        "typingOriginal": "I <b>feel dizzy</b> when I stand up.",
+        "typingTranslate": "У меня <b>кружится голова</b>, когда я встаю.",
         "isActive": true
     },
     {
@@ -634,6 +814,8 @@
         "number": 91,
         "original": "to have a cold",
         "translate": "быть простуженным",
+        "typingOriginal": "I <b>have a cold</b>, so I am staying at home.",
+        "typingTranslate": "Я <b>простужен</b>, поэтому остаюсь дома.",
         "isActive": true
     },
     {
@@ -641,6 +823,8 @@
         "number": 92,
         "original": "to have a cough",
         "translate": "кашлять, иметь кашель",
+        "typingOriginal": "He <b>has a</b> bad <b>cough</b>.",
+        "typingTranslate": "У него сильный <b>кашель</b>.",
         "isActive": true
     },
     {
@@ -648,6 +832,8 @@
         "number": 93,
         "original": "to have a hangover",
         "translate": "иметь похмелье",
+        "typingOriginal": "He <b>had a</b> terrible <b>hangover</b> after the party.",
+        "typingTranslate": "После вечеринки у него было ужасное <b>похмелье</b>.",
         "isActive": true
     },
     {
@@ -655,6 +841,8 @@
         "number": 94,
         "original": "to have a headache / an earache / a stomach ache / a toothache",
         "translate": "болит голова / ухо / живот / зуб",
+        "typingOriginal": "I <b>have a headache</b>, so please be quiet.",
+        "typingTranslate": "У меня <b>болит голова</b>, поэтому, пожалуйста, потише.",
         "isActive": true
     },
     {
@@ -662,6 +850,8 @@
         "number": 95,
         "original": "to have a nosebleed",
         "translate": "идёт кровь из носа",
+        "typingOriginal": "My son often <b>has a nosebleed</b>.",
+        "typingTranslate": "У моего сына часто <b>идёт кровь из носа</b>.",
         "isActive": true
     },
     {
@@ -669,6 +859,8 @@
         "number": 96,
         "original": "to have a rash",
         "translate": "иметь сыпь",
+        "typingOriginal": "The baby <b>has a rash</b> on his arms.",
+        "typingTranslate": "У малыша <b>сыпь</b> на руках.",
         "isActive": true
     },
     {
@@ -676,6 +868,8 @@
         "number": 97,
         "original": "to have a runny nose",
         "translate": "иметь насморк",
+        "typingOriginal": "She <b>has a runny nose</b> and red eyes.",
+        "typingTranslate": "У неё <b>насморк</b> и красные глаза.",
         "isActive": true
     },
     {
@@ -683,6 +877,8 @@
         "number": 98,
         "original": "to have a sore throat",
         "translate": "болит горло",
+        "typingOriginal": "I <b>have a sore throat</b> and can't sing.",
+        "typingTranslate": "У меня <b>болит горло</b>, и я не могу петь.",
         "isActive": true
     },
     {
@@ -690,6 +886,8 @@
         "number": 99,
         "original": "to have a splinter",
         "translate": "занозить, иметь занозу",
+        "typingOriginal": "I <b>have a splinter</b> in my finger.",
+        "typingTranslate": "У меня <b>заноза</b> в пальце.",
         "isActive": true
     },
     {
@@ -697,6 +895,8 @@
         "number": 100,
         "original": "to have a temperature/fever",
         "translate": "иметь температуру/жар",
+        "typingOriginal": "Does he <b>have a temperature</b>?",
+        "typingTranslate": "У него есть <b>температура</b>?",
         "isActive": true
     },
     {
@@ -704,6 +904,8 @@
         "number": 101,
         "original": "to have an ear/eye infection",
         "translate": "иметь инфекцию уха/глаза",
+        "typingOriginal": "She <b>has an ear infection</b> again.",
+        "typingTranslate": "У неё снова <b>инфекция уха</b>.",
         "isActive": true
     },
     {
@@ -711,6 +913,8 @@
         "number": 102,
         "original": "to have diarrhea",
         "translate": "иметь диарею, понос",
+        "typingOriginal": "He <b>had diarrhea</b> after eating at the market.",
+        "typingTranslate": "У него была <b>диарея</b> после еды на рынке.",
         "isActive": true
     },
     {
@@ -718,6 +922,8 @@
         "number": 103,
         "original": "to have flu",
         "translate": "болеть гриппом",
+        "typingOriginal": "Half of the office <b>has flu</b>.",
+        "typingTranslate": "Половина офиса <b>болеет гриппом</b>.",
         "isActive": true
     },
     {
@@ -725,6 +931,8 @@
         "number": 104,
         "original": "to have food poisoning",
         "translate": "иметь пищевое отравление",
+        "typingOriginal": "I <b>had food poisoning</b> on holiday.",
+        "typingTranslate": "В отпуске у меня было <b>пищевое отравление</b>.",
         "isActive": true
     },
     {
@@ -732,6 +940,8 @@
         "number": 105,
         "original": "to have heartburn",
         "translate": "иметь изжогу",
+        "typingOriginal": "Coffee gives me <b>heartburn</b>.",
+        "typingTranslate": "От кофе у меня <b>изжога</b>.",
         "isActive": true
     },
     {
@@ -739,6 +949,8 @@
         "number": 106,
         "original": "to have indigestion",
         "translate": "иметь несварение",
+        "typingOriginal": "I always <b>have indigestion</b> after a big meal.",
+        "typingTranslate": "После плотной еды у меня всегда <b>несварение</b>.",
         "isActive": true
     },
     {
@@ -746,6 +958,8 @@
         "number": 107,
         "original": "to lose one's appetite",
         "translate": "потерять аппетит",
+        "typingOriginal": "She <b>lost her appetite</b> because of stress.",
+        "typingTranslate": "Она <b>потеряла аппетит</b> из-за стресса.",
         "isActive": true
     },
     {
@@ -753,6 +967,8 @@
         "number": 108,
         "original": "to recover",
         "translate": "выздороветь",
+        "typingOriginal": "It took him a month to <b>recover</b>.",
+        "typingTranslate": "Ему понадобился месяц, чтобы <b>выздороветь</b>.",
         "isActive": true
     },
     {
@@ -760,6 +976,8 @@
         "number": 109,
         "original": "to sneeze",
         "translate": "чихать",
+        "typingOriginal": "Cats make me <b>sneeze</b>.",
+        "typingTranslate": "От кошек я <b>чихаю</b>.",
         "isActive": true
     },
     {
@@ -767,6 +985,8 @@
         "number": 110,
         "original": "to vomit / throw up",
         "translate": "рвать, тошнить",
+        "typingOriginal": "The child <b>threw up</b> in the car.",
+        "typingTranslate": "Ребёнка <b>вырвало</b> в машине.",
         "isActive": true
     }
 ]

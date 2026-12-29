@@ -4,6 +4,8 @@
         "number": 1,
         "original": "pinky<br>She hurt her <b>pinky</b> playing volleyball.",
         "translate": "мизинец<br>Она повредила <b>мизинец</b>, играя в волейбол.",
+        "typingOriginal": "She hurt her <b>pinky</b> playing volleyball.",
+        "typingTranslate": "Она повредила <b>мизинец</b>, играя в волейбол.",
         "isActive": true
     },
     {
@@ -11,6 +13,8 @@
         "number": 2,
         "original": "ring finger<br>He wears a wedding ring on his <b>ring finger</b>.",
         "translate": "безымянный палец<br>Он носит обручальное кольцо на <b>безымянном пальце</b>.",
+        "typingOriginal": "He wears a wedding ring on his <b>ring finger</b>.",
+        "typingTranslate": "Он носит обручальное кольцо на <b>безымянном пальце</b>.",
         "isActive": true
     },
     {
@@ -18,6 +22,8 @@
         "number": 3,
         "original": "middle finger<br>The <b>middle finger</b> is usually the longest.",
         "translate": "средний палец<br><b>Средний палец</b> обычно самый длинный.",
+        "typingOriginal": "The <b>middle finger</b> is usually the longest.",
+        "typingTranslate": "<b>Средний палец</b> обычно самый длинный.",
         "isActive": true
     },
     {
@@ -25,6 +31,8 @@
         "number": 4,
         "original": "index finger<br>She pointed at the map with her <b>index finger</b>.",
         "translate": "указательный палец<br>Она показала на карту <b>указательным пальцем</b>.",
+        "typingOriginal": "She pointed at the map with her <b>index finger</b>.",
+        "typingTranslate": "Она показала на карту <b>указательным пальцем</b>.",
         "isActive": true
     },
     {
@@ -32,6 +40,8 @@
         "number": 5,
         "original": "thumb<br>The baby is sucking his <b>thumb</b>.",
         "translate": "большой палец (руки)<br>Малыш сосёт <b>большой палец</b>.",
+        "typingOriginal": "The baby is sucking his <b>thumb</b>.",
+        "typingTranslate": "Малыш сосёт <b>большой палец</b>.",
         "isActive": true
     },
     {
@@ -39,6 +49,8 @@
         "number": 6,
         "original": "palm<br>He held the coin in his <b>palm</b>.",
         "translate": "ладонь<br>Он держал монету на <b>ладони</b>.",
+        "typingOriginal": "He held the coin in his <b>palm</b>.",
+        "typingTranslate": "Он держал монету на <b>ладони</b>.",
         "isActive": true
     },
     {
@@ -46,6 +58,8 @@
         "number": 7,
         "original": "fingernail<br>I broke a <b>fingernail</b> opening the box.",
         "translate": "ноготь (на руке)<br>Я сломала <b>ноготь</b>, открывая коробку.",
+        "typingOriginal": "I broke a <b>fingernail</b> opening the box.",
+        "typingTranslate": "Я сломала <b>ноготь</b>, открывая коробку.",
         "isActive": true
     },
     {
@@ -53,6 +67,8 @@
         "number": 8,
         "original": "phalanges<br>The <b>phalanges</b> are the bones of the fingers and toes.",
         "translate": "фаланги (пальцев)<br><b>Фаланги</b> — это кости пальцев рук и ног.",
+        "typingOriginal": "The <b>phalanges</b> are the bones of the fingers and toes.",
+        "typingTranslate": "<b>Фаланги</b> — это кости пальцев рук и ног.",
         "isActive": true
     },
     {
@@ -60,6 +76,8 @@
         "number": 9,
         "original": "knuckles<br>He knocked on the door with his <b>knuckles</b>.",
         "translate": "костяшки (пальцев)<br>Он постучал в дверь <b>костяшками</b> пальцев.",
+        "typingOriginal": "He knocked on the door with his <b>knuckles</b>.",
+        "typingTranslate": "Он постучал в дверь <b>костяшками</b> пальцев.",
         "isActive": true
     }
 ]

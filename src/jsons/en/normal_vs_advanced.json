@@ -4,6 +4,8 @@
         "number": 1,
         "original": "therefore<br>The road was closed; <b>therefore</b>, we took the train.",
         "translate": "поэтому, следовательно (= so)<br>Дорога была закрыта, <b>поэтому</b> мы поехали на поезде.",
+        "typingOriginal": "The road was closed; <b>therefore</b>, we took the train.",
+        "typingTranslate": "Дорога была закрыта, <b>поэтому</b> мы поехали на поезде.",
         "isActive": true
     },
     {
@@ -11,6 +13,8 @@
         "number": 2,
         "original": "however<br>The hotel is expensive. <b>However</b>, the service is excellent.",
         "translate": "однако (= but)<br>Отель дорогой. <b>Однако</b> обслуживание отличное.",
+        "typingOriginal": "The hotel is expensive. <b>However</b>, the service is excellent.",
+        "typingTranslate": "Отель дорогой. <b>Однако</b> обслуживание отличное.",
         "isActive": true
     },
     {
@@ -18,6 +22,8 @@
         "number": 3,
         "original": "furthermore<br>The flat is small. <b>Furthermore</b>, it is far from the centre.",
         "translate": "кроме того, более того (= and)<br>Квартира маленькая. <b>Кроме того</b>, она далеко от центра.",
+        "typingOriginal": "The flat is small. <b>Furthermore</b>, it is far from the centre.",
+        "typingTranslate": "Квартира маленькая. <b>Кроме того</b>, она далеко от центра.",
         "isActive": true
     },
     {
@@ -25,6 +31,8 @@
         "number": 4,
         "original": "owing to the fact that<br>The flight was delayed <b>owing to the fact that</b> it was snowing.",
         "translate": "ввиду того что, в связи с тем что (= because)<br>Рейс задержали <b>ввиду того, что</b> шёл снег.",
+        "typingOriginal": "The flight was delayed <b>owing to the fact that</b> it was snowing.",
+        "typingTranslate": "Рейс задержали <b>ввиду того, что</b> шёл снег.",
         "isActive": true
     },
     {
@@ -32,6 +40,8 @@
         "number": 5,
         "original": "in addition<br>She speaks French. <b>In addition</b>, she is learning Italian.",
         "translate": "вдобавок, в дополнение (= also)<br>Она говорит по-французски. <b>Вдобавок</b> она учит итальянский.",
+        "typingOriginal": "She speaks French. <b>In addition</b>, she is learning Italian.",
+        "typingTranslate": "Она говорит по-французски. <b>Вдобавок</b> она учит итальянский.",
         "isActive": true
     },
     {
@@ -39,6 +49,8 @@
         "number": 6,
         "original": "provided that<br>You can borrow my car <b>provided that</b> you drive carefully.",
         "translate": "при условии что (= if)<br>Можешь взять мою машину <b>при условии, что</b> будешь ехать осторожно.",
+        "typingOriginal": "You can borrow my car <b>provided that</b> you drive carefully.",
+        "typingTranslate": "Можешь взять мою машину <b>при условии, что</b> будешь ехать осторожно.",
         "isActive": true
     },
     {
@@ -46,6 +58,8 @@
         "number": 7,
         "original": "consequently<br>He missed the deadline and <b>consequently</b> lost the client.",
         "translate": "вследствие этого, в результате (= then)<br>Он сорвал срок и <b>в результате</b> потерял клиента.",
+        "typingOriginal": "He missed the deadline and <b>consequently</b> lost the client.",
+        "typingTranslate": "Он сорвал срок и <b>в результате</b> потерял клиента.",
         "isActive": true
     },
     {
@@ -53,6 +67,8 @@
         "number": 8,
         "original": "nevertheless<br>It was raining. <b>Nevertheless</b>, we went for a walk.",
         "translate": "тем не менее (= though)<br>Шёл дождь. <b>Тем не менее</b> мы пошли гулять.",
+        "typingOriginal": "It was raining. <b>Nevertheless</b>, we went for a walk.",
+        "typingTranslate": "Шёл дождь. <b>Тем не менее</b> мы пошли гулять.",
         "isActive": true
     },
     {
@@ -60,6 +76,8 @@
         "number": 9,
         "original": "alternatively<br>We can meet today. <b>Alternatively</b>, I can call you tomorrow.",
         "translate": "или же, в качестве альтернативы (= or)<br>Мы можем встретиться сегодня. <b>Или же</b> я могу позвонить тебе завтра.",
+        "typingOriginal": "We can meet today. <b>Alternatively</b>, I can call you tomorrow.",
+        "typingTranslate": "Мы можем встретиться сегодня. <b>Или же</b> я могу позвонить тебе завтра.",
         "isActive": true
     },
     {
@@ -67,6 +85,8 @@
         "number": 10,
         "original": "nonetheless<br>The task was difficult. <b>Nonetheless</b>, she finished it on time.",
         "translate": "всё же, тем не менее (= still)<br>Задача была сложной. <b>Всё же</b> она закончила её вовремя.",
+        "typingOriginal": "The task was difficult. <b>Nonetheless</b>, she finished it on time.",
+        "typingTranslate": "Задача была сложной. <b>Всё же</b> она закончила её вовремя.",
         "isActive": true
     },
     {
@@ -74,6 +94,8 @@
         "number": 11,
         "original": "at present<br><b>At present</b>, we have no free rooms.",
         "translate": "в настоящее время (= now)<br><b>В настоящее время</b> у нас нет свободных номеров.",
+        "typingOriginal": "<b>At present</b>, we have no free rooms.",
+        "typingTranslate": "<b>В настоящее время</b> у нас нет свободных номеров.",
         "isActive": true
     },
     {
@@ -81,6 +103,8 @@
         "number": 12,
         "original": "prior to<br>Please read the contract <b>prior to</b> the meeting.",
         "translate": "до, перед (= before)<br>Пожалуйста, прочитайте договор <b>до</b> встречи.",
+        "typingOriginal": "Please read the contract <b>prior to</b> the meeting.",
+        "typingTranslate": "Пожалуйста, прочитайте договор <b>до</b> встречи.",
         "isActive": true
     },
     {
@@ -88,6 +112,8 @@
         "number": 13,
         "original": "subsequently<br>He studied law and <b>subsequently</b> became a judge.",
         "translate": "впоследствии, позднее (= after)<br>Он изучал право и <b>впоследствии</b> стал судьёй.",
+        "typingOriginal": "He studied law and <b>subsequently</b> became a judge.",
+        "typingTranslate": "Он изучал право и <b>впоследствии</b> стал судьёй.",
         "isActive": true
     },
     {
@@ -95,6 +121,8 @@
         "number": 14,
         "original": "such as<br>I enjoy winter sports <b>such as</b> skiing and skating.",
         "translate": "такой как, например (= like)<br>Мне нравятся зимние виды спорта, <b>такие как</b> лыжи и коньки.",
+        "typingOriginal": "I enjoy winter sports <b>such as</b> skiing and skating.",
+        "typingTranslate": "Мне нравятся зимние виды спорта, <b>такие как</b> лыжи и коньки.",
         "isActive": true
     },
     {
@@ -102,6 +130,8 @@
         "number": 15,
         "original": "regarding<br>I am writing <b>regarding</b> your job advertisement.",
         "translate": "относительно, касательно (= about)<br>Я пишу <b>относительно</b> вашего объявления о работе.",
+        "typingOriginal": "I am writing <b>regarding</b> your job advertisement.",
+        "typingTranslate": "Я пишу <b>относительно</b> вашего объявления о работе.",
         "isActive": true
     },
     {
@@ -109,6 +139,8 @@
         "number": 16,
         "original": "to require<br>This job <b>requires</b> a lot of patience.",
         "translate": "требовать, нуждаться (= need)<br>Эта работа <b>требует</b> большого терпения.",
+        "typingOriginal": "This job <b>requires</b> a lot of patience.",
+        "typingTranslate": "Эта работа <b>требует</b> большого терпения.",
         "isActive": true
     },
     {
@@ -116,6 +148,8 @@
         "number": 17,
         "original": "to obtain<br>You must <b>obtain</b> a visa before you travel.",
         "translate": "получать, приобретать (= get)<br>Вы должны <b>получить</b> визу до поездки.",
+        "typingOriginal": "You must <b>obtain</b> a visa before you travel.",
+        "typingTranslate": "Вы должны <b>получить</b> визу до поездки.",
         "isActive": true
     },
     {
@@ -123,6 +157,8 @@
         "number": 18,
         "original": "to demonstrate<br>The results <b>demonstrate</b> that the method works.",
         "translate": "демонстрировать, показывать (= show)<br>Результаты <b>демонстрируют</b>, что метод работает.",
+        "typingOriginal": "The results <b>demonstrate</b> that the method works.",
+        "typingTranslate": "Результаты <b>демонстрируют</b>, что метод работает.",
         "isActive": true
     },
     {
@@ -130,6 +166,8 @@
         "number": 19,
         "original": "to assist<br>Our staff will <b>assist</b> you with your luggage.",
         "translate": "помогать, содействовать (= help)<br>Наши сотрудники <b>помогут</b> вам с багажом.",
+        "typingOriginal": "Our staff will <b>assist</b> you with your luggage.",
+        "typingTranslate": "Наши сотрудники <b>помогут</b> вам с багажом.",
         "isActive": true
     },
     {
@@ -137,6 +175,8 @@
         "number": 20,
         "original": "to employ<br>The researchers <b>employed</b> a new technique.",
         "translate": "применять, использовать (= use)<br>Исследователи <b>применили</b> новую методику.",
+        "typingOriginal": "The researchers <b>employed</b> a new technique.",
+        "typingTranslate": "Исследователи <b>применили</b> новую методику.",
         "isActive": true
     }
 ]
