@@ -797,11 +797,10 @@
     },
     {
         "id": 94,
-        "number": 53,
         "original": "to retire",
         "translate": "уйти на пенсию",
         "typingOriginal": "I want to travel when I <b>retire</b>.",
         "typingTranslate": "Я хочу путешествовать, когда <b>выйду на пенсию</b>.",
-        "isActive": true
+        "isActive": false
     }
 ]
