@@ -1,34 +1,31 @@
 [
     {
         "id": 1,
-        "number": 1,
         "original": "relationship",
         "translate": "отношения",
         "typingOriginal": "They have a very good <b>relationship</b>.",
         "typingTranslate": "У них очень хорошие <b>отношения</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 2,
-        "number": 2,
         "original": "girlfriend",
         "translate": "девушка (подруга)",
         "typingOriginal": "He bought a ring for his <b>girlfriend</b>.",
         "typingTranslate": "Он купил кольцо для своей <b>девушки</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 3,
-        "number": 3,
         "original": "boyfriend",
         "translate": "парень (друг)",
         "typingOriginal": "Her <b>boyfriend</b> plays the guitar.",
         "typingTranslate": "Её <b>парень</b> играет на гитаре.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 4,
-        "number": 4,
+        "number": 1,
         "original": "fiancée",
         "translate": "невеста (до свадьбы)",
         "typingOriginal": "He introduced us to his <b>fiancée</b>.",
@@ -37,7 +34,7 @@
     },
     {
         "id": 5,
-        "number": 5,
+        "number": 2,
         "original": "fiancé",
         "translate": "жених (до свадьбы)",
         "typingOriginal": "Her <b>fiancé</b> works in London.",
@@ -46,7 +43,7 @@
     },
     {
         "id": 6,
-        "number": 6,
+        "number": 3,
         "original": "bride",
         "translate": "невеста (на свадьбе)",
         "typingOriginal": "The <b>bride</b> wore a white dress.",
@@ -55,7 +52,7 @@
     },
     {
         "id": 7,
-        "number": 7,
+        "number": 4,
         "original": "groom",
         "translate": "жених (на свадьбе)",
         "typingOriginal": "The <b>groom</b> was late for the wedding.",
@@ -64,7 +61,7 @@
     },
     {
         "id": 8,
-        "number": 8,
+        "number": 5,
         "original": "bridesmaid",
         "translate": "подружка невесты",
         "typingOriginal": "She asked me to be a <b>bridesmaid</b>.",
@@ -73,7 +70,7 @@
     },
     {
         "id": 9,
-        "number": 9,
+        "number": 6,
         "original": "maid of honour",
         "translate": "главная подружка невесты, свидетельница",
         "typingOriginal": "My sister was my <b>maid of honour</b>.",
@@ -82,7 +79,7 @@
     },
     {
         "id": 10,
-        "number": 10,
+        "number": 7,
         "original": "best man",
         "translate": "шафер, свидетель",
         "typingOriginal": "The <b>best man</b> lost the rings.",
@@ -91,7 +88,7 @@
     },
     {
         "id": 11,
-        "number": 11,
+        "number": 8,
         "original": "hen party/night",
         "translate": "девичник",
         "typingOriginal": "We are planning her <b>hen party</b>.",
@@ -100,7 +97,7 @@
     },
     {
         "id": 12,
-        "number": 12,
+        "number": 9,
         "original": "stag party/night",
         "translate": "мальчишник",
         "typingOriginal": "His <b>stag party</b> was in Prague.",
@@ -109,7 +106,7 @@
     },
     {
         "id": 13,
-        "number": 13,
+        "number": 10,
         "original": "wedding",
         "translate": "свадьба",
         "typingOriginal": "We invited fifty people to our <b>wedding</b>.",
@@ -118,7 +115,7 @@
     },
     {
         "id": 14,
-        "number": 14,
+        "number": 11,
         "original": "wedding reception",
         "translate": "свадебный банкет",
         "typingOriginal": "The <b>wedding reception</b> was held in a hotel.",
@@ -127,25 +124,23 @@
     },
     {
         "id": 15,
-        "number": 15,
         "original": "wife",
         "translate": "жена",
         "typingOriginal": "His <b>wife</b> is a doctor.",
         "typingTranslate": "Его <b>жена</b> врач.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 16,
-        "number": 16,
         "original": "husband",
         "translate": "муж",
         "typingOriginal": "My <b>husband</b> cooks every weekend.",
         "typingTranslate": "Мой <b>муж</b> готовит каждые выходные.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 17,
-        "number": 17,
+        "number": 12,
         "original": "honeymoon",
         "translate": "медовый месяц, свадебное путешествие",
         "typingOriginal": "They went to Greece for their <b>honeymoon</b>.",
@@ -154,7 +149,7 @@
     },
     {
         "id": 18,
-        "number": 18,
+        "number": 13,
         "original": "to fancy sb",
         "translate": "запасть на кого-то, нравиться",
         "typingOriginal": "I think he <b>fancies</b> you.",
@@ -163,7 +158,7 @@
     },
     {
         "id": 19,
-        "number": 19,
+        "number": 14,
         "original": "to go out with sb / see sb",
         "translate": "встречаться с кем-то",
         "typingOriginal": "She is <b>going out with</b> my brother.",
@@ -172,16 +167,15 @@
     },
     {
         "id": 20,
-        "number": 20,
         "original": "to kiss sb",
         "translate": "поцеловать кого-то",
         "typingOriginal": "He <b>kissed</b> her on the cheek.",
         "typingTranslate": "Он <b>поцеловал</b> её в щёку.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 21,
-        "number": 21,
+        "number": 15,
         "original": "to hug sb",
         "translate": "обнять кого-то",
         "typingOriginal": "She <b>hugged</b> her mother at the airport.",
@@ -190,25 +184,23 @@
     },
     {
         "id": 22,
-        "number": 22,
         "original": "to love sb",
         "translate": "любить кого-то",
         "typingOriginal": "I <b>love</b> you more than anything.",
         "typingTranslate": "Я <b>люблю</b> тебя больше всего на свете.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 23,
-        "number": 23,
         "original": "to trust sb",
         "translate": "доверять кому-то",
         "typingOriginal": "You can <b>trust</b> me.",
         "typingTranslate": "Ты можешь <b>доверять</b> мне.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 24,
-        "number": 24,
+        "number": 16,
         "original": "to get engaged (to sb)",
         "translate": "обручиться (с кем-то)",
         "typingOriginal": "They <b>got engaged</b> last summer.",
@@ -217,16 +209,15 @@
     },
     {
         "id": 25,
-        "number": 25,
         "original": "to get married",
         "translate": "выйти замуж / жениться",
         "typingOriginal": "My parents <b>got married</b> very young.",
         "typingTranslate": "Мои родители <b>поженились</b> очень молодыми.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 26,
-        "number": 26,
+        "number": 17,
         "original": "to break up / split up (with sb)",
         "translate": "расстаться (с кем-то)",
         "typingOriginal": "They <b>broke up</b> after a big argument.",
@@ -235,7 +226,7 @@
     },
     {
         "id": 27,
-        "number": 27,
+        "number": 18,
         "original": "to get divorced",
         "translate": "развестись",
         "typingOriginal": "Her parents <b>got divorced</b> in May.",
@@ -244,7 +235,7 @@
     },
     {
         "id": 28,
-        "number": 28,
+        "number": 19,
         "original": "to get custody of the children",
         "translate": "получить опеку над детьми",
         "typingOriginal": "She <b>got custody of the children</b>.",
@@ -253,16 +244,15 @@
     },
     {
         "id": 29,
-        "number": 29,
         "original": "bicycle/bike",
         "translate": "велосипед",
         "typingOriginal": "I go to work by <b>bike</b>.",
         "typingTranslate": "Я езжу на работу на <b>велосипеде</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 30,
-        "number": 30,
+        "number": 20,
         "original": "boat",
         "translate": "лодка",
         "typingOriginal": "We crossed the lake in a <b>boat</b>.",
@@ -271,97 +261,87 @@
     },
     {
         "id": 31,
-        "number": 31,
         "original": "bus",
         "translate": "автобус",
         "typingOriginal": "The <b>bus</b> stops near my house.",
         "typingTranslate": "<b>Автобус</b> останавливается возле моего дома.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 32,
-        "number": 32,
         "original": "car",
         "translate": "машина, автомобиль",
         "typingOriginal": "I parked the <b>car</b> behind the shop.",
         "typingTranslate": "Я припарковал <b>машину</b> за магазином.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 33,
-        "number": 33,
         "original": "coach",
         "translate": "междугородний автобус",
         "typingOriginal": "We went to Edinburgh by <b>coach</b>.",
         "typingTranslate": "Мы поехали в Эдинбург на <b>междугороднем автобусе</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 34,
-        "number": 34,
         "original": "ferry",
         "translate": "паром",
         "typingOriginal": "The <b>ferry</b> leaves in ten minutes.",
         "typingTranslate": "<b>Паром</b> отходит через десять минут.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 35,
-        "number": 35,
         "original": "lorry",
         "translate": "грузовик",
         "typingOriginal": "A big <b>lorry</b> blocked the road.",
         "typingTranslate": "Большой <b>грузовик</b> перегородил дорогу.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 36,
-        "number": 36,
         "original": "motorcycle/motorbike",
         "translate": "мотоцикл",
         "typingOriginal": "He rides a <b>motorbike</b> to work.",
         "typingTranslate": "Он ездит на работу на <b>мотоцикле</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 37,
-        "number": 37,
         "original": "(air)plane",
         "translate": "самолёт",
         "typingOriginal": "The <b>plane</b> landed on time.",
         "typingTranslate": "<b>Самолёт</b> приземлился вовремя.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 38,
-        "number": 38,
         "original": "ship",
         "translate": "корабль",
         "typingOriginal": "The <b>ship</b> sailed to America.",
         "typingTranslate": "<b>Корабль</b> плыл в Америку.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 39,
-        "number": 39,
         "original": "train",
         "translate": "поезд",
         "typingOriginal": "The <b>train</b> was full of tourists.",
         "typingTranslate": "<b>Поезд</b> был полон туристов.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 40,
-        "number": 40,
         "original": "tram",
         "translate": "трамвай",
         "typingOriginal": "Take the <b>tram</b> to the city centre.",
         "typingTranslate": "Поезжай на <b>трамвае</b> до центра города.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 41,
-        "number": 41,
+        "number": 21,
         "original": "arrivals (to arrive)",
         "translate": "прилёт, зона прилёта (прибывать)",
         "typingOriginal": "I will meet you at <b>arrivals</b>.",
@@ -370,7 +350,7 @@
     },
     {
         "id": 42,
-        "number": 42,
+        "number": 22,
         "original": "departures (to depart)",
         "translate": "вылет, зона вылета (отправляться)",
         "typingOriginal": "We said goodbye at <b>departures</b>.",
@@ -379,7 +359,7 @@
     },
     {
         "id": 43,
-        "number": 43,
+        "number": 23,
         "original": "boarding pass/card",
         "translate": "посадочный талон",
         "typingOriginal": "Please show me your <b>boarding pass</b>.",
@@ -388,7 +368,7 @@
     },
     {
         "id": 44,
-        "number": 44,
+        "number": 24,
         "original": "gate",
         "translate": "выход на посадку (в аэропорту)",
         "typingOriginal": "Our flight leaves from <b>gate</b> seven.",
@@ -397,7 +377,7 @@
     },
     {
         "id": 45,
-        "number": 45,
+        "number": 25,
         "original": "baggage (re)claim area",
         "translate": "зона выдачи багажа",
         "typingOriginal": "Wait for me in the <b>baggage claim area</b>.",
@@ -406,7 +386,7 @@
     },
     {
         "id": 46,
-        "number": 46,
+        "number": 26,
         "original": "direct flight",
         "translate": "прямой рейс",
         "typingOriginal": "Is there a <b>direct flight</b> to Rome?",
@@ -415,7 +395,7 @@
     },
     {
         "id": 47,
-        "number": 47,
+        "number": 27,
         "original": "delayed",
         "translate": "задержанный",
         "typingOriginal": "Our flight was <b>delayed</b> by two hours.",
@@ -424,34 +404,31 @@
     },
     {
         "id": 48,
-        "number": 48,
         "original": "cancelled",
         "translate": "отменённый",
         "typingOriginal": "The train was <b>cancelled</b> because of snow.",
         "typingTranslate": "Поезд был <b>отменён</b> из-за снега.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 49,
-        "number": 49,
         "original": "railway station",
         "translate": "железнодорожный вокзал",
         "typingOriginal": "How do I get to the <b>railway station</b>?",
         "typingTranslate": "Как мне добраться до <b>железнодорожного вокзала</b>?",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 50,
-        "number": 50,
         "original": "platform",
         "translate": "платформа, перрон",
         "typingOriginal": "The train leaves from <b>platform</b> two.",
         "typingTranslate": "Поезд отправляется со второй <b>платформы</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 51,
-        "number": 51,
+        "number": 28,
         "original": "compartment",
         "translate": "купе",
         "typingOriginal": "There were four people in our <b>compartment</b>.",
@@ -460,7 +437,7 @@
     },
     {
         "id": 52,
-        "number": 52,
+        "number": 29,
         "original": "ticket office",
         "translate": "билетная касса",
         "typingOriginal": "The <b>ticket office</b> is closed on Sundays.",
@@ -469,7 +446,7 @@
     },
     {
         "id": 53,
-        "number": 53,
+        "number": 30,
         "original": "return ticket / round-trip ticket (≠ one way ticket)",
         "translate": "билет туда и обратно (≠ билет в одну сторону)",
         "typingOriginal": "A <b>return ticket</b> to London, please.",
@@ -478,7 +455,7 @@
     },
     {
         "id": 54,
-        "number": 54,
+        "number": 31,
         "original": "timetable",
         "translate": "расписание",
         "typingOriginal": "Check the <b>timetable</b> for the next bus.",
@@ -487,7 +464,7 @@
     },
     {
         "id": 55,
-        "number": 55,
+        "number": 32,
         "original": "motorway/highway",
         "translate": "автомагистраль, шоссе",
         "typingOriginal": "There was an accident on the <b>motorway</b>.",
@@ -496,16 +473,15 @@
     },
     {
         "id": 56,
-        "number": 56,
         "original": "petrol/gas station",
         "translate": "заправка, АЗС",
         "typingOriginal": "Let's stop at the next <b>petrol station</b>.",
         "typingTranslate": "Давай остановимся на следующей <b>заправке</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 57,
-        "number": 57,
+        "number": 33,
         "original": "directions",
         "translate": "указания, как пройти/проехать",
         "typingOriginal": "I asked a policeman for <b>directions</b>.",
@@ -514,25 +490,23 @@
     },
     {
         "id": 58,
-        "number": 58,
         "original": "travel agency",
         "translate": "туристическое агентство",
         "typingOriginal": "We booked the trip at a <b>travel agency</b>.",
         "typingTranslate": "Мы забронировали поездку в <b>туристическом агентстве</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 59,
-        "number": 59,
         "original": "to travel",
         "translate": "путешествовать",
         "typingOriginal": "I love to <b>travel</b> by train.",
         "typingTranslate": "Я люблю <b>путешествовать</b> на поезде.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 60,
-        "number": 60,
+        "number": 34,
         "original": "to set off/out",
         "translate": "отправляться в путь",
         "typingOriginal": "We <b>set off</b> early in the morning.",
@@ -541,7 +515,7 @@
     },
     {
         "id": 61,
-        "number": 61,
+        "number": 35,
         "original": "to take off",
         "translate": "взлетать (о самолёте)",
         "typingOriginal": "The plane <b>took off</b> an hour late.",
@@ -550,25 +524,23 @@
     },
     {
         "id": 62,
-        "number": 62,
         "original": "to fly",
         "translate": "летать, лететь",
         "typingOriginal": "We are <b>flying</b> to Spain tomorrow.",
         "typingTranslate": "Завтра мы <b>летим</b> в Испанию.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 63,
-        "number": 63,
         "original": "to take a taxi",
         "translate": "взять такси",
         "typingOriginal": "It's late, let's <b>take a taxi</b>.",
         "typingTranslate": "Уже поздно, давай <b>возьмём такси</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 64,
-        "number": 64,
+        "number": 36,
         "original": "to catch (e.g. a bus)",
         "translate": "успеть на (например, автобус)",
         "typingOriginal": "I have to run to <b>catch</b> the bus.",
@@ -577,7 +549,7 @@
     },
     {
         "id": 65,
-        "number": 65,
+        "number": 37,
         "original": "to miss (e.g. a bus)",
         "translate": "опоздать на, не успеть (например, на автобус)",
         "typingOriginal": "Hurry up or we will <b>miss</b> the train.",
@@ -586,7 +558,7 @@
     },
     {
         "id": 66,
-        "number": 66,
+        "number": 38,
         "original": "to fasten one's seat belt (to belt up, to buckle up)",
         "translate": "пристегнуть ремень безопасности",
         "typingOriginal": "Please <b>fasten your seat belts</b>.",
@@ -595,7 +567,7 @@
     },
     {
         "id": 67,
-        "number": 67,
+        "number": 39,
         "original": "to change",
         "translate": "делать пересадку",
         "typingOriginal": "You have to <b>change</b> at the next station.",
@@ -604,7 +576,7 @@
     },
     {
         "id": 68,
-        "number": 68,
+        "number": 40,
         "original": "to fill up the car / tank up",
         "translate": "заправить машину",
         "typingOriginal": "We need to <b>fill up the car</b> before the trip.",
@@ -613,34 +585,31 @@
     },
     {
         "id": 69,
-        "number": 69,
         "original": "absolutely",
         "translate": "абсолютно, совершенно",
         "typingOriginal": "You are <b>absolutely</b> right.",
         "typingTranslate": "Ты <b>абсолютно</b> прав.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 70,
-        "number": 70,
         "original": "actually",
         "translate": "на самом деле, вообще-то",
         "typingOriginal": "<b>Actually</b>, I don't like coffee.",
         "typingTranslate": "<b>Вообще-то</b> я не люблю кофе.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 71,
-        "number": 71,
         "original": "certainly",
         "translate": "конечно, безусловно",
         "typingOriginal": "She is <b>certainly</b> the best player.",
         "typingTranslate": "Она, <b>безусловно</b>, лучший игрок.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 72,
-        "number": 72,
+        "number": 41,
         "original": "completely",
         "translate": "полностью, совершенно",
         "typingOriginal": "I <b>completely</b> forgot about the meeting.",
@@ -649,7 +618,7 @@
     },
     {
         "id": 73,
-        "number": 73,
+        "number": 42,
         "original": "easily",
         "translate": "легко, без труда",
         "typingOriginal": "You can <b>easily</b> find it online.",
@@ -658,7 +627,7 @@
     },
     {
         "id": 74,
-        "number": 74,
+        "number": 43,
         "original": "especially",
         "translate": "особенно",
         "typingOriginal": "I love fruit, <b>especially</b> apples.",
@@ -667,7 +636,7 @@
     },
     {
         "id": 75,
-        "number": 75,
+        "number": 44,
         "original": "even",
         "translate": "даже",
         "typingOriginal": "<b>Even</b> a child can do it.",
@@ -676,16 +645,15 @@
     },
     {
         "id": 76,
-        "number": 76,
         "original": "except (for)",
         "translate": "кроме, за исключением",
         "typingOriginal": "Everyone came <b>except</b> Tom.",
         "typingTranslate": "Пришли все, <b>кроме</b> Тома.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 77,
-        "number": 77,
+        "number": 45,
         "original": "extremely",
         "translate": "чрезвычайно, крайне",
         "typingOriginal": "It is <b>extremely</b> cold outside.",
@@ -694,25 +662,23 @@
     },
     {
         "id": 78,
-        "number": 78,
         "original": "finally",
         "translate": "наконец, в конце концов",
         "typingOriginal": "We <b>finally</b> found the hotel.",
         "typingTranslate": "Мы <b>наконец</b> нашли отель.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 79,
-        "number": 79,
         "original": "hard",
         "translate": "усердно, тяжело",
         "typingOriginal": "He studied <b>hard</b> for the exam.",
         "typingTranslate": "Он <b>усердно</b> готовился к экзамену.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 80,
-        "number": 80,
+        "number": 46,
         "original": "hardly",
         "translate": "едва, почти не (I can hardly hear you — Я тебя едва слышу)",
         "typingOriginal": "I can <b>hardly</b> hear you.",
@@ -721,7 +687,7 @@
     },
     {
         "id": 81,
-        "number": 81,
+        "number": 47,
         "original": "hopefully",
         "translate": "надеюсь, будем надеяться",
         "typingOriginal": "<b>Hopefully</b>, it won't rain tomorrow.",
@@ -730,16 +696,15 @@
     },
     {
         "id": 82,
-        "number": 82,
         "original": "immediately",
         "translate": "немедленно",
         "typingOriginal": "Call me <b>immediately</b> if you see him.",
         "typingTranslate": "<b>Немедленно</b> позвони мне, если увидишь его.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 83,
-        "number": 83,
+        "number": 48,
         "original": "kindly",
         "translate": "любезно, вежливо",
         "typingOriginal": "He <b>kindly</b> offered to help us.",
@@ -748,7 +713,7 @@
     },
     {
         "id": 84,
-        "number": 84,
+        "number": 49,
         "original": "madly",
         "translate": "безумно",
         "typingOriginal": "They are <b>madly</b> in love.",
@@ -757,7 +722,7 @@
     },
     {
         "id": 85,
-        "number": 85,
+        "number": 50,
         "original": "nearly",
         "translate": "почти",
         "typingOriginal": "Dinner is <b>nearly</b> ready.",
@@ -766,7 +731,7 @@
     },
     {
         "id": 86,
-        "number": 86,
+        "number": 51,
         "original": "particularly",
         "translate": "особенно, в частности",
         "typingOriginal": "I am not <b>particularly</b> hungry.",
@@ -775,7 +740,7 @@
     },
     {
         "id": 87,
-        "number": 87,
+        "number": 52,
         "original": "probably",
         "translate": "вероятно",
         "typingOriginal": "She is <b>probably</b> at work now.",
@@ -784,7 +749,7 @@
     },
     {
         "id": 88,
-        "number": 88,
+        "number": 53,
         "original": "quickly",
         "translate": "быстро",
         "typingOriginal": "He ate his lunch <b>quickly</b>.",
@@ -793,7 +758,7 @@
     },
     {
         "id": 89,
-        "number": 89,
+        "number": 54,
         "original": "quite",
         "translate": "довольно, вполне",
         "typingOriginal": "The test was <b>quite</b> easy.",
@@ -802,7 +767,7 @@
     },
     {
         "id": 90,
-        "number": 90,
+        "number": 55,
         "original": "recently",
         "translate": "недавно",
         "typingOriginal": "I have <b>recently</b> changed jobs.",
@@ -811,7 +776,7 @@
     },
     {
         "id": 91,
-        "number": 91,
+        "number": 56,
         "original": "shortly",
         "translate": "вскоре",
         "typingOriginal": "The doctor will see you <b>shortly</b>.",
@@ -820,7 +785,7 @@
     },
     {
         "id": 92,
-        "number": 92,
+        "number": 57,
         "original": "slightly",
         "translate": "слегка, немного",
         "typingOriginal": "I feel <b>slightly</b> better today.",
@@ -829,7 +794,7 @@
     },
     {
         "id": 93,
-        "number": 93,
+        "number": 58,
         "original": "slowly",
         "translate": "медленно",
         "typingOriginal": "Please speak more <b>slowly</b>.",
@@ -838,88 +803,79 @@
     },
     {
         "id": 94,
-        "number": 94,
         "original": "unfortunately",
         "translate": "к сожалению",
         "typingOriginal": "<b>Unfortunately</b>, we can't come.",
         "typingTranslate": "<b>К сожалению</b>, мы не можем прийти.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 95,
-        "number": 95,
         "original": "long",
         "translate": "длинный",
         "typingOriginal": "She has <b>long</b> dark hair.",
         "typingTranslate": "У неё <b>длинные</b> тёмные волосы.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 96,
-        "number": 96,
         "original": "length",
         "translate": "длина",
         "typingOriginal": "What is the <b>length</b> of this table?",
         "typingTranslate": "Какая <b>длина</b> у этого стола?",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 97,
-        "number": 97,
         "original": "high/tall",
         "translate": "высокий",
         "typingOriginal": "There is a <b>high</b> wall around the garden.",
         "typingTranslate": "Вокруг сада <b>высокая</b> стена.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 98,
-        "number": 98,
         "original": "height",
         "translate": "высота",
         "typingOriginal": "What is the <b>height</b> of this tower?",
         "typingTranslate": "Какая <b>высота</b> у этой башни?",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 99,
-        "number": 99,
         "original": "wide",
         "translate": "широкий",
         "typingOriginal": "The river is very <b>wide</b> here.",
         "typingTranslate": "Река здесь очень <b>широкая</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 100,
-        "number": 100,
         "original": "width",
         "translate": "ширина",
         "typingOriginal": "Measure the <b>width</b> of the door.",
         "typingTranslate": "Измерь <b>ширину</b> двери.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 101,
-        "number": 101,
         "original": "deep",
         "translate": "глубокий",
         "typingOriginal": "Be careful, the water is <b>deep</b>.",
         "typingTranslate": "Осторожно, вода <b>глубокая</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 102,
-        "number": 102,
         "original": "depth",
         "translate": "глубина",
         "typingOriginal": "What is the <b>depth</b> of the pool?",
         "typingTranslate": "Какая <b>глубина</b> у бассейна?",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 103,
-        "number": 103,
+        "number": 59,
         "original": "How wide/deep is…",
         "translate": "Какой ширины/глубины…",
         "typingOriginal": "<b>How wide is</b> this street?",
@@ -928,16 +884,15 @@
     },
     {
         "id": 104,
-        "number": 104,
         "original": "large/huge/enormous",
         "translate": "большой, огромный",
         "typingOriginal": "They have a <b>large</b> garden.",
         "typingTranslate": "У них <b>большой</b> сад.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 105,
-        "number": 105,
+        "number": 60,
         "original": "vast",
         "translate": "обширный",
         "typingOriginal": "A <b>vast</b> desert covers the south.",
@@ -946,25 +901,23 @@
     },
     {
         "id": 106,
-        "number": 106,
         "original": "small",
         "translate": "маленький",
         "typingOriginal": "We live in a <b>small</b> village.",
         "typingTranslate": "Мы живём в <b>маленькой</b> деревне.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 107,
-        "number": 107,
         "original": "tiny",
         "translate": "крошечный",
         "typingOriginal": "There is a <b>tiny</b> hole in my shirt.",
         "typingTranslate": "В моей рубашке <b>крошечная</b> дырка.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 108,
-        "number": 108,
+        "number": 61,
         "original": "narrow",
         "translate": "узкий",
         "typingOriginal": "The street is too <b>narrow</b> for cars.",
@@ -973,16 +926,15 @@
     },
     {
         "id": 109,
-        "number": 109,
         "original": "short",
         "translate": "короткий, низкий",
         "typingOriginal": "She has <b>short</b> hair.",
         "typingTranslate": "У неё <b>короткие</b> волосы.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 110,
-        "number": 110,
+        "number": 62,
         "original": "low",
         "translate": "низкий",
         "typingOriginal": "The ceiling is very <b>low</b>.",
@@ -991,7 +943,7 @@
     },
     {
         "id": 111,
-        "number": 111,
+        "number": 63,
         "original": "shallow",
         "translate": "мелкий, неглубокий",
         "typingOriginal": "Children can swim in the <b>shallow</b> water.",
@@ -1000,16 +952,15 @@
     },
     {
         "id": 112,
-        "number": 112,
         "original": "thin",
         "translate": "тонкий",
         "typingOriginal": "The ice is too <b>thin</b> to walk on.",
         "typingTranslate": "Лёд слишком <b>тонкий</b>, чтобы по нему ходить.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 113,
-        "number": 113,
+        "number": 64,
         "original": "thick",
         "translate": "толстый",
         "typingOriginal": "I need a <b>thick</b> blanket in winter.",
@@ -1018,52 +969,47 @@
     },
     {
         "id": 114,
-        "number": 114,
         "original": "vertical",
         "translate": "вертикальный",
         "typingOriginal": "Draw a <b>vertical</b> line on the left.",
         "typingTranslate": "Нарисуй <b>вертикальную</b> линию слева.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 115,
-        "number": 115,
         "original": "horizontal",
         "translate": "горизонтальный",
         "typingOriginal": "The shirt has <b>horizontal</b> stripes.",
         "typingTranslate": "На рубашке <b>горизонтальные</b> полосы.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 116,
-        "number": 116,
         "original": "diagonal",
         "translate": "диагональный",
         "typingOriginal": "Cut the bread along a <b>diagonal</b> line.",
         "typingTranslate": "Разрежь хлеб по <b>диагональной</b> линии.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 117,
-        "number": 117,
         "original": "parallel",
         "translate": "параллельный",
         "typingOriginal": "The two streets are <b>parallel</b>.",
         "typingTranslate": "Эти две улицы <b>параллельны</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 118,
-        "number": 118,
         "original": "square",
         "translate": "квадрат, квадратный",
         "typingOriginal": "We bought a <b>square</b> table.",
         "typingTranslate": "Мы купили <b>квадратный</b> стол.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 119,
-        "number": 119,
+        "number": 65,
         "original": "rectangle",
         "translate": "прямоугольник",
         "typingOriginal": "A <b>rectangle</b> has four sides.",
@@ -1072,7 +1018,7 @@
     },
     {
         "id": 120,
-        "number": 120,
+        "number": 66,
         "original": "rectangular",
         "translate": "прямоугольный",
         "typingOriginal": "The room has a <b>rectangular</b> window.",
@@ -1081,7 +1027,7 @@
     },
     {
         "id": 121,
-        "number": 121,
+        "number": 67,
         "original": "triangle",
         "translate": "треугольник",
         "typingOriginal": "Draw a <b>triangle</b> and a square.",
@@ -1090,7 +1036,7 @@
     },
     {
         "id": 122,
-        "number": 122,
+        "number": 68,
         "original": "triangular",
         "translate": "треугольный",
         "typingOriginal": "He cut the cake into <b>triangular</b> pieces.",
@@ -1099,7 +1045,7 @@
     },
     {
         "id": 123,
-        "number": 123,
+        "number": 69,
         "original": "cube",
         "translate": "куб, кубик",
         "typingOriginal": "Put an ice <b>cube</b> in my drink.",
@@ -1108,16 +1054,15 @@
     },
     {
         "id": 124,
-        "number": 124,
         "original": "circle",
         "translate": "круг",
         "typingOriginal": "The children sat in a <b>circle</b>.",
         "typingTranslate": "Дети сидели в <b>кругу</b>.",
-        "isActive": true
+        "isActive": false
     },
     {
         "id": 125,
-        "number": 125,
+        "number": 70,
         "original": "circular/round",
         "translate": "круглый",
         "typingOriginal": "We sat at a <b>round</b> table.",
@@ -1126,7 +1071,7 @@
     },
     {
         "id": 126,
-        "number": 126,
+        "number": 71,
         "original": "semi-circle",
         "translate": "полукруг",
         "typingOriginal": "The chairs were arranged in a <b>semi-circle</b>.",
@@ -1135,7 +1080,7 @@
     },
     {
         "id": 127,
-        "number": 127,
+        "number": 72,
         "original": "semi-circular",
         "translate": "полукруглый",
         "typingOriginal": "The house has a <b>semi-circular</b> window.",
@@ -1144,7 +1089,7 @@
     },
     {
         "id": 128,
-        "number": 128,
+        "number": 73,
         "original": "oval",
         "translate": "овал, овальный",
         "typingOriginal": "She has an <b>oval</b> face.",
@@ -1153,7 +1098,7 @@
     },
     {
         "id": 129,
-        "number": 129,
+        "number": 74,
         "original": "sphere",
         "translate": "шар, сфера",
         "typingOriginal": "The Earth is not a perfect <b>sphere</b>.",
@@ -1162,7 +1107,7 @@
     },
     {
         "id": 130,
-        "number": 130,
+        "number": 75,
         "original": "three-dimensional",
         "translate": "трёхмерный",
         "typingOriginal": "He made a <b>three-dimensional</b> model of the house.",
@@ -1171,7 +1116,7 @@
     },
     {
         "id": 131,
-        "number": 131,
+        "number": 76,
         "original": "egg/heart/pear/star…-shaped",
         "translate": "в форме яйца/сердца/груши/звезды…",
         "typingOriginal": "She gave me a <b>heart-shaped</b> box.",
@@ -1180,7 +1125,7 @@
     },
     {
         "id": 132,
-        "number": 132,
+        "number": 77,
         "original": "angle",
         "translate": "угол",
         "typingOriginal": "A square has four right <b>angles</b>.",
