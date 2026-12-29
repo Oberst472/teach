@@ -42,7 +42,7 @@
                 :style='indent(entry.depth + 1)'
                 @click='changeActiveCategory(`${entry.key} / ${group.title}`)'
             >
-              <span>{{ `${group.title} (${activeOnly(group.items).length} сл.)` }}</span>
+              <span>{{ withCount(group.title, activeOnly(group.items)) }}</span>
               <span class='app__nav-done'
                     v-if='data.completed[`${entry.key} / ${group.title}`]'
                     :class='`app__nav-done--${doneAge(`${entry.key} / ${group.title}`)}`'
@@ -57,7 +57,7 @@
             :class='{"app__nav-item--active": data.activeCategoryWord === entry.key}'
             @click='changeActiveCategory(entry.key)'
         >
-          <span>{{ `${entry.key} (${wordsOf(entry.item).length} сл.)` }}</span>
+          <span>{{ withCount(entry.key, wordsOf(entry.item)) }}</span>
           <span class='app__nav-done'
                 v-if='data.completed[entry.key]'
                 :class='`app__nav-done--${doneAge(entry.key)}`'
@@ -69,12 +69,13 @@
 
     <ul class='app__nav second'>
       <li class='app__nav-item app__nav-title'>
-        <span class="app__nav-title-text">Words</span>
-        <button class="app__nav-item-btn app__nav-item-btn--green"
+        <span class="app__nav-title-text">{{ hasCards ? 'Words' : 'Rules' }}</span>
+        <button v-if="hasCards"
+                class="app__nav-item-btn app__nav-item-btn--green"
                 title="Swap the question and answer languages"
                 @click="data.isAlgorithmChanged = !data.isAlgorithmChanged">{{ data.isAlgorithmChanged ? 'EN → RU' : 'RU → EN' }}
         </button>
-        <button class="app__nav-item-btn app__nav-item-btn--typing" @click="data.isKeyboardActive = true">Typing practice</button>
+        <button v-if="hasCards" class="app__nav-item-btn app__nav-item-btn--typing" @click="data.isKeyboardActive = true">Typing practice</button>
         <button class="app__nav-item-btn app__nav-item-btn--done"
                 :title="data.completed[data.activeCategoryWord] ? `${doneTitle(data.activeCategoryWord)}. Нажмите, чтобы записать сегодняшнюю дату` : 'Отметить категорию пройденной сегодня'"
                 @click="markCategoryDone">{{ doneButtonText }}
@@ -94,7 +95,10 @@
       </li>
     </ul>
 
-    <div class='app__content'>
+    <div class='app__content' v-if='!hasCards'>
+      <div class='app__content-empty'>This topic has only rules, there are no cards to practise.</div>
+    </div>
+    <div class='app__content' v-else>
       <div class='app__content-stats'>
         <span class='app__content-stat app__content-stat--number' v-if='data.current?.number' title='Card number in the word list'>№ {{ data.current.number }}</span>
         <span class='app__content-stat app__content-stat--correct' title='Correct answers'>✓ {{ data.score.correct }}</span>
@@ -225,6 +229,8 @@ const answerInput = ref(null)
 const cardKey = (card) => `${card.original}|${card.translate}`
 const isLearned = (card) => data.learned.includes(cardKey(card))
 const cardsLeft = computed(() => data.defaultEls.length - data.learned.length)
+// A topic can have only a description (grammar), with nothing to practise
+const hasCards = computed(() => data.defaultEls.length > 0)
 const isFinished = computed(() => data.defaultEls.length > 0 && cardsLeft.value <= 0)
 let nextTimer = null
 
@@ -371,6 +377,12 @@ const loadCompleted = function () {
   }
 }
 
+// "it words / words" → "it words": a category that used to have groups and is a flat list now
+const currentKey = function (key: string) {
+  const parent = key.split(' / ')[0]
+  return !categories.value[key] && categories.value[parent] ? parent : key
+}
+
 // Marking again overwrites the date with today's
 const markCategoryDone = function () {
   data.completed = {...data.completed, [data.activeCategoryWord]: new Date().toISOString()}
@@ -444,6 +456,7 @@ const onEnter = function () {
 const isGroup = (item) => Boolean(item[0]?.items)
 // Soft delete: words with `isActive: false` stay in the data but are never shown
 const activeOnly = (words) => words.filter(word => word.isActive !== false)
+const withCount = (title: string, words) => words.length ? `${title} (${words.length} сл.)` : title
 const wordsOf = (item) => activeOnly(Array.isArray(item) ? item : item.items)
 
 // Flat map of selectable categories; grouped ones are keyed as `week / group title`
@@ -514,8 +527,8 @@ const openParentGroup = function (category: string) {
 const changeActiveCategory = function (val: string) {
   data.activeCategoryWord = val
   data.learned = []
-  // On narrow screens picking a category goes straight to practice
-  data.mobileTab = 'practice'
+  // On narrow screens picking a category goes straight to practice, or to the rules when there are no cards
+  data.mobileTab = categories.value[val].length ? 'practice' : 'words'
   data.score = {correct: 0, wrong: 0}
   data.currentCategoryWords = categories.value[val]
   data.defaultEls = JSON.parse(JSON.stringify(data.currentCategoryWords))
@@ -528,7 +541,7 @@ const goNextWord = function (e) {
   if (data.isKeyboardActive) return
   // While typing an answer, keys belong to the input (Enter is handled by it)
   if (['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return
-  if (isFinished.value) return
+  if (isFinished.value || !hasCards.value) return
   if (['Space', 'Enter', 'Digit1', 'Numpad1'].includes(e.code)) showAnswer()
   if (['Digit2', 'Numpad2'].includes(e.code)) toggleVoice()
   if (['Digit3', 'Numpad3'].includes(e.code)) markCorrect()
@@ -580,10 +593,10 @@ watch(() => [
 })
 
 onMounted(() => {
-  data.completed = loadCompleted()
   data.words = en
+  data.completed = Object.fromEntries(Object.entries(loadCompleted()).map(([key, date]) => [currentKey(key), date]))
 
-  let word = localStorage.getItem('activeCategoryWord')
+  let word = currentKey(localStorage.getItem('activeCategoryWord') || '')
   if (!word || !categories.value[word]) {
     word = Object.keys(categories.value)[0]
     localStorage.setItem('activeCategoryWord', word)
@@ -822,6 +835,12 @@ onMounted(() => {
         color: #ffd24e;
         opacity: 1;
       }
+    }
+
+    &-empty {
+      margin: auto;
+      text-align: center;
+      opacity: 0.6;
     }
 
     &-label {
