@@ -1,0 +1,68 @@
+{
+    "description": "<h3>Memorize, remember, recall</h3>\n<ul>\n<li><b>memorize</b> — запомнить: специально выучить, чтобы знать наизусть</li>\n<li><b>remember</b> — помнить: это уже есть в памяти</li>\n<li><b>recall</b> — вспомнить: достать из памяти</li>\n</ul>\n<p><b>Запомни</b></p>\n<ul>\n<li>Try to <b>memorize</b> these words — именно «запомнить, выучить», не remember.</li>\n<li>В значении «вспомнить» в разговорной речи часто говорят и <b>remember</b>: I can't <b>remember</b> her number — это не ошибка. <b>Recall</b> звучит формальнее.</li>\n</ul>",
+    "items": [
+        {
+            "id": 1,
+            "number": 1,
+            "original": "to memorize<br>Try to <b>memorize</b> these 10 new words.",
+            "translate": "запомнить, выучить наизусть<br>Попробуй <b>запомнить</b> эти 10 новых слов.",
+            "isActive": true
+        },
+        {
+            "id": 2,
+            "number": 2,
+            "original": "to remember<br>I <b>remember</b> our first meeting.",
+            "translate": "помнить<br>Я <b>помню</b> нашу первую встречу.",
+            "isActive": true
+        },
+        {
+            "id": 3,
+            "number": 3,
+            "original": "to recall<br>I can't <b>recall</b> her phone number.",
+            "translate": "вспомнить<br>Я не могу <b>вспомнить</b> её номер телефона.",
+            "isActive": true
+        },
+        {
+            "id": 4,
+            "number": 4,
+            "original": "She <b>memorized</b> the whole poem in one evening.",
+            "translate": "Она <b>запомнила</b> всё стихотворение за один вечер.",
+            "isActive": true
+        },
+        {
+            "id": 5,
+            "number": 5,
+            "original": "You don't have to <b>memorize</b> all the rules.",
+            "translate": "Тебе не обязательно <b>запоминать</b> все правила.",
+            "isActive": true
+        },
+        {
+            "id": 6,
+            "number": 6,
+            "original": "Do you <b>remember</b> me?",
+            "translate": "Ты меня <b>помнишь</b>?",
+            "isActive": true
+        },
+        {
+            "id": 7,
+            "number": 7,
+            "original": "I still <b>remember</b> my first teacher.",
+            "translate": "Я до сих пор <b>помню</b> свою первую учительницу.",
+            "isActive": true
+        },
+        {
+            "id": 8,
+            "number": 8,
+            "original": "I'm trying to <b>recall</b> the name of that film.",
+            "translate": "Я пытаюсь <b>вспомнить</b> название того фильма.",
+            "isActive": true
+        },
+        {
+            "id": 9,
+            "number": 9,
+            "original": "He couldn't <b>recall</b> where he had parked the car.",
+            "translate": "Он не мог <b>вспомнить</b>, где припарковал машину.",
+            "isActive": true
+        }
+    ]
+}

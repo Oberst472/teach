@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "number": 1,
+        "original": "pavement<br>Don't ride your bike on the <b>pavement</b>.",
+        "translate": "тротуар<br>Не катайся на велосипеде по <b>тротуару</b>.",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "number": 2,
+        "original": "pedestrian<br>The driver stopped to let a <b>pedestrian</b> cross.",
+        "translate": "пешеход<br>Водитель остановился, чтобы пропустить <b>пешехода</b>.",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "number": 3,
+        "original": "subway<br>Use the <b>subway</b> to cross this busy road.",
+        "translate": "подземный переход (брит.)<br>Перейдите эту оживлённую дорогу по <b>подземному переходу</b>.",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "number": 4,
+        "original": "roundabout<br>Take the second exit at the <b>roundabout</b>.",
+        "translate": "круговое движение, кольцо (на дороге)<br>На <b>кольце</b> сверните на второй съезд.",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "number": 5,
+        "original": "lay-by<br>We stopped in a <b>lay-by</b> to check the map.",
+        "translate": "карман для парковки (у дороги)<br>Мы остановились в <b>кармане для парковки</b>, чтобы посмотреть карту.",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "number": 6,
+        "original": "crosswalk<br>Wait for the green light at the <b>crosswalk</b>.",
+        "translate": "зебра, пешеходный переход<br>Дождись зелёного света на <b>пешеходном переходе</b>.",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "number": 7,
+        "original": "highway<br>There was a lot of traffic on the <b>highway</b>.",
+        "translate": "магистраль, шоссе<br>На <b>магистрали</b> было много машин.",
+        "isActive": true
+    }
+]
