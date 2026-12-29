@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "number": 1,
+        "original": "therefore<br>The road was closed; <b>therefore</b>, we took the train.",
+        "translate": "поэтому, следовательно (= so)<br>Дорога была закрыта, <b>поэтому</b> мы поехали на поезде.",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "number": 2,
+        "original": "however<br>The hotel is expensive. <b>However</b>, the service is excellent.",
+        "translate": "однако (= but)<br>Отель дорогой. <b>Однако</b> обслуживание отличное.",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "number": 3,
+        "original": "furthermore<br>The flat is small. <b>Furthermore</b>, it is far from the centre.",
+        "translate": "кроме того, более того (= and)<br>Квартира маленькая. <b>Кроме того</b>, она далеко от центра.",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "number": 4,
+        "original": "owing to the fact that<br>The flight was delayed <b>owing to the fact that</b> it was snowing.",
+        "translate": "ввиду того что, в связи с тем что (= because)<br>Рейс задержали <b>ввиду того, что</b> шёл снег.",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "number": 5,
+        "original": "in addition<br>She speaks French. <b>In addition</b>, she is learning Italian.",
+        "translate": "вдобавок, в дополнение (= also)<br>Она говорит по-французски. <b>Вдобавок</b> она учит итальянский.",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "number": 6,
+        "original": "provided that<br>You can borrow my car <b>provided that</b> you drive carefully.",
+        "translate": "при условии что (= if)<br>Можешь взять мою машину <b>при условии, что</b> будешь ехать осторожно.",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "number": 7,
+        "original": "consequently<br>He missed the deadline and <b>consequently</b> lost the client.",
+        "translate": "вследствие этого, в результате (= then)<br>Он сорвал срок и <b>в результате</b> потерял клиента.",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "number": 8,
+        "original": "nevertheless<br>It was raining. <b>Nevertheless</b>, we went for a walk.",
+        "translate": "тем не менее (= though)<br>Шёл дождь. <b>Тем не менее</b> мы пошли гулять.",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "number": 9,
+        "original": "alternatively<br>We can meet today. <b>Alternatively</b>, I can call you tomorrow.",
+        "translate": "или же, в качестве альтернативы (= or)<br>Мы можем встретиться сегодня. <b>Или же</b> я могу позвонить тебе завтра.",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "number": 10,
+        "original": "nonetheless<br>The task was difficult. <b>Nonetheless</b>, she finished it on time.",
+        "translate": "всё же, тем не менее (= still)<br>Задача была сложной. <b>Всё же</b> она закончила её вовремя.",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "number": 11,
+        "original": "at present<br><b>At present</b>, we have no free rooms.",
+        "translate": "в настоящее время (= now)<br><b>В настоящее время</b> у нас нет свободных номеров.",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "number": 12,
+        "original": "prior to<br>Please read the contract <b>prior to</b> the meeting.",
+        "translate": "до, перед (= before)<br>Пожалуйста, прочитайте договор <b>до</b> встречи.",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "number": 13,
+        "original": "subsequently<br>He studied law and <b>subsequently</b> became a judge.",
+        "translate": "впоследствии, позднее (= after)<br>Он изучал право и <b>впоследствии</b> стал судьёй.",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "number": 14,
+        "original": "such as<br>I enjoy winter sports <b>such as</b> skiing and skating.",
+        "translate": "такой как, например (= like)<br>Мне нравятся зимние виды спорта, <b>такие как</b> лыжи и коньки.",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "number": 15,
+        "original": "regarding<br>I am writing <b>regarding</b> your job advertisement.",
+        "translate": "относительно, касательно (= about)<br>Я пишу <b>относительно</b> вашего объявления о работе.",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "number": 16,
+        "original": "to require<br>This job <b>requires</b> a lot of patience.",
+        "translate": "требовать, нуждаться (= need)<br>Эта работа <b>требует</b> большого терпения.",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "number": 17,
+        "original": "to obtain<br>You must <b>obtain</b> a visa before you travel.",
+        "translate": "получать, приобретать (= get)<br>Вы должны <b>получить</b> визу до поездки.",
+        "isActive": true
+    },
+    {
+        "id": 18,
+        "number": 18,
+        "original": "to demonstrate<br>The results <b>demonstrate</b> that the method works.",
+        "translate": "демонстрировать, показывать (= show)<br>Результаты <b>демонстрируют</b>, что метод работает.",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "number": 19,
+        "original": "to assist<br>Our staff will <b>assist</b> you with your luggage.",
+        "translate": "помогать, содействовать (= help)<br>Наши сотрудники <b>помогут</b> вам с багажом.",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "number": 20,
+        "original": "to employ<br>The researchers <b>employed</b> a new technique.",
+        "translate": "применять, использовать (= use)<br>Исследователи <b>применили</b> новую методику.",
+        "isActive": true
+    }
+]

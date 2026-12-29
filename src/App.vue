@@ -207,7 +207,7 @@ const cardsLeft = computed(() => data.defaultEls.length - data.learned.length)
 const isFinished = computed(() => data.defaultEls.length > 0 && cardsLeft.value <= 0)
 let nextTimer = null
 
-const stripHtml = (text = '') => text.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()
+const stripHtml = (text = '') => text.replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()
 
 const question = computed(() => data.isAlgorithmChanged ? data.current.original : data.current.translate)
 const answer = computed(() => data.isAlgorithmChanged ? data.current.translate : data.current.original)
@@ -219,13 +219,14 @@ const normalize = (text: string) => stripHtml(text).toLowerCase()
   .replace(/\s+/g, ' ')
   .trim()
 
-// Accepted answers: the whole text, with or without the parts in brackets,
-// and each alternative of "thin / skinny" or "mother, mum"
+// Accepted answers: the whole card, or just its first line (what follows <br> is an example
+// or a note), with or without the parts in brackets, and each alternative of
+// "thin / skinny" or "mother, mum"
 const acceptedAnswers = computed(() => {
-  const full = stripHtml(answer.value)
+  const full = stripHtml(answer.value?.split(/<br\s*\/?>/i)[0])
   const versions = [full, full.replace(/\([^)]*\)/g, ' '), full.replace(/[()]/g, '')]
   const parts = versions.flatMap(version => [version, ...version.split(/\s\/\s|,/)])
-  return new Set(parts.map(normalize).filter(Boolean))
+  return new Set([answer.value, ...parts].map(normalize).filter(Boolean))
 })
 
 const feedbackText = computed(() => ({

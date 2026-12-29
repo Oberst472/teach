@@ -1,0 +1,100 @@
+[
+    {
+        "id": 1,
+        "number": 1,
+        "original": "I <b>can't seem to</b> stick to a routine.<br><small>can't seem to + verb</small>",
+        "translate": "У меня <b>никак не получается</b> придерживаться распорядка дня.<br><small>у меня никак не получается…</small>",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "number": 2,
+        "original": "<b>It's not that</b> I don't trust you, <b>it's just that</b> I need more time.<br><small>it's not that…, it's just that…</small>",
+        "translate": "<b>Не то чтобы</b> я тебе не доверяла, <b>просто</b> мне нужно больше времени.<br><small>не то чтобы…, просто…</small>",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "number": 3,
+        "original": "I <b>might as well</b> do it myself.<br><small>I might as well + verb</small>",
+        "translate": "<b>Тогда уж я лучше</b> сделаю это сама.<br><small>тогда уж я могу… / почему бы мне не…</small>",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "number": 4,
+        "original": "<b>What bothers me is that</b> nobody takes responsibility.<br><small>what bothers me is that…</small>",
+        "translate": "<b>Меня раздражает, что</b> никто не берёт на себя ответственность.<br><small>меня беспокоит / раздражает то, что…</small>",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "number": 5,
+        "original": "<b>I'm under the impression that</b> she's avoiding me.<br><small>I'm under the impression that…</small>",
+        "translate": "<b>У меня сложилось впечатление, что</b> она меня избегает.<br><small>у меня сложилось впечатление, что…</small>",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "number": 6,
+        "original": "<b>It's only a matter of time before</b> he changes his mind.<br><small>it's only a matter of time before…</small>",
+        "translate": "<b>Это лишь вопрос времени, когда</b> он передумает.<br><small>это лишь вопрос времени, когда…</small>",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "number": 7,
+        "original": "<b>I wouldn't go so far as to say that</b> it was a complete waste of time.<br><small>I wouldn't go so far as to say that…</small>",
+        "translate": "<b>Я бы не стала утверждать, что</b> это было совершенно напрасной тратой времени.<br><small>я бы не стала утверждать, что…</small>",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "number": 8,
+        "original": "<b>I'm better off</b> spending the evening at home.<br><small>I'm better off + V-ing</small>",
+        "translate": "<b>Мне лучше</b> провести вечер дома.<br><small>мне будет лучше, если я…</small>",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "number": 9,
+        "original": "I <b>didn't mean to</b> come across as rude.<br><small>I didn't mean to + verb</small>",
+        "translate": "Я <b>не хотела</b> показаться грубой.<br><small>я не хотела / не намеревалась…</small>",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "number": 10,
+        "original": "<b>There's no point in</b> trying to please everyone.<br><small>there's no point in + V-ing</small>",
+        "translate": "<b>Нет смысла</b> пытаться всем угодить.<br><small>нет смысла…</small>",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "number": 11,
+        "original": "I <b>was about to</b> leave <b>when</b> she called me.<br><small>I was about to… when…</small>",
+        "translate": "Я <b>как раз собиралась</b> уходить, <b>когда</b> она мне позвонила.<br><small>я как раз собиралась…, когда…</small>",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "number": 12,
+        "original": "I <b>can't afford to</b> waste any more time.<br><small>I can't afford to + verb</small>",
+        "translate": "Я <b>не могу позволить себе</b> терять ещё больше времени.<br><small>я не могу позволить себе…</small>",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "number": 13,
+        "original": "<b>The last thing I want is to</b> disappoint you.<br><small>the last thing I want is to…</small>",
+        "translate": "<b>Последнее, чего я хочу, — это</b> разочаровать тебя.<br><small>последнее, чего я хочу, — это…</small>",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "number": 14,
+        "original": "<b>I'm supposed to</b> make a decision by tomorrow.<br><small>I'm supposed to + verb</small>",
+        "translate": "<b>Я должна</b> принять решение к завтрашнему дню.<br><small>я должна / предполагается, что я…</small>",
+        "isActive": true
+    }
+]

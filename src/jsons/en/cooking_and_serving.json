@@ -1,0 +1,177 @@
+[
+    {
+        "id": 1,
+        "number": 1,
+        "original": "stockpot<br>Boil the soup in a large <b>stockpot</b>.",
+        "translate": "большая кастрюля (для супа, бульона)<br>Свари суп в <b>большой кастрюле</b>.",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "number": 2,
+        "original": "saucepan<br>Heat the milk in a small <b>saucepan</b>.",
+        "translate": "ковш, небольшая кастрюля с ручкой<br>Подогрей молоко в маленьком <b>ковше</b>.",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "number": 3,
+        "original": "skillet<br>Fry the eggs in a <b>skillet</b>.",
+        "translate": "сковорода<br>Пожарь яйца на <b>сковороде</b>.",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "number": 4,
+        "original": "wok<br>Stir-fry the vegetables in a <b>wok</b>.",
+        "translate": "вок (глубокая сковорода)<br>Обжарь овощи в <b>воке</b>.",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "number": 5,
+        "original": "griddle<br>I cook pancakes on a <b>griddle</b>.",
+        "translate": "плоская сковорода-гриль, противень для жарки<br>Я жарю блины на <b>плоской сковороде</b>.",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "number": 6,
+        "original": "roasting pan<br>Put the chicken in the <b>roasting pan</b>.",
+        "translate": "форма для запекания, жаровня<br>Положи курицу в <b>форму для запекания</b>.",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "number": 7,
+        "original": "steamer basket<br>Cook the dumplings in a <b>steamer basket</b>.",
+        "translate": "корзина для варки на пару, пароварка<br>Приготовь пельмени в <b>корзине для варки на пару</b>.",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "number": 8,
+        "original": "Dutch oven<br>This stew is best made in a <b>Dutch oven</b>.",
+        "translate": "чугунная кастрюля с крышкой, казан<br>Это рагу лучше всего готовить в <b>чугунной кастрюле</b>.",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "number": 9,
+        "original": "baking sheet<br>Place the cookies on a <b>baking sheet</b>.",
+        "translate": "противень<br>Выложи печенье на <b>противень</b>.",
+        "isActive": true
+    },
+    {
+        "id": 10,
+        "number": 10,
+        "original": "loaf pan<br>Pour the banana bread batter into a <b>loaf pan</b>.",
+        "translate": "форма для хлеба, прямоугольная форма для выпечки<br>Вылей тесто для бананового хлеба в <b>форму для хлеба</b>.",
+        "isActive": true
+    },
+    {
+        "id": 11,
+        "number": 11,
+        "original": "muffin tin<br>Grease the <b>muffin tin</b> with butter.",
+        "translate": "форма для маффинов, форма для кексов<br>Смажь <b>форму для маффинов</b> маслом.",
+        "isActive": true
+    },
+    {
+        "id": 12,
+        "number": 12,
+        "original": "pie dish<br>Press the dough into the <b>pie dish</b>.",
+        "translate": "форма для пирога<br>Распредели тесто по <b>форме для пирога</b>.",
+        "isActive": true
+    },
+    {
+        "id": 13,
+        "number": 13,
+        "original": "ramekin<br>Serve the crème brûlée in a <b>ramekin</b>.",
+        "translate": "рамекин, порционная формочка для запекания<br>Подавай крем-брюле в <b>рамекине</b>.",
+        "isActive": true
+    },
+    {
+        "id": 14,
+        "number": 14,
+        "original": "lid<br>Cover the pot with a <b>lid</b>.",
+        "translate": "крышка<br>Накрой кастрюлю <b>крышкой</b>.",
+        "isActive": true
+    },
+    {
+        "id": 15,
+        "number": 15,
+        "original": "trivet<br>Put the hot pot on a <b>trivet</b>.",
+        "translate": "подставка под горячее<br>Поставь горячую кастрюлю на <b>подставку</b>.",
+        "isActive": true
+    },
+    {
+        "id": 16,
+        "number": 16,
+        "original": "ladle<br>Use a <b>ladle</b> to serve the soup.",
+        "translate": "половник, поварёшка<br>Разливай суп <b>половником</b>.",
+        "isActive": true
+    },
+    {
+        "id": 17,
+        "number": 17,
+        "original": "slotted spoon<br>Take the dumplings out with a <b>slotted spoon</b>.",
+        "translate": "шумовка, ложка с прорезями<br>Достань пельмени <b>шумовкой</b>.",
+        "isActive": true
+    },
+    {
+        "id": 18,
+        "number": 18,
+        "original": "pasta server<br>Serve the spaghetti with a <b>pasta server</b>.",
+        "translate": "ложка для спагетти<br>Накладывай спагетти <b>ложкой для спагетти</b>.",
+        "isActive": true
+    },
+    {
+        "id": 19,
+        "number": 19,
+        "original": "tongs<br>Turn the meat over with <b>tongs</b>.",
+        "translate": "щипцы<br>Переверни мясо <b>щипцами</b>.",
+        "isActive": true
+    },
+    {
+        "id": 20,
+        "number": 20,
+        "original": "spatula<br>Flip the pancake with a <b>spatula</b>.",
+        "translate": "лопатка (кухонная)<br>Переверни блин <b>лопаткой</b>.",
+        "isActive": true
+    },
+    {
+        "id": 21,
+        "number": 21,
+        "original": "potato masher<br>Mash the potatoes with a <b>potato masher</b>.",
+        "translate": "картофелемялка, толкушка<br>Разомни картошку <b>картофелемялкой</b>.",
+        "isActive": true
+    },
+    {
+        "id": 22,
+        "number": 22,
+        "original": "carving fork<br>Hold the meat with a <b>carving fork</b> while you slice it.",
+        "translate": "вилка для мяса (для разделки)<br>Придерживай мясо <b>вилкой для мяса</b>, пока нарезаешь его.",
+        "isActive": true
+    },
+    {
+        "id": 23,
+        "number": 23,
+        "original": "cake server<br>Lift the slice with a <b>cake server</b>.",
+        "translate": "лопатка для торта<br>Подними кусок <b>лопаткой для торта</b>.",
+        "isActive": true
+    },
+    {
+        "id": 24,
+        "number": 24,
+        "original": "gravy boat<br>Pass me the <b>gravy boat</b>, please.",
+        "translate": "соусник<br>Передай мне <b>соусник</b>, пожалуйста.",
+        "isActive": true
+    },
+    {
+        "id": 25,
+        "number": 25,
+        "original": "serving platter<br>Put the turkey on a <b>serving platter</b>.",
+        "translate": "сервировочное блюдо, большое блюдо для подачи<br>Выложи индейку на <b>сервировочное блюдо</b>.",
+        "isActive": true
+    }
+]

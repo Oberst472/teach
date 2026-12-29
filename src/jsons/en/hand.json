@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "number": 1,
+        "original": "pinky<br>She hurt her <b>pinky</b> playing volleyball.",
+        "translate": "мизинец<br>Она повредила <b>мизинец</b>, играя в волейбол.",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "number": 2,
+        "original": "ring finger<br>He wears a wedding ring on his <b>ring finger</b>.",
+        "translate": "безымянный палец<br>Он носит обручальное кольцо на <b>безымянном пальце</b>.",
+        "isActive": true
+    },
+    {
+        "id": 3,
+        "number": 3,
+        "original": "middle finger<br>The <b>middle finger</b> is usually the longest.",
+        "translate": "средний палец<br><b>Средний палец</b> обычно самый длинный.",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "number": 4,
+        "original": "index finger<br>She pointed at the map with her <b>index finger</b>.",
+        "translate": "указательный палец<br>Она показала на карту <b>указательным пальцем</b>.",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "number": 5,
+        "original": "thumb<br>The baby is sucking his <b>thumb</b>.",
+        "translate": "большой палец (руки)<br>Малыш сосёт <b>большой палец</b>.",
+        "isActive": true
+    },
+    {
+        "id": 6,
+        "number": 6,
+        "original": "palm<br>He held the coin in his <b>palm</b>.",
+        "translate": "ладонь<br>Он держал монету на <b>ладони</b>.",
+        "isActive": true
+    },
+    {
+        "id": 7,
+        "number": 7,
+        "original": "fingernail<br>I broke a <b>fingernail</b> opening the box.",
+        "translate": "ноготь (на руке)<br>Я сломала <b>ноготь</b>, открывая коробку.",
+        "isActive": true
+    },
+    {
+        "id": 8,
+        "number": 8,
+        "original": "phalanges<br>The <b>phalanges</b> are the bones of the fingers and toes.",
+        "translate": "фаланги (пальцев)<br><b>Фаланги</b> — это кости пальцев рук и ног.",
+        "isActive": true
+    },
+    {
+        "id": 9,
+        "number": 9,
+        "original": "knuckles<br>He knocked on the door with his <b>knuckles</b>.",
+        "translate": "костяшки (пальцев)<br>Он постучал в дверь <b>костяшками</b> пальцев.",
+        "isActive": true
+    }
+]
