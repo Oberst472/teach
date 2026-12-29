@@ -123,6 +123,20 @@
            v-html='answer'
       ></div>
 
+      <div class='app__content-voice' v-if='isVoiceAvailable && (data.voice.isListening || data.voice.heard.length || data.voice.error)' aria-live='polite'>
+        <template v-if='data.voice.isListening'>
+          <span class='app__content-voice-label'>Listening…</span> {{ data.voice.interim }}
+        </template>
+        <template v-else-if='data.voice.heard.length'>
+          <div>
+            <span class='app__content-voice-label'>Heard:</span>
+            <template v-for='(word, index) in data.voice.heard' :key='index'>{{ ' ' }}<span :class='{"app__content-voice-wrong": !word.isRight}'>{{ word.text }}</span></template>
+          </div>
+          <button v-if='!data.result' class='app__content-voice-btn' @click='acceptVoice'>I said it right</button>
+        </template>
+        <template v-else>{{ data.voice.error }}</template>
+      </div>
+
       <div class='app__content-inp'>
         <!-- A one-line textarea: browsers don't offer autofill suggestions for it, unlike <input> -->
         <textarea ref='answerInput'
@@ -143,6 +157,8 @@
       </div>
 
       <div class='app__content-btns'>
+        <button v-if='isVoiceAvailable' class='app__content-btn voice' :class='{"voice--on": data.voice.isListening}'
+                @click='toggleVoice' :disabled='!data.hidePrompt'>{{ voiceButtonText }} <span class='app__content-key'>2</span></button>
         <button class='app__content-btn show' @click='showAnswer' :disabled='!data.hidePrompt'>Show answer <span class='app__content-key'>1</span></button>
       </div>
 
@@ -156,6 +172,7 @@
       <p class='app__content-help'>
         <b>1</b> / empty <b>Enter</b> — show answer, then <b>3</b> — correct (card leaves the deck)
         or <b>4</b> — incorrect (card stays). In the input digits work only while it's empty.<br>
+        <template v-if='isVoiceAvailable'><b>2</b> — answer by voice, <b>2</b> again — stop.<br></template>
         Typed answer + <b>Enter</b> — check it: a right one moves on by itself, after a wrong one <b>Enter</b> — next card.
       </p>
     </div>
@@ -177,6 +194,8 @@ export default {
 import {en} from './jsons/en'
 import {computed, nextTick, onMounted, reactive, ref, watch} from 'vue';
 import SectionKeyboard from './components/sections/keyboard/index.vue'
+import {isVoiceSupported, listen} from './voice/recognition'
+import {compareSpoken, isSpokenCorrectly, spokenVariants} from './voice/match'
 
 const data = reactive({
   inpValue: '',
@@ -193,6 +212,8 @@ const data = reactive({
   mobileTab: 'practice' as 'categories' | 'words' | 'practice',
   result: '' as '' | 'correct' | 'wrong' | 'shown',
   score: {correct: 0, wrong: 0},
+  // Answering by voice: `heard` is the last phrase that didn't match, word by word
+  voice: {isListening: false, interim: '', heard: [] as { text: string, isRight: boolean }[], error: ''},
   // Cards marked correct leave the deck until the category is restarted
   learned: [] as string[],
   // When each category was last marked as done: { [category key]: ISO date }
@@ -249,19 +270,78 @@ const selectTab = function (key) {
 const focusInput = () => nextTick(() => answerInput.value?.focus())
 
 const showAnswer = function () {
+  resetVoice()
   data.hidePrompt = false
   if (!data.result) data.result = 'shown'
   focusInput()
 }
 
-const checkAnswer = function () {
+// A right answer, typed or spoken: the card leaves the deck and the next one comes by itself
+const acceptAnswer = function (delay = 900) {
   data.hidePrompt = false
-  if (acceptedAnswers.value.has(normalize(data.inpValue))) {
-    data.result = 'correct'
-    data.score.correct++
-    if (!isLearned(data.current)) data.learned.push(cardKey(data.current))
-    nextTimer = setTimeout(showNextWord, 900)
+  data.result = 'correct'
+  data.score.correct++
+  if (!isLearned(data.current)) data.learned.push(cardKey(data.current))
+  nextTimer = setTimeout(showNextWord, delay)
+}
+
+// The answer is spoken in English, so only in the RU → EN direction
+const isVoiceAvailable = computed(() => isVoiceSupported && !data.isAlgorithmChanged)
+const voiceButtonText = computed(() => {
+  if (data.voice.isListening) return '■ Stop'
+  return data.voice.heard.length || data.voice.error ? '🎤 Try again' : '🎤 Speak'
+})
+let voiceSession = null
+
+const resetVoice = function () {
+  voiceSession?.cancel()
+  voiceSession = null
+  data.voice = {isListening: false, interim: '', heard: [], error: ''}
+}
+
+// A mismatch isn't graded: the recognizer may be wrong too, so the card stays open for another try
+const checkVoice = function (alternatives: string[]) {
+  const variants = spokenVariants(answer.value)
+  const right = alternatives.find(text => isSpokenCorrectly(text, variants))
+  resetVoice()
+  if (right) {
+    data.voice.heard = right.split(' ').map(text => ({text, isRight: true}))
+    acceptAnswer(1500)
   } else {
+    data.voice.heard = compareSpoken(alternatives, variants)
+  }
+}
+
+// Starts listening, or stops early and checks what was heard so far
+const toggleVoice = function () {
+  if (!isVoiceAvailable.value || !data.hidePrompt || isFinished.value) return
+  focusInput()
+  if (data.voice.isListening) return voiceSession?.stop()
+  resetVoice()
+  data.voice.isListening = true
+  voiceSession = listen({
+    // Dialogues have pauses between the lines
+    isLong: /[.?!]\s+\S/.test(stripHtml(answer.value.split(/<br\s*\/?>/i)[0])),
+    onInterim: text => data.voice.interim = text,
+    onResult: checkVoice,
+    onError: message => {
+      resetVoice()
+      data.voice.error = message
+    },
+  })
+}
+
+const acceptVoice = function () {
+  data.voice.heard = data.voice.heard.map(word => ({...word, isRight: true}))
+  acceptAnswer()
+}
+
+const checkAnswer = function () {
+  resetVoice()
+  if (acceptedAnswers.value.has(normalize(data.inpValue))) {
+    acceptAnswer()
+  } else {
+    data.hidePrompt = false
     data.result = 'wrong'
     data.score.wrong++
   }
@@ -450,14 +530,15 @@ const goNextWord = function (e) {
   if (['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return
   if (isFinished.value) return
   if (['Space', 'Enter', 'Digit1', 'Numpad1'].includes(e.code)) showAnswer()
+  if (['Digit2', 'Numpad2'].includes(e.code)) toggleVoice()
   if (['Digit3', 'Numpad3'].includes(e.code)) markCorrect()
   if (['Digit4', 'Numpad4'].includes(e.code)) markWrong()
 }
 
-// 1 / 3 / 4 in the input: hotkeys while it's empty or the card is already answered,
+// 1 / 2 / 3 / 4 in the input: hotkeys while it's empty or the card is already answered,
 // otherwise they're typed as usual (answers like "in 2005")
 const onInputHotkey = function (e) {
-  const actions = {1: showAnswer, 3: markCorrect, 4: markWrong}
+  const actions = {1: showAnswer, ...(isVoiceAvailable.value && {2: toggleVoice}), 3: markCorrect, 4: markWrong}
   if (!actions[e.key] || e.ctrlKey || e.metaKey || e.altKey) return
   if (data.inpValue && !data.result) return
   e.preventDefault()
@@ -478,6 +559,7 @@ const changeInfo = function () {
 }
 const showNextWord = function () {
   clearTimeout(nextTimer)
+  resetVoice()
   data.inpValue = ''
   data.result = ''
   changeInfo()
@@ -491,6 +573,7 @@ watch(() => [
   data.words,
   data.currentCategoryWords,
 ], () => {
+  resetVoice()
   data.inpValue = ''
   data.result = ''
   data.hidePrompt = true
@@ -782,6 +865,31 @@ onMounted(() => {
       }
     }
 
+    &-voice {
+      margin-top: 15px;
+      font-size: 16px;
+      line-height: 1.4;
+      text-align: center;
+      word-break: break-word;
+
+      &-label {
+        opacity: 0.6;
+      }
+
+      &-wrong {
+        color: #ff8a8a;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      &-btn {
+        margin-top: 10px;
+        padding: 8px 16px;
+        font-size: 14px;
+        background-color: #3f8f5f;
+      }
+    }
+
     &-inp {
       margin-top: 20px;
 
@@ -880,6 +988,15 @@ onMounted(() => {
       &.show {
         flex-basis: 100%;
         background-color: #2d6cff;
+      }
+
+      &.voice {
+        flex-basis: 100%;
+        background-color: #8a4fff;
+
+        &--on {
+          background-color: #c53b3b;
+        }
       }
 
       &.correct {
