@@ -509,5 +509,313 @@
         "original": "Let's go <b>on to</b> the next topic.",
         "translate": "Давайте перейдём к следующей теме.",
         "isActive": false
+    },
+    {
+        "id": 79,
+        "number": 44,
+        "original": "I'm fed up <b>with</b> this rain.",
+        "translate": "Мне надоел этот дождь.",
+        "isActive": true
+    },
+    {
+        "id": 80,
+        "number": 45,
+        "original": "Paris is famous <b>for</b> its food.",
+        "translate": "Париж известен своей едой.",
+        "isActive": true
+    },
+    {
+        "id": 81,
+        "number": 46,
+        "original": "I'm bad <b>at</b> maths.",
+        "translate": "Я плох в математике.",
+        "isActive": true
+    },
+    {
+        "id": 82,
+        "number": 47,
+        "original": "Are you interested <b>in</b> art?",
+        "translate": "Ты интересуешься искусством?",
+        "isActive": true
+    },
+    {
+        "id": 83,
+        "number": 48,
+        "original": "Don't be rude <b>to</b> your teacher.",
+        "translate": "Не груби учителю.",
+        "isActive": true
+    },
+    {
+        "id": 84,
+        "number": 49,
+        "original": "We met <b>at</b> the cinema.",
+        "translate": "Мы встретились в кино.",
+        "isActive": true
+    },
+    {
+        "id": 85,
+        "number": 50,
+        "original": "The film is based <b>on</b> a book.",
+        "translate": "Фильм основан на книге.",
+        "isActive": true
+    },
+    {
+        "id": 86,
+        "number": 51,
+        "original": "It was directed <b>by</b> Spielberg.",
+        "translate": "Его снял Спилберг.",
+        "isActive": true
+    },
+    {
+        "id": 87,
+        "number": 52,
+        "original": "Let's go <b>to</b> a concert.",
+        "translate": "Пойдём на концерт.",
+        "isActive": true
+    },
+    {
+        "id": 88,
+        "number": 53,
+        "original": "The band is going <b>on</b> tour.",
+        "translate": "Группа едет на гастроли.",
+        "isActive": true
+    },
+    {
+        "id": 89,
+        "number": 54,
+        "original": "The film tells the story <b>of</b> a young girl.",
+        "translate": "Фильм рассказывает историю молодой девушки.",
+        "isActive": true
+    },
+    {
+        "id": 90,
+        "number": 55,
+        "original": "He was absent <b>from</b> school yesterday.",
+        "translate": "Вчера его не было в школе.",
+        "isActive": true
+    },
+    {
+        "id": 91,
+        "number": 56,
+        "original": "The kids are <b>at</b> school.",
+        "translate": "Дети в школе.",
+        "isActive": true
+    },
+    {
+        "id": 92,
+        "number": 57,
+        "original": "My brother is <b>at</b> university.",
+        "translate": "Мой брат учится в университете.",
+        "isActive": true
+    },
+    {
+        "id": 93,
+        "number": 58,
+        "original": "She graduated <b>from</b> Oxford.",
+        "translate": "Она окончила Оксфорд.",
+        "isActive": true
+    },
+    {
+        "id": 94,
+        "number": 59,
+        "original": "Learn this poem <b>by</b> heart.",
+        "translate": "Выучи это стихотворение наизусть.",
+        "isActive": true
+    },
+    {
+        "id": 95,
+        "number": 60,
+        "original": "I'm revising <b>for</b> my exam.",
+        "translate": "Я готовлюсь к экзамену.",
+        "isActive": true
+    },
+    {
+        "id": 96,
+        "number": 61,
+        "original": "There's no cure <b>for</b> a cold.",
+        "translate": "От простуды нет лекарства.",
+        "isActive": true
+    },
+    {
+        "id": 97,
+        "number": 62,
+        "original": "I'm allergic <b>to</b> cats.",
+        "translate": "У меня аллергия на кошек.",
+        "isActive": true
+    },
+    {
+        "id": 98,
+        "number": 63,
+        "original": "My grandma is <b>in</b> good health.",
+        "translate": "Моя бабушка в хорошем здоровье.",
+        "isActive": true
+    },
+    {
+        "id": 99,
+        "number": 64,
+        "original": "He's been <b>in</b> hospital for a week.",
+        "translate": "Он уже неделю в больнице.",
+        "isActive": true
+    },
+    {
+        "id": 100,
+        "number": 65,
+        "original": "Are you <b>in</b> pain?",
+        "translate": "Тебе больно?",
+        "isActive": true
+    },
+    {
+        "id": 101,
+        "number": 66,
+        "original": "She suffers <b>from</b> headaches.",
+        "translate": "Она страдает от головных болей.",
+        "isActive": true
+    },
+    {
+        "id": 102,
+        "number": 67,
+        "original": "Come <b>round</b> for dinner tonight.",
+        "translate": "Заходи сегодня на ужин.",
+        "isActive": true
+    },
+    {
+        "id": 103,
+        "number": 68,
+        "original": "I came <b>across</b> an old photo.",
+        "translate": "Я наткнулся на старую фотографию.",
+        "isActive": true
+    },
+    {
+        "id": 104,
+        "number": 69,
+        "original": "When are you coming <b>back</b>?",
+        "translate": "Когда ты вернёшься?",
+        "isActive": true
+    },
+    {
+        "id": 105,
+        "number": 70,
+        "original": "I think I'm coming <b>down with</b> a cold.",
+        "translate": "Кажется, я заболеваю простудой.",
+        "isActive": true
+    },
+    {
+        "id": 106,
+        "number": 71,
+        "original": "Their new album comes <b>out</b> in May.",
+        "translate": "Их новый альбом выходит в мае.",
+        "isActive": true
+    },
+    {
+        "id": 107,
+        "number": 72,
+        "original": "She broke <b>up with</b> her boyfriend.",
+        "translate": "Она рассталась со своим парнем.",
+        "isActive": true
+    },
+    {
+        "id": 108,
+        "number": 73,
+        "original": "Our car broke <b>down</b> on the motorway.",
+        "translate": "Наша машина сломалась на трассе.",
+        "isActive": true
+    },
+    {
+        "id": 109,
+        "number": 74,
+        "original": "A fire broke <b>out</b> in the kitchen.",
+        "translate": "На кухне вспыхнул пожар.",
+        "isActive": true
+    },
+    {
+        "id": 110,
+        "number": 75,
+        "original": "Someone broke <b>into</b> our house.",
+        "translate": "Кто-то вломился в наш дом.",
+        "isActive": true
+    },
+    {
+        "id": 111,
+        "number": 76,
+        "original": "Don't give <b>away</b> the ending!",
+        "translate": "Не выдавай концовку!",
+        "isActive": true
+    },
+    {
+        "id": 112,
+        "number": 77,
+        "original": "Give me <b>back</b> my phone!",
+        "translate": "Верни мне мой телефон!",
+        "isActive": true
+    },
+    {
+        "id": 113,
+        "number": 78,
+        "original": "OK, I give <b>in</b>. You win.",
+        "translate": "Ладно, сдаюсь. Ты победил.",
+        "isActive": true
+    },
+    {
+        "id": 114,
+        "number": 79,
+        "original": "These flowers give <b>off</b> a lovely smell.",
+        "translate": "Эти цветы источают чудесный запах.",
+        "isActive": true
+    },
+    {
+        "id": 115,
+        "number": 80,
+        "original": "He gave <b>up</b> smoking.",
+        "translate": "Он бросил курить.",
+        "isActive": true
+    },
+    {
+        "id": 116,
+        "number": 81,
+        "original": "Never give <b>up</b>!",
+        "translate": "Никогда не сдавайся!",
+        "isActive": true
+    },
+    {
+        "id": 117,
+        "number": 82,
+        "original": "What time did you get <b>back</b>?",
+        "translate": "Во сколько ты вернулся?",
+        "isActive": true
+    },
+    {
+        "id": 118,
+        "number": 83,
+        "original": "Get <b>in</b> the car!",
+        "translate": "Садись в машину!",
+        "isActive": true
+    },
+    {
+        "id": 119,
+        "number": 84,
+        "original": "Get <b>out of</b> the car!",
+        "translate": "Выходи из машины!",
+        "isActive": true
+    },
+    {
+        "id": 120,
+        "number": 85,
+        "original": "We get <b>off</b> at the next stop.",
+        "translate": "Мы выходим на следующей остановке.",
+        "isActive": true
+    },
+    {
+        "id": 121,
+        "number": 86,
+        "original": "Get <b>on</b> the train, quick!",
+        "translate": "Садись в поезд, быстрее!",
+        "isActive": true
+    },
+    {
+        "id": 122,
+        "number": 87,
+        "original": "I get <b>up</b> at seven.",
+        "translate": "Я встаю в семь.",
+        "isActive": true
     }
 ]

@@ -1,6 +1,897 @@
 [
     {
         "id": 1,
+        "original": "only child",
+        "translate": "единственный ребёнок",
+        "isActive": false
+    },
+    {
+        "id": 2,
+        "original": "siblings",
+        "translate": "братья и сёстры",
+        "isActive": false
+    },
+    {
+        "id": 3,
+        "original": "twin",
+        "translate": "близнец",
+        "isActive": false
+    },
+    {
+        "id": 4,
+        "original": "nephew",
+        "translate": "племянник",
+        "isActive": false
+    },
+    {
+        "id": 5,
+        "original": "cousin",
+        "translate": "двоюродный брат, двоюродная сестра",
+        "isActive": false
+    },
+    {
+        "id": 6,
+        "original": "daughter-in-law",
+        "translate": "невестка (жена сына)",
+        "isActive": false
+    },
+    {
+        "id": 7,
+        "original": "stepmother",
+        "translate": "мачеха",
+        "isActive": false
+    },
+    {
+        "id": 8,
+        "original": "medium-height",
+        "translate": "среднего роста",
+        "isActive": false
+    },
+    {
+        "id": 9,
+        "original": "thin / skinny",
+        "translate": "худой / тощий",
+        "isActive": false
+    },
+    {
+        "id": 10,
+        "original": "fat",
+        "translate": "толстый",
+        "isActive": false
+    },
+    {
+        "id": 11,
+        "original": "overweight",
+        "translate": "с лишним весом, полный",
+        "isActive": false
+    },
+    {
+        "id": 12,
+        "original": "plump",
+        "translate": "пухлый, полненький",
+        "isActive": false
+    },
+    {
+        "id": 13,
+        "original": "middle-aged",
+        "translate": "средних лет",
+        "isActive": false
+    },
+    {
+        "id": 14,
+        "original": "attractive / good-looking",
+        "translate": "привлекательный, симпатичный",
+        "isActive": false
+    },
+    {
+        "id": 15,
+        "original": "handsome",
+        "translate": "красивый (о мужчине)",
+        "isActive": false
+    },
+    {
+        "id": 16,
+        "original": "pretty",
+        "translate": "хорошенькая, симпатичная",
+        "isActive": false
+    },
+    {
+        "id": 17,
+        "original": "ugly",
+        "translate": "некрасивый, уродливый",
+        "isActive": false
+    },
+    {
+        "id": 18,
+        "original": "medium-length",
+        "translate": "средней длины",
+        "isActive": false
+    },
+    {
+        "id": 19,
+        "original": "straight",
+        "translate": "прямые (о волосах)",
+        "isActive": false
+    },
+    {
+        "id": 20,
+        "original": "wavy",
+        "translate": "волнистые (о волосах)",
+        "isActive": false
+    },
+    {
+        "id": 21,
+        "original": "curly",
+        "translate": "кудрявые, вьющиеся (о волосах)",
+        "isActive": false
+    },
+    {
+        "id": 22,
+        "original": "fair (fair complexion, fair hair)",
+        "translate": "светлый (светлая кожа, светлые волосы)",
+        "isActive": false
+    },
+    {
+        "id": 23,
+        "original": "ginger / red",
+        "translate": "рыжий (о волосах)",
+        "isActive": false
+    },
+    {
+        "id": 24,
+        "original": "grey",
+        "translate": "седой (о волосах)",
+        "isActive": false
+    },
+    {
+        "id": 25,
+        "original": "beard",
+        "translate": "борода",
+        "isActive": false
+    },
+    {
+        "id": 26,
+        "original": "moustache",
+        "translate": "усы",
+        "isActive": false
+    },
+    {
+        "id": 27,
+        "original": "freckles",
+        "translate": "веснушки",
+        "isActive": false
+    },
+    {
+        "id": 28,
+        "original": "birthmark",
+        "translate": "родимое пятно",
+        "isActive": false
+    },
+    {
+        "id": 29,
+        "original": "mole",
+        "translate": "родинка",
+        "isActive": false
+    },
+    {
+        "id": 30,
+        "original": "pimple / zit",
+        "translate": "прыщ",
+        "isActive": false
+    },
+    {
+        "id": 31,
+        "original": "spot",
+        "translate": "прыщик",
+        "isActive": false
+    },
+    {
+        "id": 32,
+        "original": "(dis)honest",
+        "translate": "(не)честный",
+        "isActive": false
+    },
+    {
+        "id": 33,
+        "original": "(im)mature",
+        "translate": "(не)зрелый",
+        "isActive": false
+    },
+    {
+        "id": 34,
+        "original": "(im)patient",
+        "translate": "(не)терпеливый",
+        "isActive": false
+    },
+    {
+        "id": 35,
+        "original": "(ir)responsible",
+        "translate": "(без)ответственный",
+        "isActive": false
+    },
+    {
+        "id": 36,
+        "original": "(un)reliable",
+        "translate": "(не)надёжный, на которого (нельзя) можно положиться",
+        "isActive": false
+    },
+    {
+        "id": 37,
+        "original": "absent-minded",
+        "translate": "рассеянный",
+        "isActive": false
+    },
+    {
+        "id": 38,
+        "original": "bossy",
+        "translate": "властный, любящий командовать",
+        "isActive": false
+    },
+    {
+        "id": 39,
+        "number": 1,
+        "original": "cheerful",
+        "translate": "жизнерадостный, весёлый",
+        "typingOriginal": "She is always <b>cheerful</b> in the morning.",
+        "typingTranslate": "Утром она всегда <b>жизнерадостная</b>.",
+        "isActive": true
+    },
+    {
+        "id": 40,
+        "original": "competitive",
+        "translate": "амбициозный, любящий соперничество",
+        "isActive": false
+    },
+    {
+        "id": 41,
+        "number": 2,
+        "original": "easy-going",
+        "translate": "спокойный, лёгкий в общении",
+        "typingOriginal": "My boss is friendly and <b>easy-going</b>.",
+        "typingTranslate": "Мой начальник дружелюбный и <b>лёгкий в общении</b>.",
+        "isActive": true
+    },
+    {
+        "id": 42,
+        "number": 3,
+        "original": "generous",
+        "translate": "щедрый",
+        "typingOriginal": "It was very <b>generous</b> of you to pay.",
+        "typingTranslate": "Очень <b>щедро</b> с твоей стороны, что ты заплатил.",
+        "isActive": true
+    },
+    {
+        "id": 43,
+        "original": "hard-working",
+        "translate": "трудолюбивый",
+        "isActive": false
+    },
+    {
+        "id": 44,
+        "original": "helpful",
+        "translate": "готовый помочь, услужливый",
+        "isActive": false
+    },
+    {
+        "id": 45,
+        "original": "insecure",
+        "translate": "неуверенный в себе, закомплексованный",
+        "isActive": false
+    },
+    {
+        "id": 46,
+        "number": 4,
+        "original": "jealous",
+        "translate": "ревнивый, завистливый",
+        "typingOriginal": "He gets <b>jealous</b> when she talks to other men.",
+        "typingTranslate": "Он <b>ревнует</b>, когда она разговаривает с другими мужчинами.",
+        "isActive": true
+    },
+    {
+        "id": 47,
+        "original": "lazy",
+        "translate": "ленивый",
+        "isActive": false
+    },
+    {
+        "id": 48,
+        "number": 5,
+        "original": "mean",
+        "translate": "скупой, жадный",
+        "typingOriginal": "He is too <b>mean</b> to buy us a coffee.",
+        "typingTranslate": "Он слишком <b>скупой</b>, чтобы купить нам кофе.",
+        "isActive": true
+    },
+    {
+        "id": 49,
+        "original": "modest",
+        "translate": "скромный",
+        "isActive": false
+    },
+    {
+        "id": 50,
+        "original": "moody",
+        "translate": "капризный, с переменчивым настроением",
+        "isActive": false
+    },
+    {
+        "id": 51,
+        "number": 6,
+        "original": "nosy",
+        "translate": "любопытный, сующий нос в чужие дела",
+        "typingOriginal": "Our <b>nosy</b> neighbour asks too many questions.",
+        "typingTranslate": "Наш <b>любопытный</b> сосед задаёт слишком много вопросов.",
+        "isActive": true
+    },
+    {
+        "id": 52,
+        "original": "open-minded",
+        "translate": "непредвзятый, открытый новому",
+        "isActive": false
+    },
+    {
+        "id": 53,
+        "number": 7,
+        "original": "outgoing",
+        "translate": "общительный, открытый",
+        "typingOriginal": "She is <b>outgoing</b> and makes friends easily.",
+        "typingTranslate": "Она <b>общительная</b> и легко заводит друзей.",
+        "isActive": true
+    },
+    {
+        "id": 54,
+        "original": "self-confident",
+        "translate": "уверенный в себе",
+        "isActive": false
+    },
+    {
+        "id": 55,
+        "original": "sensible",
+        "translate": "разумный, благоразумный",
+        "isActive": false
+    },
+    {
+        "id": 56,
+        "original": "sensitive",
+        "translate": "чувствительный, ранимый",
+        "isActive": false
+    },
+    {
+        "id": 57,
+        "original": "shy",
+        "translate": "застенчивый, робкий",
+        "isActive": false
+    },
+    {
+        "id": 58,
+        "original": "sociable",
+        "translate": "общительный",
+        "isActive": false
+    },
+    {
+        "id": 59,
+        "original": "stubborn",
+        "translate": "упрямый",
+        "isActive": false
+    },
+    {
+        "id": 60,
+        "original": "talkative",
+        "translate": "разговорчивый, болтливый",
+        "isActive": false
+    },
+    {
+        "id": 61,
+        "number": 8,
+        "original": "thoughtful",
+        "translate": "заботливый, внимательный к другим",
+        "typingOriginal": "Thank you for the flowers, that was very <b>thoughtful</b>.",
+        "typingTranslate": "Спасибо за цветы, это было очень <b>заботливо</b>.",
+        "isActive": true
+    },
+    {
+        "id": 62,
+        "number": 9,
+        "original": "vain",
+        "translate": "тщеславный, самовлюблённый",
+        "typingOriginal": "He is so <b>vain</b> that he loves every mirror.",
+        "typingTranslate": "Он такой <b>самовлюблённый</b>, что любит каждое зеркало.",
+        "isActive": true
+    },
+    {
+        "id": 63,
+        "number": 10,
+        "original": "amazed",
+        "translate": "изумлённый, поражённый",
+        "typingOriginal": "I was <b>amazed</b> by the view.",
+        "typingTranslate": "Я был <b>поражён</b> видом.",
+        "isActive": true
+    },
+    {
+        "id": 64,
+        "number": 11,
+        "original": "anxious",
+        "translate": "встревоженный, обеспокоенный",
+        "typingOriginal": "She feels <b>anxious</b> before every flight.",
+        "typingTranslate": "Она чувствует себя <b>встревоженной</b> перед каждым полётом.",
+        "isActive": true
+    },
+    {
+        "id": 65,
+        "original": "ashamed",
+        "translate": "пристыженный, стыдящийся",
+        "isActive": false
+    },
+    {
+        "id": 66,
+        "original": "bored",
+        "translate": "скучающий",
+        "isActive": false
+    },
+    {
+        "id": 67,
+        "original": "confused",
+        "translate": "сбитый с толку, растерянный",
+        "isActive": false
+    },
+    {
+        "id": 68,
+        "number": 12,
+        "original": "delighted",
+        "translate": "восхищённый, очень довольный",
+        "typingOriginal": "We were <b>delighted</b> with our new house.",
+        "typingTranslate": "Мы были <b>очень довольны</b> нашим новым домом.",
+        "isActive": true
+    },
+    {
+        "id": 69,
+        "original": "disgusted",
+        "translate": "испытывающий отвращение",
+        "isActive": false
+    },
+    {
+        "id": 70,
+        "number": 13,
+        "original": "embarrassed",
+        "translate": "смущённый, сконфуженный",
+        "typingOriginal": "I was <b>embarrassed</b> because I forgot his name.",
+        "typingTranslate": "Я был <b>смущён</b>, потому что забыл его имя.",
+        "isActive": true
+    },
+    {
+        "id": 71,
+        "original": "excited",
+        "translate": "взволнованный (в предвкушении)",
+        "isActive": false
+    },
+    {
+        "id": 72,
+        "original": "exhausted",
+        "translate": "измученный, обессиленный",
+        "isActive": false
+    },
+    {
+        "id": 73,
+        "number": 14,
+        "original": "grateful",
+        "translate": "благодарный",
+        "typingOriginal": "I am very <b>grateful</b> for your help.",
+        "typingTranslate": "Я очень <b>благодарен</b> за твою помощь.",
+        "isActive": true
+    },
+    {
+        "id": 74,
+        "original": "relieved",
+        "translate": "испытывающий облегчение",
+        "isActive": false
+    },
+    {
+        "id": 75,
+        "original": "surprised",
+        "translate": "удивлённый",
+        "isActive": false
+    },
+    {
+        "id": 76,
+        "original": "terrified",
+        "translate": "напуганный, в ужасе",
+        "isActive": false
+    },
+    {
+        "id": 77,
+        "original": "thrilled",
+        "translate": "в восторге, взволнованный",
+        "isActive": false
+    },
+    {
+        "id": 78,
+        "number": 15,
+        "original": "upset",
+        "translate": "расстроенный, огорчённый",
+        "typingOriginal": "She was <b>upset</b> about the bad news.",
+        "typingTranslate": "Она была <b>расстроена</b> из-за плохих новостей.",
+        "isActive": true
+    },
+    {
+        "id": 79,
+        "original": "to achieve",
+        "translate": "достигать",
+        "isActive": false
+    },
+    {
+        "id": 80,
+        "original": "to afford sth",
+        "translate": "позволить себе что-то (по деньгам)",
+        "isActive": false
+    },
+    {
+        "id": 81,
+        "original": "to agree",
+        "translate": "соглашаться",
+        "isActive": false
+    },
+    {
+        "id": 82,
+        "original": "to cancel",
+        "translate": "отменять",
+        "isActive": false
+    },
+    {
+        "id": 83,
+        "original": "to check",
+        "translate": "проверять",
+        "isActive": false
+    },
+    {
+        "id": 84,
+        "original": "to complain",
+        "translate": "жаловаться",
+        "isActive": false
+    },
+    {
+        "id": 85,
+        "original": "to discover",
+        "translate": "обнаружить, узнать",
+        "isActive": false
+    },
+    {
+        "id": 86,
+        "original": "to disturb",
+        "translate": "беспокоить, мешать",
+        "isActive": false
+    },
+    {
+        "id": 87,
+        "original": "to expect (sb to do sth)",
+        "translate": "ожидать (что кто-то что-то сделает)",
+        "isActive": false
+    },
+    {
+        "id": 88,
+        "number": 16,
+        "original": "to fancy",
+        "translate": "хотеть, быть не прочь (чего-то)",
+        "typingOriginal": "Do you <b>fancy</b> a cup of tea?",
+        "typingTranslate": "<b>Хочешь</b> чашку чая?",
+        "isActive": true
+    },
+    {
+        "id": 89,
+        "original": "to guess",
+        "translate": "угадывать, догадываться",
+        "isActive": false
+    },
+    {
+        "id": 90,
+        "original": "to include",
+        "translate": "включать (в себя)",
+        "isActive": false
+    },
+    {
+        "id": 91,
+        "original": "to lower",
+        "translate": "понижать, снижать (например, голос)",
+        "isActive": false
+    },
+    {
+        "id": 92,
+        "number": 17,
+        "original": "to mind",
+        "translate": "возражать, иметь что-то против (обычно в отрицаниях и вопросах: Do you mind…? / I don't mind…)",
+        "typingOriginal": "Do you <b>mind</b> if I open the window?",
+        "typingTranslate": "Ты не <b>против</b>, если я открою окно?",
+        "isActive": true
+    },
+    {
+        "id": 93,
+        "original": "to pass",
+        "translate": "передавать (подать что-то)",
+        "isActive": false
+    },
+    {
+        "id": 94,
+        "number": 18,
+        "original": "to pretend",
+        "translate": "притворяться",
+        "typingOriginal": "He <b>pretended</b> to be asleep.",
+        "typingTranslate": "Он <b>притворился</b> спящим.",
+        "isActive": true
+    },
+    {
+        "id": 95,
+        "original": "to pull",
+        "translate": "тянуть",
+        "isActive": false
+    },
+    {
+        "id": 96,
+        "original": "to push",
+        "translate": "толкать",
+        "isActive": false
+    },
+    {
+        "id": 97,
+        "original": "to solve",
+        "translate": "решать (проблему)",
+        "isActive": false
+    },
+    {
+        "id": 98,
+        "original": "to use",
+        "translate": "использовать, пользоваться",
+        "isActive": false
+    },
+    {
+        "id": 99,
+        "original": "accountant",
+        "translate": "бухгалтер",
+        "isActive": false
+    },
+    {
+        "id": 100,
+        "original": "bank clerk",
+        "translate": "банковский служащий",
+        "isActive": false
+    },
+    {
+        "id": 101,
+        "original": "beautician",
+        "translate": "косметолог",
+        "isActive": false
+    },
+    {
+        "id": 102,
+        "number": 19,
+        "original": "chef",
+        "translate": "повар (в ресторане)",
+        "typingOriginal": "The <b>chef</b> prepared a special dinner for us.",
+        "typingTranslate": "<b>Повар</b> приготовил для нас особый ужин.",
+        "isActive": true
+    },
+    {
+        "id": 103,
+        "number": 20,
+        "original": "estate agent",
+        "translate": "агент по недвижимости, риелтор",
+        "typingOriginal": "The <b>estate agent</b> showed us three flats.",
+        "typingTranslate": "<b>Риелтор</b> показал нам три квартиры.",
+        "isActive": true
+    },
+    {
+        "id": 104,
+        "original": "fashion/interior designer",
+        "translate": "модельер / дизайнер интерьеров",
+        "isActive": false
+    },
+    {
+        "id": 105,
+        "original": "firefighter/fireman",
+        "translate": "пожарный",
+        "isActive": false
+    },
+    {
+        "id": 106,
+        "original": "flight attendant",
+        "translate": "бортпроводник, стюардесса",
+        "isActive": false
+    },
+    {
+        "id": 107,
+        "original": "hairdresser",
+        "translate": "парикмахер",
+        "isActive": false
+    },
+    {
+        "id": 108,
+        "original": "lorry/taxi driver",
+        "translate": "водитель грузовика / таксист",
+        "isActive": false
+    },
+    {
+        "id": 109,
+        "original": "nurse",
+        "translate": "медсестра",
+        "isActive": false
+    },
+    {
+        "id": 110,
+        "original": "plumber",
+        "translate": "сантехник",
+        "isActive": false
+    },
+    {
+        "id": 111,
+        "original": "receptionist",
+        "translate": "администратор на ресепшене",
+        "isActive": false
+    },
+    {
+        "id": 112,
+        "original": "sales rep (representative)",
+        "translate": "торговый представитель",
+        "isActive": false
+    },
+    {
+        "id": 113,
+        "original": "shoemaker/cobbler",
+        "translate": "сапожник",
+        "isActive": false
+    },
+    {
+        "id": 114,
+        "number": 21,
+        "original": "tailor",
+        "translate": "портной",
+        "typingOriginal": "The <b>tailor</b> made him a new suit.",
+        "typingTranslate": "<b>Портной</b> сшил ему новый костюм.",
+        "isActive": true
+    },
+    {
+        "id": 115,
+        "original": "tour guide",
+        "translate": "экскурсовод, гид",
+        "isActive": false
+    },
+    {
+        "id": 116,
+        "original": "(weather) forecast",
+        "translate": "прогноз (погоды)",
+        "isActive": false
+    },
+    {
+        "id": 117,
+        "original": "boiling (hot)",
+        "translate": "знойный, очень жарко",
+        "isActive": false
+    },
+    {
+        "id": 118,
+        "original": "cool/chilly",
+        "translate": "прохладный, прохладно",
+        "isActive": false
+    },
+    {
+        "id": 119,
+        "original": "freezing",
+        "translate": "морозный, морозно",
+        "isActive": false
+    },
+    {
+        "id": 120,
+        "original": "foggy",
+        "translate": "туманный, туманно",
+        "isActive": false
+    },
+    {
+        "id": 121,
+        "original": "dry",
+        "translate": "сухой, сухо",
+        "isActive": false
+    },
+    {
+        "id": 122,
+        "original": "wet",
+        "translate": "мокрый, сыро",
+        "isActive": false
+    },
+    {
+        "id": 123,
+        "original": "clear",
+        "translate": "ясный, чистый",
+        "isActive": false
+    },
+    {
+        "id": 124,
+        "original": "cloudless sky",
+        "translate": "безоблачное небо",
+        "isActive": false
+    },
+    {
+        "id": 125,
+        "original": "breeze",
+        "translate": "лёгкий ветерок, бриз",
+        "isActive": false
+    },
+    {
+        "id": 126,
+        "original": "drizzle",
+        "translate": "морось, мелкий дождь",
+        "isActive": false
+    },
+    {
+        "id": 127,
+        "original": "shower",
+        "translate": "кратковременный дождь, ливень",
+        "isActive": false
+    },
+    {
+        "id": 128,
+        "original": "heavy rain",
+        "translate": "проливной дождь",
+        "isActive": false
+    },
+    {
+        "id": 129,
+        "original": "lightning",
+        "translate": "молния",
+        "isActive": false
+    },
+    {
+        "id": 130,
+        "original": "thunder",
+        "translate": "гром",
+        "isActive": false
+    },
+    {
+        "id": 131,
+        "original": "shade",
+        "translate": "тень",
+        "isActive": false
+    },
+    {
+        "id": 132,
+        "number": 22,
+        "original": "mild",
+        "translate": "мягкий (о погоде, климате)",
+        "typingOriginal": "The winters here are quite <b>mild</b>.",
+        "typingTranslate": "Зимы здесь довольно <b>мягкие</b>.",
+        "isActive": true
+    },
+    {
+        "id": 133,
+        "number": 23,
+        "original": "to clear up",
+        "translate": "проясняться (о погоде)",
+        "typingOriginal": "I hope the weather <b>clears up</b> by noon.",
+        "typingTranslate": "Надеюсь, погода <b>прояснится</b> к полудню.",
+        "isActive": true
+    },
+    {
+        "id": 134,
+        "original": "to cloud over",
+        "translate": "затягиваться облаками",
+        "isActive": false
+    },
+    {
+        "id": 135,
+        "original": "to rise",
+        "translate": "восходить (о солнце)",
+        "isActive": false
+    },
+    {
+        "id": 136,
+        "original": "to set",
+        "translate": "заходить, садиться (о солнце)",
+        "isActive": false
+    },
+    {
+        "id": 137,
+        "original": "to shine",
+        "translate": "светить, сиять",
+        "isActive": false
+    },
+    {
+        "id": 138,
         "original": "amazing",
         "translate": "удивительный, потрясающий",
         "typingOriginal": "We had an <b>amazing</b> holiday in Italy.",
@@ -8,8 +899,8 @@
         "isActive": false
     },
     {
-        "id": 2,
-        "number": 1,
+        "id": 139,
+        "number": 24,
         "original": "awful",
         "translate": "ужасный",
         "typingOriginal": "The food in that cafe was <b>awful</b>.",
@@ -17,8 +908,8 @@
         "isActive": true
     },
     {
-        "id": 3,
-        "number": 2,
+        "id": 140,
+        "number": 25,
         "original": "devastated",
         "translate": "опустошённый, убитый горем",
         "typingOriginal": "She was <b>devastated</b> when her dog died.",
@@ -26,8 +917,8 @@
         "isActive": true
     },
     {
-        "id": 4,
-        "number": 3,
+        "id": 141,
+        "number": 26,
         "original": "enormous",
         "translate": "огромный",
         "typingOriginal": "They live in an <b>enormous</b> house.",
@@ -35,8 +926,8 @@
         "isActive": true
     },
     {
-        "id": 5,
-        "number": 4,
+        "id": 142,
+        "number": 27,
         "original": "filthy",
         "translate": "очень грязный",
         "typingOriginal": "Take off those <b>filthy</b> boots!",
@@ -44,7 +935,7 @@
         "isActive": true
     },
     {
-        "id": 6,
+        "id": 143,
         "original": "furious",
         "translate": "разъярённый, в бешенстве",
         "typingOriginal": "My dad was <b>furious</b> when I broke his phone.",
@@ -52,7 +943,7 @@
         "isActive": false
     },
     {
-        "id": 7,
+        "id": 144,
         "original": "gorgeous",
         "translate": "великолепный, ослепительный",
         "typingOriginal": "You look <b>gorgeous</b> in that dress.",
@@ -60,8 +951,8 @@
         "isActive": false
     },
     {
-        "id": 8,
-        "number": 5,
+        "id": 145,
+        "number": 28,
         "original": "hilarious",
         "translate": "уморительный, очень смешной",
         "typingOriginal": "His stories are absolutely <b>hilarious</b>.",
@@ -69,7 +960,7 @@
         "isActive": true
     },
     {
-        "id": 9,
+        "id": 146,
         "original": "starving",
         "translate": "очень голодный",
         "typingOriginal": "When is dinner? I'm <b>starving</b>!",
@@ -77,8 +968,8 @@
         "isActive": false
     },
     {
-        "id": 10,
-        "number": 6,
+        "id": 147,
+        "number": 29,
         "original": "terrified",
         "translate": "напуганный до ужаса",
         "typingOriginal": "I am <b>terrified</b> of spiders.",
@@ -86,7 +977,7 @@
         "isActive": true
     },
     {
-        "id": 11,
+        "id": 148,
         "original": "thrilled",
         "translate": "в восторге, взволнованный",
         "typingOriginal": "She was <b>thrilled</b> with her present.",
@@ -94,7 +985,7 @@
         "isActive": false
     },
     {
-        "id": 12,
+        "id": 149,
         "original": "tiny",
         "translate": "крошечный",
         "typingOriginal": "Their kitchen is <b>tiny</b> but cosy.",
@@ -102,8 +993,8 @@
         "isActive": false
     },
     {
-        "id": 13,
-        "number": 7,
+        "id": 150,
+        "number": 30,
         "original": "action-packed",
         "translate": "насыщенный действием, динамичный",
         "typingOriginal": "I love <b>action-packed</b> films.",
@@ -111,7 +1002,7 @@
         "isActive": true
     },
     {
-        "id": 14,
+        "id": 151,
         "original": "boring",
         "translate": "скучный",
         "typingOriginal": "The lecture was so <b>boring</b> that I fell asleep.",
@@ -119,7 +1010,7 @@
         "isActive": false
     },
     {
-        "id": 15,
+        "id": 152,
         "original": "catchy",
         "translate": "цепляющий, легко запоминающийся",
         "typingOriginal": "This song is really <b>catchy</b>.",
@@ -127,7 +1018,7 @@
         "isActive": false
     },
     {
-        "id": 16,
+        "id": 153,
         "original": "complex",
         "translate": "сложный, многоплановый",
         "typingOriginal": "The film has a <b>complex</b> plot.",
@@ -135,8 +1026,8 @@
         "isActive": false
     },
     {
-        "id": 17,
-        "number": 8,
+        "id": 154,
+        "number": 31,
         "original": "dull",
         "translate": "скучный, унылый",
         "typingOriginal": "It was a <b>dull</b> and rainy day.",
@@ -144,8 +1035,8 @@
         "isActive": true
     },
     {
-        "id": 18,
-        "number": 9,
+        "id": 155,
+        "number": 32,
         "original": "enjoyable",
         "translate": "приятный",
         "typingOriginal": "We had a very <b>enjoyable</b> evening.",
@@ -153,8 +1044,8 @@
         "isActive": true
     },
     {
-        "id": 19,
-        "number": 10,
+        "id": 156,
+        "number": 33,
         "original": "entertaining",
         "translate": "занимательный, развлекательный",
         "typingOriginal": "The show was <b>entertaining</b> for the whole family.",
@@ -162,8 +1053,8 @@
         "isActive": true
     },
     {
-        "id": 20,
-        "number": 11,
+        "id": 157,
+        "number": 34,
         "original": "far-fetched",
         "translate": "надуманный, неправдоподобный",
         "typingOriginal": "His excuse sounds a bit <b>far-fetched</b>.",
@@ -171,8 +1062,8 @@
         "isActive": true
     },
     {
-        "id": 21,
-        "number": 12,
+        "id": 158,
+        "number": 35,
         "original": "fascinating",
         "translate": "увлекательный, захватывающий",
         "typingOriginal": "I watched a <b>fascinating</b> film about space.",
@@ -180,7 +1071,7 @@
         "isActive": true
     },
     {
-        "id": 22,
+        "id": 159,
         "original": "funny",
         "translate": "смешной",
         "typingOriginal": "He told us a <b>funny</b> joke.",
@@ -188,7 +1079,7 @@
         "isActive": false
     },
     {
-        "id": 23,
+        "id": 160,
         "original": "gripping",
         "translate": "захватывающий, увлекательный",
         "typingOriginal": "The book was so <b>gripping</b> that I read all night.",
@@ -196,8 +1087,8 @@
         "isActive": false
     },
     {
-        "id": 24,
-        "number": 13,
+        "id": 161,
+        "number": 36,
         "original": "heartbreaking",
         "translate": "душераздирающий",
         "typingOriginal": "The end of the film is <b>heartbreaking</b>.",
@@ -205,7 +1096,7 @@
         "isActive": true
     },
     {
-        "id": 25,
+        "id": 162,
         "original": "humorous",
         "translate": "юмористический",
         "typingOriginal": "She writes <b>humorous</b> stories for children.",
@@ -213,7 +1104,7 @@
         "isActive": false
     },
     {
-        "id": 26,
+        "id": 163,
         "original": "interesting",
         "translate": "интересный",
         "typingOriginal": "I read an <b>interesting</b> article yesterday.",
@@ -221,7 +1112,7 @@
         "isActive": false
     },
     {
-        "id": 27,
+        "id": 164,
         "original": "masterpiece",
         "translate": "шедевр",
         "typingOriginal": "This painting is a real <b>masterpiece</b>.",
@@ -229,8 +1120,8 @@
         "isActive": false
     },
     {
-        "id": 28,
-        "number": 14,
+        "id": 165,
+        "number": 37,
         "original": "moving",
         "translate": "трогательный",
         "typingOriginal": "His speech at the wedding was very <b>moving</b>.",
@@ -238,7 +1129,7 @@
         "isActive": true
     },
     {
-        "id": 29,
+        "id": 166,
         "original": "overrated",
         "translate": "переоценённый",
         "typingOriginal": "I think this film is <b>overrated</b>.",
@@ -246,8 +1137,8 @@
         "isActive": false
     },
     {
-        "id": 30,
-        "number": 15,
+        "id": 167,
+        "number": 38,
         "original": "(un)predictable",
         "translate": "(не)предсказуемый",
         "typingOriginal": "The ending was too <b>predictable</b>.",
@@ -255,8 +1146,8 @@
         "isActive": true
     },
     {
-        "id": 31,
-        "number": 16,
+        "id": 168,
+        "number": 39,
         "original": "remarkable",
         "translate": "выдающийся, замечательный",
         "typingOriginal": "She is a <b>remarkable</b> woman.",
@@ -264,7 +1155,7 @@
         "isActive": true
     },
     {
-        "id": 32,
+        "id": 169,
         "original": "surprising",
         "translate": "удивительный, неожиданный",
         "typingOriginal": "The results were quite <b>surprising</b>.",
@@ -272,8 +1163,8 @@
         "isActive": false
     },
     {
-        "id": 33,
-        "number": 17,
+        "id": 170,
+        "number": 40,
         "original": "thought-provoking",
         "translate": "заставляющий задуматься",
         "typingOriginal": "It is a <b>thought-provoking</b> book.",
@@ -281,7 +1172,7 @@
         "isActive": true
     },
     {
-        "id": 34,
+        "id": 171,
         "original": "weird",
         "translate": "странный, чудной",
         "typingOriginal": "I had a <b>weird</b> dream last night.",
@@ -289,7 +1180,7 @@
         "isActive": false
     },
     {
-        "id": 35,
+        "id": 172,
         "original": "nursery (school) / kindergarten",
         "translate": "детский сад",
         "typingOriginal": "My son goes to <b>kindergarten</b>.",
@@ -297,8 +1188,8 @@
         "isActive": false
     },
     {
-        "id": 36,
-        "number": 18,
+        "id": 173,
+        "number": 41,
         "original": "primary school",
         "translate": "начальная школа",
         "typingOriginal": "She teaches at a <b>primary school</b>.",
@@ -306,8 +1197,8 @@
         "isActive": true
     },
     {
-        "id": 37,
-        "number": 19,
+        "id": 174,
+        "number": 42,
         "original": "secondary/high school",
         "translate": "средняя школа, старшая школа",
         "typingOriginal": "We met at <b>secondary school</b>.",
@@ -315,7 +1206,7 @@
         "isActive": true
     },
     {
-        "id": 38,
+        "id": 175,
         "original": "state school",
         "translate": "государственная школа",
         "typingOriginal": "Both of my children go to a <b>state school</b>.",
@@ -323,8 +1214,8 @@
         "isActive": false
     },
     {
-        "id": 39,
-        "number": 20,
+        "id": 176,
+        "number": 43,
         "original": "vocational school",
         "translate": "профессиональное училище",
         "typingOriginal": "He learned to cook at a <b>vocational school</b>.",
@@ -332,8 +1223,8 @@
         "isActive": true
     },
     {
-        "id": 40,
-        "number": 21,
+        "id": 177,
+        "number": 44,
         "original": "technical school/college",
         "translate": "техникум",
         "typingOriginal": "She studied design at a <b>technical college</b>.",
@@ -341,8 +1232,8 @@
         "isActive": true
     },
     {
-        "id": 41,
-        "number": 22,
+        "id": 178,
+        "number": 45,
         "original": "boarding school",
         "translate": "школа-интернат",
         "typingOriginal": "He was sent to a <b>boarding school</b> at the age of ten.",
@@ -350,7 +1241,7 @@
         "isActive": true
     },
     {
-        "id": 42,
+        "id": 179,
         "original": "head teacher/master",
         "translate": "директор (школы)",
         "typingOriginal": "The <b>head teacher</b> wants to see your parents.",
@@ -358,7 +1249,7 @@
         "isActive": false
     },
     {
-        "id": 43,
+        "id": 180,
         "original": "deputy head",
         "translate": "заместитель директора",
         "typingOriginal": "The <b>deputy head</b> is responsible for the timetable.",
@@ -366,8 +1257,8 @@
         "isActive": false
     },
     {
-        "id": 44,
-        "number": 23,
+        "id": 181,
+        "number": 46,
         "original": "form teacher",
         "translate": "классный руководитель",
         "typingOriginal": "Our <b>form teacher</b> is very kind.",
@@ -375,7 +1266,7 @@
         "isActive": true
     },
     {
-        "id": 45,
+        "id": 182,
         "original": "strict",
         "translate": "строгий, требовательный",
         "typingOriginal": "My parents were very <b>strict</b>.",
@@ -383,8 +1274,8 @@
         "isActive": false
     },
     {
-        "id": 46,
-        "number": 24,
+        "id": 183,
+        "number": 47,
         "original": "term",
         "translate": "семестр, четверть",
         "typingOriginal": "We have three exams this <b>term</b>.",
@@ -392,7 +1283,7 @@
         "isActive": true
     },
     {
-        "id": 47,
+        "id": 184,
         "original": "art",
         "translate": "изобразительное искусство",
         "typingOriginal": "We painted a vase in our <b>art</b> class.",
@@ -400,7 +1291,7 @@
         "isActive": false
     },
     {
-        "id": 48,
+        "id": 185,
         "original": "biology",
         "translate": "биология",
         "typingOriginal": "We study plants in <b>biology</b>.",
@@ -408,7 +1299,7 @@
         "isActive": false
     },
     {
-        "id": 49,
+        "id": 186,
         "original": "chemistry",
         "translate": "химия",
         "typingOriginal": "He did an experiment in the <b>chemistry</b> lesson.",
@@ -416,7 +1307,7 @@
         "isActive": false
     },
     {
-        "id": 50,
+        "id": 187,
         "original": "economics",
         "translate": "экономика",
         "typingOriginal": "She is studying <b>economics</b> at university.",
@@ -424,7 +1315,7 @@
         "isActive": false
     },
     {
-        "id": 51,
+        "id": 188,
         "original": "geography",
         "translate": "география",
         "typingOriginal": "I like <b>geography</b> because I love maps.",
@@ -432,7 +1323,7 @@
         "isActive": false
     },
     {
-        "id": 52,
+        "id": 189,
         "original": "history",
         "translate": "история",
         "typingOriginal": "He knows a lot about Russian <b>history</b>.",
@@ -440,7 +1331,7 @@
         "isActive": false
     },
     {
-        "id": 53,
+        "id": 190,
         "original": "IT (information technology)",
         "translate": "информатика",
         "typingOriginal": "We learn to write code in <b>IT</b>.",
@@ -448,7 +1339,7 @@
         "isActive": false
     },
     {
-        "id": 54,
+        "id": 191,
         "original": "maths",
         "translate": "математика",
         "typingOriginal": "I was never good at <b>maths</b>.",
@@ -456,7 +1347,7 @@
         "isActive": false
     },
     {
-        "id": 55,
+        "id": 192,
         "original": "music",
         "translate": "музыка",
         "typingOriginal": "We sing songs in our <b>music</b> lessons.",
@@ -464,7 +1355,7 @@
         "isActive": false
     },
     {
-        "id": 56,
+        "id": 193,
         "original": "PE (physical education)",
         "translate": "физкультура",
         "typingOriginal": "We played football in <b>PE</b> today.",
@@ -472,7 +1363,7 @@
         "isActive": false
     },
     {
-        "id": 57,
+        "id": 194,
         "original": "physics",
         "translate": "физика",
         "typingOriginal": "<b>Physics</b> is my favourite subject.",
@@ -480,7 +1371,7 @@
         "isActive": false
     },
     {
-        "id": 58,
+        "id": 195,
         "original": "RE (religious education)",
         "translate": "религиоведение, закон Божий",
         "typingOriginal": "We talk about different religions in <b>RE</b>.",
@@ -488,7 +1379,7 @@
         "isActive": false
     },
     {
-        "id": 59,
+        "id": 196,
         "original": "classes",
         "translate": "занятия",
         "typingOriginal": "My <b>classes</b> start at nine.",
@@ -496,7 +1387,7 @@
         "isActive": false
     },
     {
-        "id": 60,
+        "id": 197,
         "original": "deadline",
         "translate": "крайний срок",
         "typingOriginal": "The <b>deadline</b> is next Friday.",
@@ -504,7 +1395,7 @@
         "isActive": false
     },
     {
-        "id": 61,
+        "id": 198,
         "original": "finals",
         "translate": "выпускные экзамены",
         "typingOriginal": "She is preparing for her <b>finals</b>.",
@@ -512,7 +1403,7 @@
         "isActive": false
     },
     {
-        "id": 62,
+        "id": 199,
         "original": "grade/mark",
         "translate": "оценка",
         "typingOriginal": "I got a good <b>mark</b> in English.",
@@ -520,7 +1411,7 @@
         "isActive": false
     },
     {
-        "id": 63,
+        "id": 200,
         "original": "scholarship",
         "translate": "стипендия",
         "typingOriginal": "He won a <b>scholarship</b> to Oxford.",
@@ -528,7 +1419,7 @@
         "isActive": false
     },
     {
-        "id": 64,
+        "id": 201,
         "original": "uniform",
         "translate": "школьная форма",
         "typingOriginal": "Do you have to wear a <b>uniform</b> at school?",
@@ -536,7 +1427,7 @@
         "isActive": false
     },
     {
-        "id": 65,
+        "id": 202,
         "original": "gap year",
         "translate": "год перерыва (например, перед поступлением в вуз)",
         "typingOriginal": "She travelled around Asia in her <b>gap year</b>.",
@@ -544,7 +1435,7 @@
         "isActive": false
     },
     {
-        "id": 66,
+        "id": 203,
         "original": "faculty",
         "translate": "факультет",
         "typingOriginal": "He works at the <b>faculty</b> of law.",
@@ -552,7 +1443,7 @@
         "isActive": false
     },
     {
-        "id": 67,
+        "id": 204,
         "original": "graduate",
         "translate": "выпускник",
         "typingOriginal": "She is a <b>graduate</b> of Moscow University.",
@@ -560,7 +1451,7 @@
         "isActive": false
     },
     {
-        "id": 68,
+        "id": 205,
         "original": "postgraduate",
         "translate": "аспирантский, последипломный",
         "typingOriginal": "He is doing a <b>postgraduate</b> course in London.",
@@ -568,8 +1459,8 @@
         "isActive": false
     },
     {
-        "id": 69,
-        "number": 25,
+        "id": 206,
+        "number": 48,
         "original": "bachelor's / master's / doctoral/PhD thesis",
         "translate": "бакалаврская / магистерская / докторская работа",
         "typingOriginal": "I am writing my <b>master's thesis</b> this year.",
@@ -577,7 +1468,7 @@
         "isActive": true
     },
     {
-        "id": 70,
+        "id": 207,
         "original": "bachelor's degree",
         "translate": "степень бакалавра",
         "typingOriginal": "He has a <b>bachelor's degree</b> in history.",
@@ -585,7 +1476,7 @@
         "isActive": false
     },
     {
-        "id": 71,
+        "id": 208,
         "original": "master's degree",
         "translate": "степень магистра",
         "typingOriginal": "She got her <b>master's degree</b> last year.",
@@ -593,7 +1484,7 @@
         "isActive": false
     },
     {
-        "id": 72,
+        "id": 209,
         "original": "PhD (Doctor of Philosophy)",
         "translate": "степень доктора (кандидата наук)",
         "typingOriginal": "My sister has a <b>PhD</b> in physics.",
@@ -601,7 +1492,7 @@
         "isActive": false
     },
     {
-        "id": 73,
+        "id": 210,
         "original": "to attend classes",
         "translate": "посещать занятия",
         "typingOriginal": "You must <b>attend classes</b> every day.",
@@ -609,7 +1500,7 @@
         "isActive": false
     },
     {
-        "id": 74,
+        "id": 211,
         "original": "to cheat in an exam",
         "translate": "списывать на экзамене",
         "typingOriginal": "He was caught <b>cheating in an exam</b>.",
@@ -617,8 +1508,8 @@
         "isActive": false
     },
     {
-        "id": 75,
-        "number": 26,
+        "id": 212,
+        "number": 49,
         "original": "to cram for an exam",
         "translate": "зубрить к экзамену",
         "typingOriginal": "I stayed up all night <b>cramming for an exam</b>.",
@@ -626,7 +1517,7 @@
         "isActive": true
     },
     {
-        "id": 76,
+        "id": 213,
         "original": "to do one's homework",
         "translate": "делать домашнее задание",
         "typingOriginal": "Have you <b>done your homework</b> yet?",
@@ -634,8 +1525,8 @@
         "isActive": false
     },
     {
-        "id": 77,
-        "number": 27,
+        "id": 214,
+        "number": 50,
         "original": "to drop out of school/university",
         "translate": "бросить школу/университет",
         "typingOriginal": "He <b>dropped out of university</b> after a year.",
@@ -643,7 +1534,7 @@
         "isActive": true
     },
     {
-        "id": 78,
+        "id": 215,
         "original": "to fail an exam",
         "translate": "провалить экзамен",
         "typingOriginal": "She <b>failed the exam</b> because she was ill.",
@@ -651,7 +1542,7 @@
         "isActive": false
     },
     {
-        "id": 79,
+        "id": 216,
         "original": "to pass an exam",
         "translate": "сдать экзамен",
         "typingOriginal": "I hope I will <b>pass the exam</b>.",
@@ -659,7 +1550,7 @@
         "isActive": false
     },
     {
-        "id": 80,
+        "id": 217,
         "original": "to pay attention",
         "translate": "быть внимательным, слушать внимательно",
         "typingOriginal": "Please <b>pay attention</b> to the teacher.",
@@ -667,7 +1558,7 @@
         "isActive": false
     },
     {
-        "id": 81,
+        "id": 218,
         "original": "to work hard",
         "translate": "усердно работать",
         "typingOriginal": "She <b>works hard</b> to support her family.",
@@ -675,8 +1566,8 @@
         "isActive": false
     },
     {
-        "id": 82,
-        "number": 28,
+        "id": 219,
+        "number": 51,
         "original": "to play truant / skive",
         "translate": "прогуливать (занятия)",
         "typingOriginal": "They <b>played truant</b> and went to the cinema.",
@@ -684,8 +1575,8 @@
         "isActive": true
     },
     {
-        "id": 83,
-        "number": 29,
+        "id": 220,
+        "number": 52,
         "original": "to take/sit an exam",
         "translate": "сдавать экзамен",
         "typingOriginal": "We are <b>taking an exam</b> tomorrow.",
@@ -693,7 +1584,7 @@
         "isActive": true
     },
     {
-        "id": 84,
+        "id": 221,
         "original": "to retake/resit an exam",
         "translate": "пересдавать экзамен",
         "typingOriginal": "He has to <b>retake the exam</b> in September.",
@@ -701,8 +1592,8 @@
         "isActive": false
     },
     {
-        "id": 85,
-        "number": 30,
+        "id": 222,
+        "number": 53,
         "original": "to be short of breath",
         "translate": "задыхаться, не хватать дыхания",
         "typingOriginal": "I was <b>short of breath</b> after the run.",
@@ -710,8 +1601,8 @@
         "isActive": true
     },
     {
-        "id": 86,
-        "number": 31,
+        "id": 223,
+        "number": 54,
         "original": "to be under the weather",
         "translate": "неважно себя чувствовать",
         "typingOriginal": "I am a bit <b>under the weather</b> today.",
@@ -719,8 +1610,8 @@
         "isActive": true
     },
     {
-        "id": 87,
-        "number": 32,
+        "id": 224,
+        "number": 55,
         "original": "to bleed",
         "translate": "кровоточить, истекать кровью",
         "typingOriginal": "Your finger is <b>bleeding</b>.",
@@ -728,8 +1619,8 @@
         "isActive": true
     },
     {
-        "id": 88,
-        "number": 33,
+        "id": 225,
+        "number": 56,
         "original": "to catch a cold",
         "translate": "простудиться",
         "typingOriginal": "Put on a hat or you will <b>catch a cold</b>.",
@@ -737,8 +1628,8 @@
         "isActive": true
     },
     {
-        "id": 89,
-        "number": 34,
+        "id": 226,
+        "number": 57,
         "original": "to come down with",
         "translate": "заболеть (чем-то)",
         "typingOriginal": "I think I am <b>coming down with</b> something.",
@@ -746,8 +1637,8 @@
         "isActive": true
     },
     {
-        "id": 90,
-        "number": 35,
+        "id": 227,
+        "number": 58,
         "original": "to feel dizzy",
         "translate": "чувствовать головокружение",
         "typingOriginal": "I <b>feel dizzy</b> when I stand up.",
@@ -755,8 +1646,8 @@
         "isActive": true
     },
     {
-        "id": 91,
-        "number": 36,
+        "id": 228,
+        "number": 59,
         "original": "to have a cold",
         "translate": "быть простуженным",
         "typingOriginal": "I <b>have a cold</b>, so I am staying at home.",
@@ -764,8 +1655,8 @@
         "isActive": true
     },
     {
-        "id": 92,
-        "number": 37,
+        "id": 229,
+        "number": 60,
         "original": "to have a cough",
         "translate": "кашлять, иметь кашель",
         "typingOriginal": "He <b>has a</b> bad <b>cough</b>.",
@@ -773,7 +1664,7 @@
         "isActive": true
     },
     {
-        "id": 93,
+        "id": 230,
         "original": "to have a hangover",
         "translate": "иметь похмелье",
         "typingOriginal": "He <b>had a</b> terrible <b>hangover</b> after the party.",
@@ -781,7 +1672,7 @@
         "isActive": false
     },
     {
-        "id": 94,
+        "id": 231,
         "original": "to have a headache / an earache / a stomach ache / a toothache",
         "translate": "болит голова / ухо / живот / зуб",
         "typingOriginal": "I <b>have a headache</b>, so please be quiet.",
@@ -789,7 +1680,7 @@
         "isActive": false
     },
     {
-        "id": 95,
+        "id": 232,
         "original": "to have a nosebleed",
         "translate": "идёт кровь из носа",
         "typingOriginal": "My son often <b>has a nosebleed</b>.",
@@ -797,8 +1688,8 @@
         "isActive": false
     },
     {
-        "id": 96,
-        "number": 38,
+        "id": 233,
+        "number": 61,
         "original": "to have a rash",
         "translate": "иметь сыпь",
         "typingOriginal": "The baby <b>has a rash</b> on his arms.",
@@ -806,8 +1697,8 @@
         "isActive": true
     },
     {
-        "id": 97,
-        "number": 39,
+        "id": 234,
+        "number": 62,
         "original": "to have a runny nose",
         "translate": "иметь насморк",
         "typingOriginal": "She <b>has a runny nose</b> and red eyes.",
@@ -815,8 +1706,8 @@
         "isActive": true
     },
     {
-        "id": 98,
-        "number": 40,
+        "id": 235,
+        "number": 63,
         "original": "to have a sore throat",
         "translate": "болит горло",
         "typingOriginal": "I <b>have a sore throat</b> and can't sing.",
@@ -824,8 +1715,8 @@
         "isActive": true
     },
     {
-        "id": 99,
-        "number": 41,
+        "id": 236,
+        "number": 64,
         "original": "to have a splinter",
         "translate": "занозить, иметь занозу",
         "typingOriginal": "I <b>have a splinter</b> in my finger.",
@@ -833,7 +1724,7 @@
         "isActive": true
     },
     {
-        "id": 100,
+        "id": 237,
         "original": "to have a temperature/fever",
         "translate": "иметь температуру/жар",
         "typingOriginal": "Does he <b>have a temperature</b>?",
@@ -841,8 +1732,8 @@
         "isActive": false
     },
     {
-        "id": 101,
-        "number": 42,
+        "id": 238,
+        "number": 65,
         "original": "to have an ear/eye infection",
         "translate": "иметь инфекцию уха/глаза",
         "typingOriginal": "She <b>has an ear infection</b> again.",
@@ -850,7 +1741,7 @@
         "isActive": true
     },
     {
-        "id": 102,
+        "id": 239,
         "original": "to have diarrhea",
         "translate": "иметь диарею, понос",
         "typingOriginal": "He <b>had diarrhea</b> after eating at the market.",
@@ -858,7 +1749,7 @@
         "isActive": false
     },
     {
-        "id": 103,
+        "id": 240,
         "original": "to have flu",
         "translate": "болеть гриппом",
         "typingOriginal": "Half of the office <b>has flu</b>.",
@@ -866,8 +1757,8 @@
         "isActive": false
     },
     {
-        "id": 104,
-        "number": 43,
+        "id": 241,
+        "number": 66,
         "original": "to have food poisoning",
         "translate": "иметь пищевое отравление",
         "typingOriginal": "I <b>had food poisoning</b> on holiday.",
@@ -875,8 +1766,8 @@
         "isActive": true
     },
     {
-        "id": 105,
-        "number": 44,
+        "id": 242,
+        "number": 67,
         "original": "to have heartburn",
         "translate": "иметь изжогу",
         "typingOriginal": "Coffee gives me <b>heartburn</b>.",
@@ -884,8 +1775,8 @@
         "isActive": true
     },
     {
-        "id": 106,
-        "number": 45,
+        "id": 243,
+        "number": 68,
         "original": "to have indigestion",
         "translate": "иметь несварение",
         "typingOriginal": "I always <b>have indigestion</b> after a big meal.",
@@ -893,7 +1784,7 @@
         "isActive": true
     },
     {
-        "id": 107,
+        "id": 244,
         "original": "to lose one's appetite",
         "translate": "потерять аппетит",
         "typingOriginal": "She <b>lost her appetite</b> because of stress.",
@@ -901,8 +1792,8 @@
         "isActive": false
     },
     {
-        "id": 108,
-        "number": 46,
+        "id": 245,
+        "number": 69,
         "original": "to recover",
         "translate": "выздороветь",
         "typingOriginal": "It took him a month to <b>recover</b>.",
@@ -910,8 +1801,8 @@
         "isActive": true
     },
     {
-        "id": 109,
-        "number": 47,
+        "id": 246,
+        "number": 70,
         "original": "to sneeze",
         "translate": "чихать",
         "typingOriginal": "Cats make me <b>sneeze</b>.",
@@ -919,7 +1810,7 @@
         "isActive": true
     },
     {
-        "id": 110,
+        "id": 247,
         "original": "to vomit / throw up",
         "translate": "рвать, тошнить",
         "typingOriginal": "The child <b>threw up</b> in the car.",

@@ -9,10 +9,8 @@ import usefulPhrases from './useful_phrases.json'
 import road from './road.json'
 import memorizeRememberRecall from './memorize_remember_recall.json'
 import grammar from './grammar.json'
-import wordsWeeks1To8 from './words_weeks_1_8.json'
-import prepositionsPhrasalVerbsWeeks1To8 from './prepositions_phrasal_verbs_weeks_1_8.json'
-import wordsWeeks9To12 from './words_weeks_9_12.json'
-import prepositionsPhrasalVerbsWeeks9To12 from './prepositions_phrasal_verbs_weeks_9_12.json'
+import wordsWeeks1To12 from './words_weeks_1_12.json'
+import prepositionsPhrasalVerbsWeeks1To12 from './prepositions_phrasal_verbs_weeks_1_12.json'
 import wordsWeeks13To16 from './words_weeks_13_16.json'
 import prepositionsPhrasalVerbsWeeks13To16 from './prepositions_phrasal_verbs_weeks_13_16.json'
 import wordsWeeks17To20 from './words_weeks_17_20.json'
@@ -29,4 +27,4 @@ const weeks = Object.fromEntries(
         .map(path => [`week_${weekNumber(path)}`, modules[path]])
 )
 
-export const en = { ...weeks, idioms, 'words weeks 1-8': wordsWeeks1To8, 'prepositions & phrasal verbs weeks 1-8': prepositionsPhrasalVerbsWeeks1To8, 'words weeks 9-12': wordsWeeks9To12, 'prepositions & phrasal verbs weeks 9-12': prepositionsPhrasalVerbsWeeks9To12, 'words weeks 13-16': wordsWeeks13To16, 'prepositions & phrasal verbs weeks 13-16': prepositionsPhrasalVerbsWeeks13To16, 'words weeks 17-20': wordsWeeks17To20, 'prepositions & phrasal verbs weeks 17-20': prepositionsPhrasalVerbsWeeks17To20, 'on in at': onInAt, 'present tenses': presentTenses, 'it words': itWords, 'cooking and serving': cookingAndServing, 'normal vs advanced': normalVsAdvanced, hand, 'useful phrases': usefulPhrases, road, 'memorize remember recall': memorizeRememberRecall, grammar }
+export const en = { ...weeks, idioms, 'words weeks 1-12': wordsWeeks1To12, 'prepositions & phrasal verbs weeks 1-12': prepositionsPhrasalVerbsWeeks1To12, 'words weeks 13-16': wordsWeeks13To16, 'prepositions & phrasal verbs weeks 13-16': prepositionsPhrasalVerbsWeeks13To16, 'words weeks 17-20': wordsWeeks17To20, 'prepositions & phrasal verbs weeks 17-20': prepositionsPhrasalVerbsWeeks17To20, 'on in at': onInAt, 'present tenses': presentTenses, 'it words': itWords, 'cooking and serving': cookingAndServing, 'normal vs advanced': normalVsAdvanced, hand, 'useful phrases': usefulPhrases, road, 'memorize remember recall': memorizeRememberRecall, grammar }

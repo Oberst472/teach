@@ -377,10 +377,23 @@ const loadCompleted = function () {
   }
 }
 
-// "it words / words" → "it words": a category that used to have groups and is a flat list now
+// Keys stored before a category was changed: "it words / words" → "it words" (it used to have groups),
+// "words weeks 9-12" → "words weeks 1-12" (two categories merged)
 const currentKey = function (key: string) {
+  if (categories.value[key]) return key
   const parent = key.split(' / ')[0]
-  return !categories.value[key] && categories.value[parent] ? parent : key
+  if (categories.value[parent]) return parent
+  return key.replace(/ weeks (1-8|9-12)$/, ' weeks 1-12')
+}
+
+// Stored dates under the current keys; for merged categories the older date stays
+const migrateCompleted = function (stored: Record<string, string>) {
+  const result = {}
+  Object.entries(stored).forEach(([key, date]) => {
+    const newKey = currentKey(key)
+    if (!result[newKey] || date < result[newKey]) result[newKey] = date
+  })
+  return result
 }
 
 // Marking again overwrites the date with today's
@@ -484,8 +497,7 @@ const descriptions = computed(() => {
 // Collapsible root folders in the sidebar, in this order, before the other categories;
 // the category keys stay the same, so saved progress isn't affected
 const FOLDERS = [
-  {name: '365.1-8', has: (key: string) => / weeks 1-8$/.test(key)},
-  {name: '365.9-12', has: (key: string) => / weeks 9-12$/.test(key)},
+  {name: '365.1-12', has: (key: string) => / weeks 1-12$/.test(key)},
   {name: '365.13-16', has: (key: string) => / weeks 13-16$/.test(key)},
   {name: '365.17-20', has: (key: string) => / weeks 17-20$/.test(key)},
   {name: 'weeks', has: (key: string) => /^week_\d+$/.test(key)},
@@ -594,7 +606,7 @@ watch(() => [
 
 onMounted(() => {
   data.words = en
-  data.completed = Object.fromEntries(Object.entries(loadCompleted()).map(([key, date]) => [currentKey(key), date]))
+  data.completed = migrateCompleted(loadCompleted())
 
   let word = currentKey(localStorage.getItem('activeCategoryWord') || '')
   if (!word || !categories.value[word]) {
