@@ -4,10 +4,8 @@ import presentTenses from './present_tenses.json'
 import itWords from './it_words.json'
 import cookingAndServing from './cooking_and_serving.json'
 import normalVsAdvanced from './normal_vs_advanced.json'
-import hand from './hand.json'
+import handRoadMemorize from './hand_road_memorize.json'
 import usefulPhrases from './useful_phrases.json'
-import road from './road.json'
-import memorizeRememberRecall from './memorize_remember_recall.json'
 import grammar from './grammar.json'
 import wordsWeeks1To12 from './words_weeks_1_12.json'
 import prepositionsPhrasalVerbsWeeks1To12 from './prepositions_phrasal_verbs_weeks_1_12.json'
@@ -27,4 +25,4 @@ const weeks = Object.fromEntries(
         .map(path => [`week_${weekNumber(path)}`, modules[path]])
 )
 
-export const en = { ...weeks, idioms, 'words weeks 1-12': wordsWeeks1To12, 'prepositions & phrasal verbs weeks 1-12': prepositionsPhrasalVerbsWeeks1To12, 'words weeks 13-16': wordsWeeks13To16, 'prepositions & phrasal verbs weeks 13-16': prepositionsPhrasalVerbsWeeks13To16, 'words weeks 17-20': wordsWeeks17To20, 'prepositions & phrasal verbs weeks 17-20': prepositionsPhrasalVerbsWeeks17To20, 'on in at': onInAt, 'present tenses': presentTenses, 'it words': itWords, 'cooking and serving': cookingAndServing, 'normal vs advanced': normalVsAdvanced, hand, 'useful phrases': usefulPhrases, road, 'memorize remember recall': memorizeRememberRecall, grammar }
+export const en = { ...weeks, idioms, 'words weeks 1-12': wordsWeeks1To12, 'prepositions & phrasal verbs weeks 1-12': prepositionsPhrasalVerbsWeeks1To12, 'words weeks 13-16': wordsWeeks13To16, 'prepositions & phrasal verbs weeks 13-16': prepositionsPhrasalVerbsWeeks13To16, 'words weeks 17-20': wordsWeeks17To20, 'prepositions & phrasal verbs weeks 17-20': prepositionsPhrasalVerbsWeeks17To20, 'on in at': onInAt, 'present tenses': presentTenses, 'it words': itWords, 'cooking and serving': cookingAndServing, 'normal vs advanced': normalVsAdvanced, 'useful phrases': usefulPhrases, 'hand, road, memorize': handRoadMemorize, grammar }

@@ -378,11 +378,12 @@ const loadCompleted = function () {
 }
 
 // Keys stored before a category was changed: "it words / words" → "it words" (it used to have groups),
-// "words weeks 9-12" → "words weeks 1-12" (two categories merged)
+// "words weeks 9-12" → "words weeks 1-12" and "road" → "hand, road, memorize" (categories merged)
 const currentKey = function (key: string) {
   if (categories.value[key]) return key
   const parent = key.split(' / ')[0]
   if (categories.value[parent]) return parent
+  if (['hand', 'road', 'memorize remember recall'].includes(key)) return 'hand, road, memorize'
   return key.replace(/ weeks (1-8|9-12)$/, ' weeks 1-12')
 }
 
